@@ -1,0 +1,1342 @@
+1.Running snippy-clean_full_aln with [LOCAL_PATH_REDACTED]/fasta.full.aln...
+2.Running run_gubbins.py...
+3.Running snp-sites...
+4.Running iqtree...
+IQ-TREE multicore version 2.3.3 COVID-edition for Linux x86 64-bit built Apr 25 2024
+Developed by Bui Quang Minh, James Barbetti, Nguyen Lam Tung, Olga Chernomor,
+Heiko Schmidt, Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    [HOST_REDACTED] (AVX512, FMA3, 6045 GB RAM)
+Command: iqtree -s fasta_clean.core.aln -m TESTNEW -nt AUTO
+Seed:    810272 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Jan 25 19:15:24 2026
+Kernel:  AVX+FMA - auto-detect threads (384 CPU cores detected)
+
+Reading alignment file fasta_clean.core.aln ... Fasta format detected
+Reading fasta file: done in 0.327207 secs using 62.56% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 385 sequences with 12951 columns, 2552 distinct patterns
+7018 parsimony-informative, 5933 singleton sites, 0 constant sites
+                                                               Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.0524472 secs using 6523% CPU
+   1  GCA_000008145.1_ASM814v1_genomic                                 0.00%    passed     99.63%
+   2  GCA_000018725.1_ASM1872v1_genomic                                0.00%    passed     98.68%
+   3  GCA_000054005.1_ASM5400v1_genomic                                0.00%    passed     98.56%
+   4  GCA_000157675.1_ASM15767v1_genomic                               0.00%    passed     97.53%
+   5  GCA_000157695.1_ASM15769v1_genomic                               0.00%    passed     95.86%
+   6  GCA_000157715.1_ASM15771v1_genomic                               0.00%    passed     49.46%
+   7  GCA_000157735.1_ASM15773v1_genomic                               0.00%    passed     98.61%
+   8  GCA_000158795.1_ASM15879v1_genomic                               0.00%    passed     95.20%
+   9  GCA_000160255.1_ASM16025v1_genomic                               0.00%    passed     99.06%
+  10  GCA_000163115.1_ASM16311v1_genomic                               0.00%    passed     96.87%
+  11  GCA_000182625.1_ASM18262v1_genomic                               0.00%    passed     98.11%
+  12  GCA_000238175.1_ASM23817v1_genomic                               0.00%    passed     99.60%
+  13  GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic                  0.00%    passed     98.51%
+  14  GCA_000245855.1_Bruc_abor_bv1_NI486_V1_genomic                   0.00%    passed     98.80%
+  15  GCA_000245875.1_Bruc_abor_bv1_NI474_V1_genomic                   0.00%    passed     98.73%
+  16  GCA_000245895.1_Bruc_abor_bv1_NI488_V1_genomic                   0.00%    passed     98.57%
+  17  GCA_000245915.1_Bruc_abor_bv1_NI010_V1_genomic                   0.00%    passed     98.06%
+  18  GCA_000245935.1_Bruc_abor_bv1_NI016_V1_genomic                   0.00%    passed     98.60%
+  19  GCA_000245955.1_Bruc_abor_bv1_NI021_V1_genomic                   0.00%    passed     98.19%
+  20  GCA_000245975.1_Bruc_abor_bv1_NI259_V1_genomic                   0.00%    passed     98.96%
+  21  GCA_000250835.2_ASM25083v2_genomic                               0.00%    passed     97.23%
+  22  GCA_000292025.2_ASM29202v2_genomic                               0.00%    passed     97.26%
+  23  GCA_000298635.1_V1.0_of_Brucella_abortus_bv.1_str_134_genomic    0.00%    passed     97.29%
+  24  GCA_000365605.1_Bruc_abor_F2_06-8_V1_genomic                     0.00%    passed     99.01%
+  25  GCA_000365625.1_Bruc_abor_LEVI237_V1_genomic                     0.00%    passed     99.85%
+  26  GCA_000365645.1_Bruc_abor_levi_gila_V1_genomic                   0.00%    passed     96.77%
+  27  GCA_000365665.1_Bruc_abor_NI240_V1_genomic                       0.00%    passed     98.51%
+  28  GCA_000365685.1_Bruc_abor_NI388_V1_genomic                       0.00%    passed     98.51%
+  29  GCA_000365725.1_Bruc_abor_F3_07-1_V1_genomic                     0.00%    passed     98.58%
+  30  GCA_000365745.1_Bruc_abor_F3_01-0300_V1_genomic                  0.00%    passed     98.37%
+  31  GCA_000365765.1_Bruc_abor_F6_05-2_V1_genomic                     0.00%    passed     23.37%
+  32  GCA_000365785.1_Bruc_abor_F1_06-B1_V1_genomic                    0.00%    passed     97.10%
+  33  GCA_000365805.1_Bruc_abor_NI274_V1_genomic                       0.00%    passed     98.57%
+  34  GCA_000365825.1_Bruc_abor_NI492_V1_genomic                       0.00%    passed     98.51%
+  35  GCA_000366025.1_Bruc_abor_RB51_V1_genomic                        0.00%    passed     98.24%
+  36  GCA_000366105.1_Bruc_abor_65_110_V1_genomic                      0.00%    passed     25.64%
+  37  GCA_000366125.1_Bruc_abor_CNGB_752_V1_genomic                    0.00%    passed     99.25%
+  38  GCA_000366145.1_Bruc_abor_CNGB_759_V1_genomic                    0.00%    passed     98.88%
+  39  GCA_000366165.1_Bruc_abor_CNGB_966_V1_genomic                    0.00%    passed     99.93%
+  40  GCA_000366185.1_Bruc_abor_NI380_V1_genomic                       0.00%    passed     98.51%
+  41  GCA_000366285.1_Bruc_abor_64_122_V1_genomic                      0.00%    passed     95.22%
+  42  GCA_000366305.1_Bruc_abor_67_781_V1_genomic                      0.00%    passed     99.12%
+  43  GCA_000366325.1_Bruc_abor_78_36_V1_genomic                       0.00%    passed     19.10%
+  44  GCA_000366345.1_Bruc_abor_80_102_V1_genomic                      0.00%    passed     99.90%
+  45  GCA_000366365.1_Bruc_abor_80_108_V1_genomic                      0.00%    passed     98.17%
+  46  GCA_000366385.1_Bruc_abor_85_140_V1_genomic                      0.00%    passed     95.71%
+  47  GCA_000366405.1_Bruc_abor_863_67_V1_genomic                      0.00%    passed     95.84%
+  48  GCA_000366425.1_Bruc_abor_88_19_V1_genomic                       0.00%    passed     99.31%
+  49  GCA_000366445.1_Bruc_abor_88_226_V1_genomic                      0.00%    passed     96.38%
+  50  GCA_000366465.1_Bruc_abor_90_50_V1_genomic                       0.00%    passed     99.87%
+  51  GCA_000366485.1_Bruc_abor_93_1_V1_genomic                        0.00%    passed     98.79%
+  52  GCA_000366505.1_Bruc_abor_CNGB_1011_V1_genomic                   0.00%    passed     99.14%
+  53  GCA_000366525.1_Bruc_abor_CNGB_1432_V1_genomic                   0.00%    passed     99.39%
+  54  GCA_000366545.1_Bruc_abor_CNGB_308_V1_genomic                    0.00%    passed     99.53%
+  55  GCA_000366565.1_Bruc_abor_CNGB_436_V1_genomic                    0.00%    passed     99.81%
+  56  GCA_000366605.1_Bruc_abor_63_59_V1_genomic                       0.00%    passed     99.20%
+  57  GCA_000366645.1_Bruc_abor_NI518_V1_genomic                       0.00%    passed     98.51%
+  58  GCA_000366665.1_Bruc_abor_NI628_V1_genomic                       0.00%    passed     98.51%
+  59  GCA_000366685.1_Bruc_abor_NI593_V1_genomic                       0.00%    passed     98.19%
+  60  GCA_000366705.1_Bruc_abor_NI639_V1_genomic                       0.00%    passed     98.51%
+  61  GCA_000366725.1_Bruc_abor_NI622_V1_genomic                       0.00%    passed     98.51%
+  62  GCA_000366745.1_Bruc_abor_NI613_V1_genomic                       0.00%    passed     98.51%
+  63  GCA_000366765.1_Bruc_abor_NI633_V1_genomic                       0.00%    passed     98.51%
+  64  GCA_000366785.1_Bruc_abor_NI645_V1_genomic                       0.00%    passed     98.51%
+  65  GCA_000366805.1_Bruc_abor_NI649_V1_genomic                       0.00%    passed     98.51%
+  66  GCA_000369905.1_Bruc_abor_225_65_V1_genomic                      0.00%    passed     99.18%
+  67  GCA_000369925.1_Bruc_abor_355_78_V1_genomic                      0.00%    passed     96.33%
+  68  GCA_000369965.1_Bruc_abor_600_64_V1_genomic                      0.00%    passed     97.61%
+  69  GCA_000369985.1_Bruc_abor_63_130_V1_genomic                      0.00%    passed     99.98%
+  70  GCA_000370005.1_Bruc_abor_63_138_V1_genomic                      0.00%    passed     96.20%
+  71  GCA_000370025.1_Bruc_abor_63_144_V1_genomic                      0.00%    passed     95.65%
+  72  GCA_000370045.1_Bruc_abor_63_168_V1_genomic                      0.00%    passed     82.39%
+  73  GCA_000370065.1_Bruc_abor_63_294_V1_genomic                      0.00%    passed     99.52%
+  74  GCA_000370085.1_Bruc_abor_64_108_V1_genomic                      0.00%    passed     97.41%
+  75  GCA_000370105.1_Bruc_abor_64_81_V1_genomic                       0.00%    passed     98.01%
+  76  GCA_000370125.1_Bruc_abor_65_157_V1_genomic                      0.00%    passed     99.20%
+  77  GCA_000370145.1_Bruc_abor_65_63_V1_genomic                       0.00%    passed     98.41%
+  78  GCA_000370165.1_Bruc_abor_67_93_V1_genomic                       0.00%    passed     99.40%
+  79  GCA_000370185.1_Bruc_abor_78_14_V1_genomic                       0.00%    passed     30.60%
+  80  GCA_000370205.1_Bruc_abor_78_32_V1_genomic                       0.00%    passed     17.75%
+  81  GCA_000370225.1_Bruc_abor_80_101_V1_genomic                      0.00%    passed     15.71%
+  82  GCA_000370245.1_Bruc_abor_80_28_V1_genomic                       0.00%    passed     11.78%
+  83  GCA_000370265.1_Bruc_abor_84_26_V1_genomic                       0.00%    passed     99.92%
+  84  GCA_000370285.1_Bruc_abor_85_69_V1_genomic                       0.00%    passed     97.46%
+  85  GCA_000370305.1_Bruc_abor_87_28_V1_genomic                       0.00%    passed     27.43%
+  86  GCA_000370325.1_Bruc_abor_877_67_V1_genomic                      0.00%    passed     95.48%
+  87  GCA_000370345.1_Bruc_abor_88_217_V1_genomic                      0.00%    passed     90.04%
+  88  GCA_000370365.1_Bruc_abor_F1_06-B21_V1_genomic                   0.00%    passed     52.49%
+  89  GCA_000370385.1_Bruc_abor_F10_05-11_V1_genomic                   0.00%    passed     99.20%
+  90  GCA_000370405.1_Bruc_abor_F10_06-3_V1_genomic                    0.00%    passed     99.27%
+  91  GCA_000370425.1_Bruc_abor_F5_04-7_V1_genomic                     0.00%    passed     99.69%
+  92  GCA_000370445.1_Bruc_abor_F6_05-3_V1_genomic                     0.00%    passed     48.19%
+  93  GCA_000370465.1_Bruc_abor_F6_05-4_V1_genomic                     0.00%    passed     26.80%
+  94  GCA_000370485.1_Bruc_abor_F6_05-9_V1_genomic                     0.00%    passed     18.67%
+  95  GCA_000370505.1_Bruc_abor_NI352_V1_genomic                       0.00%    passed     98.51%
+  96  GCA_000370525.1_Bruc_abor_NI422_V1_genomic                       0.00%    passed     98.80%
+  97  GCA_000370545.1_Bruc_abor_NI495a_V1_genomic                      0.00%    passed     98.51%
+  98  GCA_000370565.1_Bruc_abor_R42-08_V1_genomic                      0.00%    passed     99.78%
+  99  GCA_000398805.1_Bruc_abor_93_2_V1_genomic                        0.00%    passed     98.93%
+ 100  GCA_000399725.1_Bruc_abor_I103_UK3_01_V1_genomic                 0.00%    passed     98.80%
+ 101  GCA_000413495.1_Bruc_abor_biovar_1_76-1413_V1_genomic            0.00%    passed     99.64%
+ 102  GCA_000413535.1_Bruc_abor_biovar_4_68-3396P_V1_genomic           0.00%    passed     99.80%
+ 103  GCA_000413555.1_Bruc_abor_biovar_2_82-3893_V1_genomic            0.00%    passed     99.95%
+ 104  GCA_000413575.1_Bruc_abor_biovar_1_84-0928_V1_genomic            0.00%    passed     97.29%
+ 105  GCA_000413595.1_Bruc_abor_biovar_1_85-1058_V1_genomic            0.00%    passed     97.78%
+ 106  GCA_000413615.1_Bruc_abor_biovar_1_87-0095_V1_genomic            0.00%    passed     99.32%
+ 107  GCA_000413635.1_Bruc_abor_biovar_1_90-0962_V1_genomic            0.00%    passed     99.93%
+ 108  GCA_000413655.1_Bruc_abor_biovar_1_90-0742_V1_genomic            0.00%    passed     98.23%
+ 109  GCA_000413675.1_Bruc_abor_biovar_4_90-0775_V1_genomic            0.00%    passed     99.93%
+ 110  GCA_000413695.1_Bruc_abor_biovar_2_90-0737_V1_genomic            0.00%    passed     99.70%
+ 111  GCA_000413715.1_Bruc_abor_biovar_2_90-1280_V1_genomic            0.00%    passed     99.89%
+ 112  GCA_000413735.1_Bruc_abor_biovar_1_94-1313_V1_genomic            0.00%    passed     97.01%
+ 113  GCA_000413755.1_Bruc_abor_biovar_1_01-0648_V1_genomic            0.00%    passed     99.97%
+ 114  GCA_000413775.1_Bruc_abor_biovar_1_01-0585_V1_genomic            0.00%    passed     99.76%
+ 115  GCA_000413795.1_Bruc_abor_biovar_1_01-0065_V1_genomic            0.00%    passed     98.08%
+ 116  GCA_000413815.1_Bruc_abor_biovar_1_B10-0018_V1_genomic           0.00%    passed     99.85%
+ 117  GCA_000413835.1_Bruc_abor_biovar_1_B10-0973_V1_genomic           0.00%    passed     97.82%
+ 118  GCA_000413955.1_Bruc_abor_biovar_1_B10-0091_V1_genomic           0.00%    passed     99.77%
+ 119  GCA_000413975.1_Bruc_abor_biovar_1_89-0363_V1_genomic            0.00%    passed     98.70%
+ 120  GCA_000413995.1_Bruc_abor_biovar_1_87-2211_V1_genomic            0.00%    passed     98.15%
+ 121  GCA_000414015.1_Bruc_abor_biovar_1_82-2330_V1_genomic            0.00%    passed     98.23%
+ 122  GCA_000472245.1_Denovo_assembly_genomic                          0.00%    passed     97.76%
+ 123  GCA_000473805.1_Brucella82_genomic                               0.00%    passed     99.06%
+ 124  GCA_000477635.1_Bruc_abor_BC95_V1_genomic                        0.00%    passed     99.88%
+ 125  GCA_000478665.1_Bruc_abor_biovar_1_80-1399_V1_genomic            0.00%    passed     98.41%
+ 126  GCA_000479955.1_Bruc_abor_01-4165_V1_genomic                     0.00%    passed     99.82%
+ 127  GCA_000479995.1_Bruc_abor_03-2770-11_V1_genomic                  0.00%    passed     99.75%
+ 128  GCA_000480015.1_Bruc_abor_90-12178_V1_genomic                    0.00%    passed     99.24%
+ 129  GCA_000480075.1_Bruc_abor_03-4923-239-D_V1_genomic               0.00%    passed     90.70%
+ 130  GCA_000480115.1_Bruc_abor_99-9971-159_V1_genomic                 0.00%    passed     96.13%
+ 131  GCA_000480175.1_Bruc_abor_89-2646-1238_V1_genomic                0.00%    passed     98.25%
+ 132  GCA_000480235.1_Bruc_abor_07-0994-2411_V1_genomic                0.00%    passed     99.52%
+ 133  GCA_000480255.1_Bruc_abor_99-9971-135_V1_genomic                 0.00%    passed     96.20%
+ 134  GCA_000739315.1_ASM73931v1_genomic                               0.00%    passed     99.30%
+ 135  GCA_000739325.1_ASM73932v1_genomic                               0.00%    passed     97.20%
+ 136  GCA_000739335.1_ASM73933v1_genomic                               0.00%    passed     95.76%
+ 137  GCA_000740135.1_ASM74013v1_genomic                               0.00%    passed     95.86%
+ 138  GCA_000740155.1_ASM74015v1_genomic                               0.00%    passed     49.46%
+ 139  GCA_000740175.1_ASM74017v1_genomic                               0.00%    passed     97.53%
+ 140  GCA_000740195.1_ASM74019v1_genomic                               0.00%    passed     95.20%
+ 141  GCA_000740215.1_ASM74021v1_genomic                               0.00%    passed     97.53%
+ 142  GCA_000740295.1_ASM74029v1_genomic                               0.00%    passed     96.88%
+ 143  GCA_000740315.1_ASM74031v1_genomic                               0.00%    passed     49.46%
+ 144  GCA_000740375.1_ASM74037v1_genomic                               0.00%    passed     98.37%
+ 145  GCA_000740945.1_ASM74094v1_genomic                               0.00%    passed     93.96%
+ 146  GCA_000742215.1_ASM74221v1_genomic                               0.00%    passed     92.41%
+ 147  GCA_000742275.1_ASM74227v1_genomic                               0.00%    passed     95.05%
+ 148  GCA_000755125.1_ASM75512v1_genomic                               0.00%    passed     96.78%
+ 149  GCA_001038665.1_ASM103866v1_genomic                              0.00%    passed     99.05%
+ 150  GCA_001043295.1_ASM104329v1_genomic                              0.00%    passed     99.98%
+ 151  GCA_001267725.1_ASM126772v1_genomic                              0.00%    passed     98.01%
+ 152  GCA_001296965.1_ASM129696v1_genomic                              0.00%    passed     78.65%
+ 153  GCA_001401915.1_ASM140191v1_genomic                              0.00%    passed     99.51%
+ 154  GCA_001401925.1_ASM140192v1_genomic                              0.00%    passed     97.78%
+ 155  GCA_001401935.1_ASM140193v1_genomic                              0.00%    passed     98.61%
+ 156  GCA_001401945.1_ASM140194v1_genomic                              0.00%    passed     99.78%
+ 157  GCA_001401995.1_ASM140199v1_genomic                              0.00%    passed     98.58%
+ 158  GCA_001402005.1_ASM140200v1_genomic                              0.00%    passed     99.38%
+ 159  GCA_001402025.1_ASM140202v1_genomic                              0.00%    passed     98.58%
+ 160  GCA_001402055.1_ASM140205v1_genomic                              0.00%    passed     99.46%
+ 161  GCA_001402075.1_ASM140207v1_genomic                              0.00%    passed     98.76%
+ 162  GCA_001402095.1_ASM140209v1_genomic                              0.00%    passed     98.30%
+ 163  GCA_001402105.1_ASM140210v1_genomic                              0.00%    passed     97.50%
+ 164  GCA_001715385.1_ASM171538v1_genomic                              0.00%    passed     98.80%
+ 165  GCA_001715505.1_ASM171550v1_genomic                              0.00%    passed     97.77%
+ 166  GCA_001856185.1_ASM185618v1_genomic                              0.00%    passed     99.71%
+ 167  GCA_001856195.1_ASM185619v1_genomic                              0.00%    passed     99.62%
+ 168  GCA_001856205.1_ASM185620v1_genomic                              0.00%    passed     99.43%
+ 169  GCA_001856215.1_ASM185621v1_genomic                              0.00%    passed     99.80%
+ 170  GCA_001856265.1_ASM185626v1_genomic                              0.00%    passed     98.68%
+ 171  GCA_001856305.1_ASM185630v1_genomic                              0.00%    passed     99.18%
+ 172  GCA_001856345.1_ASM185634v1_genomic                              0.00%    passed     99.86%
+ 173  GCA_001866335.1_ASM186633v1_genomic                              0.00%    passed     91.14%
+ 174  GCA_001940595.1_ASM194059v1_genomic                              0.00%    passed     99.76%
+ 175  GCA_002262975.1_ASM226297v1_genomic                              0.00%    passed     99.92%
+ 176  GCA_002262995.1_ASM226299v1_genomic                              0.00%    passed     99.92%
+ 177  GCA_002290665.1_ASM229066v1_genomic                              0.00%    passed     98.83%
+ 178  GCA_002290705.1_ASM229070v1_genomic                              0.00%    passed     99.58%
+ 179  GCA_002290765.1_ASM229076v1_genomic                              0.00%    passed     99.63%
+ 180  GCA_002291205.1_ASM229120v1_genomic                              0.00%    passed     98.24%
+ 181  GCA_002291225.1_ASM229122v1_genomic                              0.00%    passed     99.78%
+ 182  GCA_002291245.1_ASM229124v1_genomic                              0.00%    passed     98.25%
+ 183  GCA_002291345.1_ASM229134v1_genomic                              0.00%    passed     97.96%
+ 184  GCA_002895145.1_ASM289514v1_genomic                              0.00%    passed     98.50%
+ 185  GCA_003194755.1_ASM319475v1_genomic                              0.00%    passed     96.86%
+ 186  GCA_003194765.1_ASM319476v1_genomic                              0.00%    passed     96.86%
+ 187  GCA_003194795.1_ASM319479v1_genomic                              0.00%    passed     96.86%
+ 188  GCA_003194805.1_ASM319480v1_genomic                              0.00%    passed     96.86%
+ 189  GCA_003194825.1_ASM319482v1_genomic                              0.00%    passed     96.16%
+ 190  GCA_003194875.1_ASM319487v1_genomic                              0.00%    passed     96.86%
+ 191  GCA_003194885.1_ASM319488v1_genomic                              0.00%    passed     96.85%
+ 192  GCA_003194895.1_ASM319489v1_genomic                              0.00%    passed     96.86%
+ 193  GCA_003244395.3_ASM324439v3_genomic                              0.00%    passed     99.18%
+ 194  GCA_003253375.1_ASM325337v1_genomic                              0.00%    passed     96.86%
+ 195  GCA_003290345.1_ASM329034v1_genomic                              0.00%    passed     98.67%
+ 196  GCA_003675365.1_ASM367536v1_genomic                              0.00%    passed     99.97%
+ 197  GCA_003965935.1_ASM396593v1_genomic                              0.00%    passed     99.32%
+ 198  GCA_003965945.1_ASM396594v1_genomic                              0.00%    passed     99.41%
+ 199  GCA_003984745.1_ASM398474v1_genomic                              0.00%    passed     99.32%
+ 200  GCA_003984755.1_ASM398475v1_genomic                              0.00%    passed     99.63%
+ 201  GCA_003989715.1_ASM398971v1_genomic                              0.00%    passed     96.29%
+ 202  GCA_003989725.1_ASM398972v1_genomic                              0.00%    passed     98.95%
+ 203  GCA_003989905.1_ASM398990v1_genomic                              0.00%    passed     96.53%
+ 204  GCA_003989955.1_ASM398995v1_genomic                              0.00%    passed     96.70%
+ 205  GCA_003989965.1_ASM398996v1_genomic                              0.00%    passed     98.77%
+ 206  GCA_003989975.1_ASM398997v1_genomic                              0.00%    passed     99.31%
+ 207  GCA_003994025.1_ASM399402v1_genomic                              0.00%    passed     99.76%
+ 208  GCA_003994075.1_ASM399407v1_genomic                              0.00%    passed     99.92%
+ 209  GCA_003994155.1_ASM399415v1_genomic                              0.00%    passed     99.68%
+ 210  GCA_003994435.1_ASM399443v1_genomic                              0.00%    passed     97.72%
+ 211  GCA_004137225.1_ASM413722v1_genomic                              0.00%    passed     96.86%
+ 212  GCA_004137275.1_ASM413727v1_genomic                              0.00%    passed     96.41%
+ 213  GCA_004137325.1_ASM413732v1_genomic                              0.00%    passed     96.86%
+ 214  GCA_004168605.1_ASM416860v1_genomic                              0.00%    passed     96.85%
+ 215  GCA_004168645.1_ASM416864v1_genomic                              0.00%    passed     96.86%
+ 216  GCA_004704905.2_ASM470490v2_genomic                              0.00%    passed     99.23%
+ 217  GCA_008761575.1_ASM876157v1_genomic                              0.00%    passed     98.00%
+ 218  GCA_009728165.1_B_abortus_str_240_genomic                        0.00%    passed     99.24%
+ 219  GCA_009728185.1_ASM972818v1_genomic                              0.00%    passed     99.73%
+ 220  GCA_009733175.1_Brucella_abortus_317_genomic                     0.00%    passed     99.83%
+ 221  GCA_009733195.1_Brucella_abortus_313_genomic                     0.00%    passed     99.80%
+ 222  GCA_009733205.1_Brucella_abortus_264_genomic                     0.00%    passed    100.00%
+ 223  GCA_009733215.1_Brucella_abortus_293_genomic                     0.00%    passed     99.77%
+ 224  GCA_009733255.1_Brucella_abortus_381_genomic                     0.00%    passed     99.56%
+ 225  GCA_009733275.1_Brucella_abortus_401_genomic                     0.00%    passed     99.79%
+ 226  GCA_009733285.1_Brucella_abortus_403_genomic                     0.00%    passed     99.77%
+ 227  GCA_009733335.1_Brucella_abortus_1552_genomic                    0.00%    passed     99.76%
+ 228  GCA_009733365.1_Brucella_abortus_C-550_genomic                   0.00%    passed     98.44%
+ 229  GCA_009733375.1_Brucella_abortus_C-551_genomic                   0.00%    passed     98.71%
+ 230  GCA_009733435.1_Brucella_abortus_I-12_genomic                    0.00%    passed     99.39%
+ 231  GCA_009733455.1_Brucella_abortus_I-29_genomic                    0.00%    passed     99.96%
+ 232  GCA_009733465.1_Brucella_abortus_I-34_genomic                    0.00%    passed     99.82%
+ 233  GCA_009733495.1_Brucella_abortus_I-181_genomic                   0.00%    passed     99.94%
+ 234  GCA_009789215.1_ASM978921v1_genomic                              0.00%    passed     99.98%
+ 235  GCA_009789365.1_ASM978936v1_genomic                              0.00%    passed     96.56%
+ 236  GCA_011801185.1_ASM1180118v1_genomic                             0.00%    passed     98.30%
+ 237  GCA_013425785.1_ASM1342578v1_genomic                             0.00%    passed     96.53%
+ 238  GCA_016107505.1_ASM1610750v1_genomic                             0.00%    passed     99.55%
+ 239  GCA_016126075.1_ASM1612607v1_genomic                             0.00%    passed     99.80%
+ 240  GCA_016126095.1_ASM1612609v1_genomic                             0.00%    passed     99.10%
+ 241  GCA_016126105.1_ASM1612610v1_genomic                             0.00%    passed     99.61%
+ 242  GCA_016126115.1_ASM1612611v1_genomic                             0.00%    passed     99.61%
+ 243  GCA_016126135.1_ASM1612613v1_genomic                             0.00%    passed     99.95%
+ 244  GCA_016126175.1_ASM1612617v1_genomic                             0.00%    passed     99.76%
+ 245  GCA_016126195.1_ASM1612619v1_genomic                             0.00%    passed     99.81%
+ 246  GCA_016126205.1_ASM1612620v1_genomic                             0.00%    passed     99.72%
+ 247  GCA_016126215.1_ASM1612621v1_genomic                             0.00%    passed     99.89%
+ 248  GCA_016126245.1_ASM1612624v1_genomic                             0.00%    passed     99.95%
+ 249  GCA_016483915.1_ASM1648391v1_genomic                             0.00%    passed     99.45%
+ 250  GCA_016483965.1_ASM1648396v1_genomic                             0.00%    passed     99.82%
+ 251  GCA_016483975.1_ASM1648397v1_genomic                             0.00%    passed     98.76%
+ 252  GCA_016484065.1_ASM1648406v1_genomic                             0.00%    passed     96.90%
+ 253  GCA_016484075.1_ASM1648407v1_genomic                             0.00%    passed     99.24%
+ 254  GCA_016484145.1_ASM1648414v1_genomic                             0.00%    passed     97.42%
+ 255  GCA_022426825.1_ASM2242682v1_genomic                             0.00%    passed     94.39%
+ 256  GCA_022426845.1_ASM2242684v1_genomic                             0.00%    passed     99.51%
+ 257  GCA_022426865.1_ASM2242686v1_genomic                             0.00%    passed     97.74%
+ 258  GCA_022426885.1_ASM2242688v1_genomic                             0.00%    passed     98.47%
+ 259  GCA_022426895.1_ASM2242689v1_genomic                             0.00%    passed     98.47%
+ 260  GCA_023650995.1_ASM2365099v1_genomic                             0.00%    passed     98.30%
+ 261  GCA_023651015.1_ASM2365101v1_genomic                             0.00%    passed     97.99%
+ 262  GCA_023651035.1_ASM2365103v1_genomic                             0.00%    passed     98.83%
+ 263  GCA_023651055.1_ASM2365105v1_genomic                             0.00%    passed     97.96%
+ 264  GCA_023651075.1_ASM2365107v1_genomic                             0.00%    passed     97.96%
+ 265  GCA_023651095.1_ASM2365109v1_genomic                             0.00%    passed     97.96%
+ 266  GCA_023651115.1_ASM2365111v1_genomic                             0.00%    passed     98.83%
+ 267  GCA_023651135.1_ASM2365113v1_genomic                             0.00%    passed     98.28%
+ 268  GCA_023651155.1_ASM2365115v1_genomic                             0.00%    passed     97.96%
+ 269  GCA_023651175.1_ASM2365117v1_genomic                             0.00%    passed     98.83%
+ 270  GCA_023651195.1_ASM2365119v1_genomic                             0.00%    passed     97.96%
+ 271  GCA_023651215.1_ASM2365121v1_genomic                             0.00%    passed     97.97%
+ 272  GCA_023651235.1_ASM2365123v1_genomic                             0.00%    passed     97.97%
+ 273  GCA_023651255.1_ASM2365125v1_genomic                             0.00%    passed     97.62%
+ 274  GCA_023651275.1_ASM2365127v1_genomic                             0.00%    passed     97.96%
+ 275  GCA_023651295.1_ASM2365129v1_genomic                             0.00%    passed     97.99%
+ 276  GCA_023651315.1_ASM2365131v1_genomic                             0.00%    passed     97.97%
+ 277  GCA_023651375.1_ASM2365137v1_genomic                             0.00%    passed     98.83%
+ 278  GCA_023651415.1_ASM2365141v1_genomic                             0.00%    passed     98.59%
+ 279  GCA_023651475.1_ASM2365147v1_genomic                             0.00%    passed     97.96%
+ 280  GCA_023651495.1_ASM2365149v1_genomic                             0.00%    passed     98.85%
+ 281  GCA_023651515.1_ASM2365151v1_genomic                             0.00%    passed     97.96%
+ 282  GCA_023651555.1_ASM2365155v1_genomic                             0.00%    passed     97.97%
+ 283  GCA_023651575.1_ASM2365157v1_genomic                             0.00%    passed     98.28%
+ 284  GCA_023651615.1_ASM2365161v1_genomic                             0.00%    passed     97.99%
+ 285  GCA_023651655.1_ASM2365165v1_genomic                             0.00%    passed     97.96%
+ 286  GCA_023651675.1_ASM2365167v1_genomic                             0.00%    passed     98.83%
+ 287  GCA_023651805.1_ASM2365180v1_genomic                             0.00%    passed     97.99%
+ 288  GCA_023651845.1_ASM2365184v1_genomic                             0.00%    passed     97.99%
+ 289  GCA_023704275.1_ASM2370427v1_genomic                             0.00%    passed     98.28%
+ 290  GCA_029324845.1_ASM2932484v1_genomic                             0.00%    passed     99.08%
+ 291  GCA_029324855.1_ASM2932485v1_genomic                             0.00%    passed     98.45%
+ 292  GCA_029324865.1_ASM2932486v1_genomic                             0.00%    passed     99.34%
+ 293  GCA_029324875.1_ASM2932487v1_genomic                             0.00%    passed     97.59%
+ 294  GCA_029324915.1_ASM2932491v1_genomic                             0.00%    passed     89.99%
+ 295  GCA_029324945.1_ASM2932494v1_genomic                             0.00%    passed     98.80%
+ 296  GCA_030282905.1_ASM3028290v1_genomic                             0.00%    passed     94.74%
+ 297  GCA_030761275.1_ASM3076127v1_genomic                             0.00%    passed     99.51%
+ 298  GCA_030761295.1_ASM3076129v1_genomic                             0.00%    passed     99.07%
+ 299  GCA_030761315.1_ASM3076131v1_genomic                             0.00%    passed     98.80%
+ 300  GCA_030761335.1_ASM3076133v1_genomic                             0.00%    passed     99.25%
+ 301  GCA_030761355.1_ASM3076135v1_genomic                             0.00%    passed     98.43%
+ 302  GCA_030761375.1_ASM3076137v1_genomic                             0.00%    passed     98.27%
+ 303  GCA_030761395.1_ASM3076139v1_genomic                             0.00%    passed     99.45%
+ 304  GCA_030761415.1_ASM3076141v1_genomic                             0.00%    passed     99.88%
+ 305  GCA_030761435.1_ASM3076143v1_genomic                             0.00%    passed     98.18%
+ 306  GCA_030761455.1_ASM3076145v1_genomic                             0.00%    passed     98.92%
+ 307  GCA_030761555.1_ASM3076155v1_genomic                             0.00%    passed     99.14%
+ 308  GCA_030761595.1_ASM3076159v1_genomic                             0.00%    passed     99.69%
+ 309  GCA_030761615.1_ASM3076161v1_genomic                             0.00%    passed     99.69%
+ 310  GCA_030761635.1_ASM3076163v1_genomic                             0.00%    passed     99.69%
+ 311  GCA_030761655.1_ASM3076165v1_genomic                             0.00%    passed     99.81%
+ 312  GCA_030761715.1_ASM3076171v1_genomic                             0.00%    passed     99.53%
+ 313  GCA_030761735.1_ASM3076173v1_genomic                             0.00%    passed     99.59%
+ 314  GCA_030761755.1_ASM3076175v1_genomic                             0.00%    passed     99.42%
+ 315  GCA_030761775.1_ASM3076177v1_genomic                             0.00%    passed     99.79%
+ 316  GCA_030761795.1_ASM3076179v1_genomic                             0.00%    passed     99.07%
+ 317  GCA_030761815.1_ASM3076181v1_genomic                             0.00%    passed     99.16%
+ 318  GCA_030761835.1_ASM3076183v1_genomic                             0.00%    passed     99.53%
+ 319  GCA_030761855.1_ASM3076185v1_genomic                             0.00%    passed     99.46%
+ 320  GCA_030761875.1_ASM3076187v1_genomic                             0.00%    passed     99.53%
+ 321  GCA_030761895.1_ASM3076189v1_genomic                             0.00%    passed     99.08%
+ 322  GCA_030761915.1_ASM3076191v1_genomic                             0.00%    passed     99.07%
+ 323  GCA_030761935.1_ASM3076193v1_genomic                             0.00%    passed     99.00%
+ 324  GCA_030761955.1_ASM3076195v1_genomic                             0.00%    passed     98.81%
+ 325  GCA_030761975.1_ASM3076197v1_genomic                             0.00%    passed     99.84%
+ 326  GCA_030761995.1_ASM3076199v1_genomic                             0.00%    passed     99.59%
+ 327  GCA_030762015.1_ASM3076201v1_genomic                             0.00%    passed     99.42%
+ 328  GCA_030762035.1_ASM3076203v1_genomic                             0.00%    passed     99.59%
+ 329  GCA_030762055.1_ASM3076205v1_genomic                             0.00%    passed     99.59%
+ 330  GCA_030762075.1_ASM3076207v1_genomic                             0.00%    passed     99.25%
+ 331  GCA_030762095.1_ASM3076209v1_genomic                             0.00%    passed     98.68%
+ 332  GCA_030762115.1_ASM3076211v1_genomic                             0.00%    passed     99.26%
+ 333  GCA_030762135.1_ASM3076213v1_genomic                             0.00%    passed     99.26%
+ 334  GCA_030762155.1_ASM3076215v1_genomic                             0.00%    passed     99.26%
+ 335  GCA_030762185.1_ASM3076218v1_genomic                             0.00%    passed     99.37%
+ 336  GCA_030762215.1_ASM3076221v1_genomic                             0.00%    passed     99.59%
+ 337  GCA_030762235.1_ASM3076223v1_genomic                             0.00%    passed     99.69%
+ 338  GCA_030762255.1_ASM3076225v1_genomic                             0.00%    passed     98.50%
+ 339  GCA_030762275.1_ASM3076227v1_genomic                             0.00%    passed     99.59%
+ 340  GCA_030762295.1_ASM3076229v1_genomic                             0.00%    passed     99.42%
+ 341  GCA_030762315.1_ASM3076231v1_genomic                             0.00%    passed     99.45%
+ 342  GCA_030762335.1_ASM3076233v1_genomic                             0.00%    passed     99.34%
+ 343  GCA_030762355.1_ASM3076235v1_genomic                             0.00%    passed     99.33%
+ 344  GCA_030762375.1_ASM3076237v1_genomic                             0.00%    passed     99.70%
+ 345  GCA_030762395.1_ASM3076239v1_genomic                             0.00%    passed     99.29%
+ 346  GCA_030762415.1_ASM3076241v1_genomic                             0.00%    passed     99.77%
+ 347  GCA_030762435.1_ASM3076243v1_genomic                             0.00%    passed     99.33%
+ 348  GCA_030762555.1_ASM3076255v1_genomic                             0.00%    passed     99.69%
+ 349  GCA_032424095.1_ASM3242409v1_genomic                             0.00%    passed     99.05%
+ 350  GCA_036287805.1_ASM3628780v1_genomic                             0.00%    passed     97.53%
+ 351  GCA_037450695.1_ASM3745069v1_genomic                             0.00%    passed     99.79%
+ 352  GCA_038420195.1_ASM3842019v1_genomic                             0.00%    passed     98.68%
+ 353  GCA_039649575.1_ASM3964957v1_genomic                             0.00%    passed     98.99%
+ 354  GCA_039649615.1_ASM3964961v1_genomic                             0.00%    passed     94.76%
+ 355  GCA_039748015.1_ASM3974801v1_genomic                             0.00%    passed     97.66%
+ 356  GCA_043420855.1_ASM4342085v1_genomic                             0.00%    passed     99.59%
+ 357  GCA_043420865.1_ASM4342086v1_genomic                             0.00%    passed     99.59%
+ 358  GCA_043420895.1_ASM4342089v1_genomic                             0.00%    passed     96.94%
+ 359  GCA_043420995.1_ASM4342099v1_genomic                             0.00%    passed     99.88%
+ 360  GCA_050496115.1_ASM5049611v1_genomic                             0.00%    passed     99.76%
+ 361  GCA_050496215.1_ASM5049621v1_genomic                             0.00%    passed     99.62%
+ 362  GCA_050496375.1_ASM5049637v1_genomic                             0.00%    passed     97.01%
+ 363  GCA_050496385.1_ASM5049638v1_genomic                             0.00%    passed     99.78%
+ 364  GCA_050497015.1_ASM5049701v1_genomic                             0.00%    passed     97.98%
+ 365  GCA_050497565.1_ASM5049756v1_genomic                             0.00%    passed     97.13%
+ 366  GCA_050497595.1_ASM5049759v1_genomic                             0.00%    passed     97.68%
+ 367  GCA_050498085.1_ASM5049808v1_genomic                             0.00%    passed     49.05%
+ 368  GCA_050498095.1_ASM5049809v1_genomic                             0.00%    passed     98.68%
+ 369  GCA_900095085.1_14913_1_10_genomic                               0.00%    passed     98.83%
+ 370  GCA_900446005.1_58116_B01_genomic                                0.00%    passed     98.79%
+ 371  GCA_900446015.1_58932_C01_genomic                                0.00%    passed     98.71%
+ 372  GCA_900446025.1_58932_E01_genomic                                0.00%    passed     99.48%
+ 373  GCA_900446045.1_58932_D01_genomic                                0.00%    passed     98.39%
+ 374  GCA_900446055.1_59014_A01_genomic                                0.00%    passed     98.89%
+ 375  GCA_900446065.1_58932_F01_genomic                                0.00%    passed     97.99%
+ 376  GCA_963990305.1_FF10_0221.5_genomic                              0.00%    passed      6.72%
+ 377  GCA_965231655.1_BA676_genomic                                    0.00%    passed     97.55%
+ 378  GCA_965231665.1_BAB19_genomic                                    0.00%    passed     99.06%
+ 379  GCA_965231675.1_BA284_genomic                                    0.00%    passed     97.91%
+ 380  GCA_965231685.1_BA571_genomic                                    0.00%    passed     97.55%
+ 381  GCA_965231695.1_BA956_genomic                                    0.00%    passed     97.55%
+ 382  GCA_965231705.1_BA032_genomic                                    0.00%    passed     97.91%
+ 383  GCA_965231715.1_BA849_genomic                                    0.00%    passed     97.91%
+ 384  Outgroup                                                         0.00%    passed     98.11%
+ 385  Reference                                                        0.00%    passed     94.80%
+****  TOTAL                                                            0.00%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: GCA_000740175.1_ASM74017v1_genomic is identical to GCA_000157675.1_ASM15767v1_genomic but kept for subsequent analysis
+NOTE: GCA_000740135.1_ASM74013v1_genomic is identical to GCA_000157695.1_ASM15769v1_genomic but kept for subsequent analysis
+NOTE: GCA_000740155.1_ASM74015v1_genomic is identical to GCA_000157715.1_ASM15771v1_genomic but kept for subsequent analysis
+NOTE: GCA_000740195.1_ASM74019v1_genomic is identical to GCA_000158795.1_ASM15879v1_genomic but kept for subsequent analysis
+NOTE: Outgroup is identical to GCA_000182625.1_ASM18262v1_genomic but kept for subsequent analysis
+NOTE: GCA_000365665.1_Bruc_abor_NI240_V1_genomic is identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic but kept for subsequent analysis
+NOTE: GCA_000740375.1_ASM74037v1_genomic is identical to GCA_000365745.1_Bruc_abor_F3_01-0300_V1_genomic but kept for subsequent analysis
+NOTE: GCA_000480235.1_Bruc_abor_07-0994-2411_V1_genomic is identical to GCA_000370065.1_Bruc_abor_63_294_V1_genomic but kept for subsequent analysis
+NOTE: GCA_000414015.1_Bruc_abor_biovar_1_82-2330_V1_genomic is identical to GCA_000413655.1_Bruc_abor_biovar_1_90-0742_V1_genomic but kept for subsequent analysis
+NOTE: GCA_002291225.1_ASM229122v1_genomic is identical to GCA_001401945.1_ASM140194v1_genomic but kept for subsequent analysis
+NOTE: GCA_001402025.1_ASM140202v1_genomic is identical to GCA_001401995.1_ASM140199v1_genomic but kept for subsequent analysis
+NOTE: GCA_023651055.1_ASM2365105v1_genomic is identical to GCA_002291345.1_ASM229134v1_genomic but kept for subsequent analysis
+NOTE: GCA_003194765.1_ASM319476v1_genomic is identical to GCA_003194755.1_ASM319475v1_genomic but kept for subsequent analysis
+NOTE: GCA_003984745.1_ASM398474v1_genomic is identical to GCA_003965935.1_ASM396593v1_genomic but kept for subsequent analysis
+NOTE: GCA_016484075.1_ASM1648407v1_genomic is identical to GCA_009728165.1_B_abortus_str_240_genomic but kept for subsequent analysis
+NOTE: GCA_016126115.1_ASM1612611v1_genomic is identical to GCA_016126105.1_ASM1612610v1_genomic but kept for subsequent analysis
+NOTE: GCA_022426895.1_ASM2242689v1_genomic is identical to GCA_022426885.1_ASM2242688v1_genomic but kept for subsequent analysis
+NOTE: GCA_023651295.1_ASM2365129v1_genomic is identical to GCA_023651015.1_ASM2365101v1_genomic but kept for subsequent analysis
+NOTE: GCA_023651115.1_ASM2365111v1_genomic is identical to GCA_023651035.1_ASM2365103v1_genomic but kept for subsequent analysis
+NOTE: GCA_023651375.1_ASM2365137v1_genomic is identical to GCA_023651175.1_ASM2365117v1_genomic but kept for subsequent analysis
+NOTE: GCA_023651275.1_ASM2365127v1_genomic is identical to GCA_023651195.1_ASM2365119v1_genomic but kept for subsequent analysis
+NOTE: GCA_023651235.1_ASM2365123v1_genomic is identical to GCA_023651215.1_ASM2365121v1_genomic but kept for subsequent analysis
+NOTE: GCA_023704275.1_ASM2370427v1_genomic is identical to GCA_023651575.1_ASM2365157v1_genomic but kept for subsequent analysis
+NOTE: GCA_030761615.1_ASM3076161v1_genomic is identical to GCA_030761595.1_ASM3076159v1_genomic but kept for subsequent analysis
+NOTE: GCA_030761995.1_ASM3076199v1_genomic is identical to GCA_030761735.1_ASM3076173v1_genomic but kept for subsequent analysis
+NOTE: GCA_030762015.1_ASM3076201v1_genomic is identical to GCA_030761755.1_ASM3076175v1_genomic but kept for subsequent analysis
+NOTE: GCA_030761915.1_ASM3076191v1_genomic is identical to GCA_030761795.1_ASM3076179v1_genomic but kept for subsequent analysis
+NOTE: GCA_030762055.1_ASM3076205v1_genomic is identical to GCA_030762035.1_ASM3076203v1_genomic but kept for subsequent analysis
+NOTE: GCA_038420195.1_ASM3842019v1_genomic is identical to GCA_030762095.1_ASM3076209v1_genomic but kept for subsequent analysis
+NOTE: GCA_030762435.1_ASM3076243v1_genomic is identical to GCA_030762355.1_ASM3076235v1_genomic but kept for subsequent analysis
+NOTE: GCA_043420865.1_ASM4342086v1_genomic is identical to GCA_043420855.1_ASM4342085v1_genomic but kept for subsequent analysis
+NOTE: GCA_965231685.1_BA571_genomic is identical to GCA_965231655.1_BA676_genomic but kept for subsequent analysis
+NOTE: GCA_965231705.1_BA032_genomic is identical to GCA_965231675.1_BA284_genomic but kept for subsequent analysis
+NOTE: 40 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: GCA_000740215.1_ASM74021v1_genomic (identical to GCA_000157675.1_ASM15767v1_genomic) is ignored but added at the end
+NOTE: GCA_000740315.1_ASM74031v1_genomic (identical to GCA_000157715.1_ASM15771v1_genomic) is ignored but added at the end
+NOTE: GCA_000365685.1_Bruc_abor_NI388_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000365825.1_Bruc_abor_NI492_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366185.1_Bruc_abor_NI380_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366645.1_Bruc_abor_NI518_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366665.1_Bruc_abor_NI628_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366705.1_Bruc_abor_NI639_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366725.1_Bruc_abor_NI622_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366745.1_Bruc_abor_NI613_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366765.1_Bruc_abor_NI633_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366785.1_Bruc_abor_NI645_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366805.1_Bruc_abor_NI649_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000370505.1_Bruc_abor_NI352_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000370545.1_Bruc_abor_NI495a_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_023651075.1_ASM2365107v1_genomic (identical to GCA_002291345.1_ASM229134v1_genomic) is ignored but added at the end
+NOTE: GCA_023651095.1_ASM2365109v1_genomic (identical to GCA_002291345.1_ASM229134v1_genomic) is ignored but added at the end
+NOTE: GCA_023651155.1_ASM2365115v1_genomic (identical to GCA_002291345.1_ASM229134v1_genomic) is ignored but added at the end
+NOTE: GCA_023651475.1_ASM2365147v1_genomic (identical to GCA_002291345.1_ASM229134v1_genomic) is ignored but added at the end
+NOTE: GCA_023651515.1_ASM2365151v1_genomic (identical to GCA_002291345.1_ASM229134v1_genomic) is ignored but added at the end
+NOTE: GCA_023651655.1_ASM2365165v1_genomic (identical to GCA_002291345.1_ASM229134v1_genomic) is ignored but added at the end
+NOTE: GCA_003194795.1_ASM319479v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_003194805.1_ASM319480v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_003194875.1_ASM319487v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_003194895.1_ASM319489v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_003253375.1_ASM325337v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_004137225.1_ASM413722v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_004137325.1_ASM413732v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_004168645.1_ASM416864v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_023651615.1_ASM2365161v1_genomic (identical to GCA_023651015.1_ASM2365101v1_genomic) is ignored but added at the end
+NOTE: GCA_023651675.1_ASM2365167v1_genomic (identical to GCA_023651175.1_ASM2365117v1_genomic) is ignored but added at the end
+NOTE: GCA_023651315.1_ASM2365131v1_genomic (identical to GCA_023651215.1_ASM2365121v1_genomic) is ignored but added at the end
+NOTE: GCA_030761635.1_ASM3076163v1_genomic (identical to GCA_030761595.1_ASM3076159v1_genomic) is ignored but added at the end
+NOTE: GCA_030762555.1_ASM3076255v1_genomic (identical to GCA_030761595.1_ASM3076159v1_genomic) is ignored but added at the end
+NOTE: GCA_030762215.1_ASM3076221v1_genomic (identical to GCA_030761735.1_ASM3076173v1_genomic) is ignored but added at the end
+NOTE: GCA_030762275.1_ASM3076227v1_genomic (identical to GCA_030761735.1_ASM3076173v1_genomic) is ignored but added at the end
+NOTE: GCA_030762295.1_ASM3076229v1_genomic (identical to GCA_030761755.1_ASM3076175v1_genomic) is ignored but added at the end
+NOTE: GCA_050498095.1_ASM5049809v1_genomic (identical to GCA_030762095.1_ASM3076209v1_genomic) is ignored but added at the end
+NOTE: GCA_965231695.1_BA956_genomic (identical to GCA_965231655.1_BA676_genomic) is ignored but added at the end
+NOTE: GCA_965231715.1_BA849_genomic (identical to GCA_965231675.1_BA284_genomic) is ignored but added at the end
+Alignment was printed to fasta_clean.core.aln.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to fasta_clean.core.aln.uniqueseq.phy
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 2.200 seconds
+Measuring multi-threading efficiency up to 384 CPU cores
+Increase to 10 rounds for branch lengths
+56 trees examined
+Threads: 1 / Time: 387.398 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -505560
+Threads: 2 / Time: 267.044 sec / Speedup: 1.451 / Efficiency: 73% / LogL: -505560
+Threads: 3 / Time: 190.004 sec / Speedup: 2.039 / Efficiency: 68% / LogL: -505560
+Threads: 4 / Time: 147.188 sec / Speedup: 2.632 / Efficiency: 66% / LogL: -505560
+Threads: 5 / Time: 138.851 sec / Speedup: 2.790 / Efficiency: 56% / LogL: -505560
+Threads: 6 / Time: 168.910 sec / Speedup: 2.294 / Efficiency: 38% / LogL: -505560
+BEST NUMBER OF THREADS: 5
+
+Perform fast likelihood tree search using GTR+ASC+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -95110.118
+2. Current log-likelihood: -95108.460
+Optimal log-likelihood: -95108.286
+Rate parameters:  A-C: 1.10352  A-G: 2.49542  A-T: 0.83858  C-G: 0.20407  C-T: 2.37815  G-T: 1.00000
+Base frequencies:  A: 0.137  C: 0.357  G: 0.361  T: 0.145
+Gamma shape alpha: 18.559
+Parameters optimization took 2 rounds (3.382 sec)
+Time for fast ML tree search: 51.136 seconds
+
+NOTE: ModelFinder requires 285 MB RAM!
+ModelFinder will test up to 484 DNA models (sample size: 12951) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GTR+F         106558.223   695 214506.447   214585.389   219697.352
+  2  GTR+F+ASC     95112.527    695 191615.055   191693.997   196805.960
+  3  GTR+F+G4      106562.506   696 214517.013   214596.189   219715.387
+  4  GTR+F+ASC+G4  95107.675    696 191607.351   191686.527   196805.725
+  5  GTR+F+R2      106558.396   697 214510.793   214590.203   219716.636
+  6  GTR+F+R3      106558.388   699 214514.777   214594.656   219735.557
+ 14  GTR+F+ASC+R2  94929.003    697 191252.006   191331.416   196457.849
+ 15  GTR+F+ASC+R3  94898.396    699 191194.793   191274.672   196415.573
+WARNING: Log-likelihood -95095.8 of GTR+F+ASC+R4 worse than GTR+F+ASC+R3 -94898.4
+ 16  GTR+F+ASC+R4  95095.809    701 191593.617   191673.967   196829.336
+ 23  SYM           106724.663   692 214833.327   214911.570   220001.825
+ 24  SYM+ASC       95148.540    692 191681.080   191759.324   196849.579
+ 26  SYM+ASC+G4    95101.161    693 191588.323   191666.799   196764.290
+ 36  SYM+ASC+R2    94978.187    694 191344.374   191423.083   196527.810
+ 37  SYM+ASC+R3    94955.984    696 191303.968   191383.144   196502.342
+WARNING: Log-likelihood -95134.2 of SYM+ASC+R4 worse than SYM+ASC+R3 -94956
+ 38  SYM+ASC+R4    95134.204    698 191664.408   191744.053   196877.720
+ 45  TVM+F         106560.223   694 214508.446   214587.155   219691.882
+ 46  TVM+F+ASC     95131.773    694 191651.546   191730.256   196834.983
+ 48  TVM+F+ASC+G4  95051.046    695 191492.093   191571.035   196682.998
+ 58  TVM+F+ASC+R2  94910.452    696 191212.904   191292.080   196411.278
+ 59  TVM+F+ASC+R3  94900.396    698 191196.792   191276.437   196410.104
+WARNING: Log-likelihood -95090.9 of TVM+F+ASC+R4 worse than TVM+F+ASC+R3 -94900.4
+ 60  TVM+F+ASC+R4  95090.852    700 191581.704   191661.819   196809.954
+ 67  TVMe          106724.715   691 214831.430   214909.442   219992.460
+ 68  TVMe+ASC      95146.984    691 191675.967   191753.979   196836.997
+ 70  TVMe+ASC+G4   95101.113    692 191586.225   191664.469   196754.723
+ 80  TVMe+ASC+R2   94978.275    693 191342.550   191421.026   196518.517
+ 81  TVMe+ASC+R3   94956.426    695 191302.851   191381.794   196493.757
+WARNING: Log-likelihood -95129.8 of TVMe+ASC+R4 worse than TVMe+ASC+R3 -94956.4
+ 82  TVMe+ASC+R4   95129.755    697 191653.511   191732.921   196859.354
+ 89  TIM3+F        107478.402   693 216342.803   216421.280   221518.771
+ 90  TIM3+F+ASC    96028.102    693 193442.203   193520.680   198618.171
+ 92  TIM3+F+ASC+G4 95959.826    694 193307.652   193386.361   198491.088
+102  TIM3+F+ASC+R2 95822.139    695 193034.279   193113.221   198225.184
+103  TIM3+F+ASC+R3 95808.224    697 193010.449   193089.859   198216.292
+WARNING: Log-likelihood -95988.5 of TIM3+F+ASC+R4 worse than TIM3+F+ASC+R3 -95808.2
+104  TIM3+F+ASC+R4 95988.533    699 193375.066   193454.945   198595.847
+111  TIM3e         107172.697   690 215725.394   215803.173   220878.954
+112  TIM3e+ASC     95629.933    690 192639.866   192717.646   197793.427
+114  TIM3e+ASC+G4  95583.138    691 192548.277   192626.288   197709.306
+124  TIM3e+ASC+R2  95459.395    692 192302.791   192381.035   197471.289
+125  TIM3e+ASC+R3  95437.757    694 192263.515   192342.224   197446.951
+WARNING: Log-likelihood -95611.6 of TIM3e+ASC+R4 worse than TIM3e+ASC+R3 -95437.8
+126  TIM3e+ASC+R4  95611.589    696 192615.177   192694.353   197813.551
+133  TIM2+F        107378.898   693 216143.796   216222.272   221319.763
+134  TIM2+F+ASC    95928.099    693 193242.197   193320.674   198418.165
+136  TIM2+F+ASC+G4 95857.754    694 193103.507   193182.216   198286.943
+146  TIM2+F+ASC+R2 95719.439    695 192828.877   192907.820   198019.782
+147  TIM2+F+ASC+R3 95707.542    697 192809.084   192888.494   198014.927
+WARNING: Log-likelihood -95884.1 of TIM2+F+ASC+R4 worse than TIM2+F+ASC+R3 -95707.5
+148  TIM2+F+ASC+R4 95884.099    699 193166.198   193246.077   198386.979
+155  TIM2e         107148.488   690 215676.976   215754.756   220830.536
+156  TIM2e+ASC     95636.388    690 192652.777   192730.556   197806.337
+158  TIM2e+ASC+G4  95589.332    691 192560.663   192638.675   197721.693
+168  TIM2e+ASC+R2  95465.555    692 192315.110   192393.354   197483.609
+169  TIM2e+ASC+R3  95444.049    694 192276.098   192354.807   197459.534
+WARNING: Log-likelihood -95618.5 of TIM2e+ASC+R4 worse than TIM2e+ASC+R3 -95444
+170  TIM2e+ASC+R4  95618.511    696 192629.022   192708.198   197827.396
+177  TIM+F         106810.779   693 215007.558   215086.034   220183.525
+178  TIM+F+ASC     95395.916    693 192177.831   192256.308   197353.799
+180  TIM+F+ASC+G4  95324.739    694 192037.479   192116.188   197220.915
+190  TIM+F+ASC+R2  95186.970    695 191763.940   191842.882   196954.845
+191  TIM+F+ASC+R3  95175.330    697 191744.659   191824.069   196950.502
+WARNING: Log-likelihood -95345.3 of TIM+F+ASC+R4 worse than TIM+F+ASC+R3 -95175.3
+192  TIM+F+ASC+R4  95345.349    699 192088.697   192168.576   197309.478
+199  TIMe          106758.861   690 214897.722   214975.502   220051.283
+200  TIMe+ASC      95192.979    690 191765.958   191843.738   196919.519
+202  TIMe+ASC+G4   95144.694    691 191671.389   191749.400   196832.418
+212  TIMe+ASC+R2   95020.384    692 191424.767   191503.011   196593.265
+213  TIMe+ASC+R3   94999.344    694 191386.688   191465.397   196570.124
+WARNING: Log-likelihood -95181.9 of TIMe+ASC+R4 worse than TIMe+ASC+R3 -94999.3
+214  TIMe+ASC+R4   95181.924    696 191755.848   191835.024   196954.222
+221  TPM3u+F       107480.466   692 216344.932   216423.176   221513.430
+222  TPM3u+F+ASC   96030.071    692 193444.142   193522.386   198612.640
+224  TPM3u+F+ASC+G4 95961.693    693 193309.386   193387.862   198485.353
+234  TPM3u+F+ASC+R2 95824.098    694 193036.197   193114.906   198219.633
+235  TPM3u+F+ASC+R3 95810.195    696 193012.391   193091.567   198210.765
+WARNING: Log-likelihood -95992.4 of TPM3u+F+ASC+R4 worse than TPM3u+F+ASC+R3 -95810.2
+236  TPM3u+F+ASC+R4 95992.375    698 193380.749   193460.393   198594.061
+243  TPM3          107172.738   689 215723.477   215801.025   220869.569
+244  TPM3+ASC      95629.938    689 192637.876   192715.424   197783.967
+246  TPM3+ASC+G4   95583.119    690 192546.238   192624.018   197699.799
+256  TPM3+ASC+R2   95459.398    691 192300.796   192378.807   197461.825
+257  TPM3+ASC+R3   95437.755    693 192261.510   192339.987   197437.478
+WARNING: Log-likelihood -95611.6 of TPM3+ASC+R4 worse than TPM3+ASC+R3 -95437.8
+258  TPM3+ASC+R4   95611.600    695 192613.199   192692.141   197804.104
+265  TPM2u+F       107380.891   692 216145.783   216224.027   221314.281
+266  TPM2u+F+ASC   95930.369    692 193244.739   193322.982   198413.237
+268  TPM2u+F+ASC+G4 95860.212    693 193106.424   193184.900   198282.391
+278  TPM2u+F+ASC+R2 95721.736    694 192831.472   192910.182   198014.909
+279  TPM2u+F+ASC+R3 95709.753    696 192811.507   192890.683   198009.881
+WARNING: Log-likelihood -95886.1 of TPM2u+F+ASC+R4 worse than TPM2u+F+ASC+R3 -95709.8
+280  TPM2u+F+ASC+R4 95886.065    698 193168.130   193247.775   198381.442
+287  TPM2          107148.554   689 215675.108   215752.656   220821.200
+288  TPM2+ASC      95636.397    689 192650.793   192728.341   197796.885
+290  TPM2+ASC+G4   95589.329    690 192558.658   192636.438   197712.218
+300  TPM2+ASC+R2   95465.562    691 192313.125   192391.136   197474.154
+301  TPM2+ASC+R3   95444.060    693 192274.121   192352.597   197450.088
+WARNING: Log-likelihood -95619.2 of TPM2+ASC+R4 worse than TPM2+ASC+R3 -95444.1
+302  TPM2+ASC+R4   95619.201    695 192628.401   192707.344   197819.306
+309  K3Pu+F        106812.811   692 215009.622   215087.865   220178.120
+310  K3Pu+F+ASC    95398.020    692 192180.040   192258.284   197348.539
+312  K3Pu+F+ASC+G4 95326.871    693 192039.743   192118.219   197215.710
+322  K3Pu+F+ASC+R2 95189.076    694 191766.153   191844.862   196949.589
+323  K3Pu+F+ASC+R3 95177.405    696 191746.809   191825.985   196945.183
+WARNING: Log-likelihood -95364.7 of K3Pu+F+ASC+R4 worse than K3Pu+F+ASC+R3 -95177.4
+324  K3Pu+F+ASC+R4 95364.708    698 192125.415   192205.060   197338.727
+331  K3P           106758.909   689 214895.818   214973.367   220041.910
+332  K3P+ASC       95192.982    689 191763.965   191841.513   196910.056
+334  K3P+ASC+G4    95144.695    690 191669.390   191747.170   196822.950
+344  K3P+ASC+R2    95020.384    691 191422.767   191500.779   196583.797
+345  K3P+ASC+R3    94999.344    693 191384.687   191463.164   196560.655
+WARNING: Log-likelihood -95234.3 of K3P+ASC+R4 worse than K3P+ASC+R3 -94999.3
+346  K3P+ASC+R4    95234.256    695 191858.512   191937.454   197049.417
+353  TN+F          107813.405   692 217010.810   217089.053   222179.308
+354  TN+F+ASC      96355.071    692 194094.143   194172.387   199262.641
+356  TN+F+ASC+G4   96294.131    693 193974.262   194052.739   199150.230
+366  TN+F+ASC+R2   96159.802    694 193707.604   193786.314   198891.041
+367  TN+F+ASC+R3   96143.445    696 193678.890   193758.066   198877.264
+WARNING: Log-likelihood -96363 of TN+F+ASC+R4 worse than TN+F+ASC+R3 -96143.4
+368  TN+F+ASC+R4   96362.962    698 194121.924   194201.568   199335.236
+375  TNe           107222.183   689 215822.365   215899.914   220968.457
+376  TNe+ASC       95645.750    689 192669.500   192747.049   197815.592
+378  TNe+ASC+G4    95597.635    690 192575.271   192653.050   197728.831
+388  TNe+ASC+R2    95473.220    691 192328.440   192406.451   197489.469
+389  TNe+ASC+R3    95452.055    693 192290.110   192368.586   197466.077
+WARNING: Log-likelihood -95695.5 of TNe+ASC+R4 worse than TNe+ASC+R3 -95452.1
+390  TNe+ASC+R4    95695.470    695 192780.940   192859.883   197971.845
+397  HKY+F         107815.425   691 217012.850   217090.861   222173.879
+398  HKY+F+ASC     96357.173    691 194096.346   194174.357   199257.375
+400  HKY+F+ASC+G4  96296.257    692 193976.513   194054.757   199145.012
+410  HKY+F+ASC+R2  96161.910    693 193709.820   193788.297   198885.788
+411  HKY+F+ASC+R3  96145.519    695 193681.038   193759.981   198871.944
+WARNING: Log-likelihood -96363.7 of HKY+F+ASC+R4 worse than HKY+F+ASC+R3 -96145.5
+412  HKY+F+ASC+R4  96363.736    697 194121.472   194200.882   199327.315
+419  K2P           107222.230   688 215820.461   215897.778   220959.083
+420  K2P+ASC       95645.750    688 192667.501   192744.818   197806.123
+422  K2P+ASC+G4    95597.636    689 192573.271   192650.820   197719.363
+432  K2P+ASC+R2    95473.219    690 192326.439   192404.219   197479.999
+433  K2P+ASC+R3    95452.055    692 192288.110   192366.354   197456.608
+WARNING: Log-likelihood -95631.6 of K2P+ASC+R4 worse than K2P+ASC+R3 -95452.1
+434  K2P+ASC+R4    95631.647    694 192651.295   192730.004   197834.731
+441  F81+F         111083.080   690 223546.160   223623.939   228699.720
+442  F81+F+ASC     99527.836    690 200435.672   200513.451   205589.232
+444  F81+F+ASC+G4  99477.305    691 200336.610   200414.622   205497.639
+454  F81+F+ASC+R2  99350.305    692 200084.611   200162.855   205253.109
+455  F81+F+ASC+R3  99330.133    694 200048.266   200126.976   205231.703
+WARNING: Log-likelihood -99553.8 of F81+F+ASC+R4 worse than F81+F+ASC+R3 -99330.1
+456  F81+F+ASC+R4  99553.779    696 200499.559   200578.735   205697.933
+463  JC            109550.759   687 220475.518   220552.605   225606.672
+464  JC+ASC        97934.383    687 197242.765   197319.852   202373.919
+466  JC+ASC+G4     97886.899    688 197149.798   197227.115   202288.420
+476  JC+ASC+R2     97763.235    689 196904.469   196982.018   202050.561
+477  JC+ASC+R3     97741.907    691 196865.814   196943.825   202026.843
+WARNING: Log-likelihood -97925.2 of JC+ASC+R4 worse than JC+ASC+R3 -97741.9
+478  JC+ASC+R4     97925.199    693 197236.398   197314.874   202412.365
+Akaike Information Criterion:           GTR+F+ASC+R3
+Corrected Akaike Information Criterion: GTR+F+ASC+R3
+Bayesian Information Criterion:         TVM+F+ASC+R3
+Best-fit model: TVM+F+ASC+R3 chosen according to BIC
+
+All model information printed to fasta_clean.core.aln.model.gz
+CPU time for ModelFinder: 21464.701 seconds (5h:57m:44s)
+Wall-clock time for ModelFinder: 5011.816 seconds (1h:23m:31s)
+
+NOTE: 85 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -94900.396
+Optimal log-likelihood: -94900.395
+Rate parameters:  A-C: 1.10162  A-G: 2.43298  A-T: 0.83093  C-G: 0.20666  C-T: 2.43298  G-T: 1.00000
+Base frequencies:  A: 0.137  C: 0.357  G: 0.361  T: 0.145
+Site proportion and rates:  (0.485,0.965) (0.515,0.965) (0.001,64.381)
+Parameters optimization took 1 rounds (1.002 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.286688 secs using 485.2% CPU
+Computing ML distances took 0.308761 sec (of wall-clock time) 1.448207 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.027301 secs using 194.6% CPU
+Computing RapidNJ tree took 10.879161 sec (of wall-clock time) 17.763561 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -96328.447
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 182.183 second
+Computing log-likelihood of 98 initial trees ... 34.069 seconds
+Current best score: -94900.395
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -94900.394
+Iteration 10 / LogL: -94956.461 / Time: 1h:31m:3s
+Iteration 20 / LogL: -94956.302 / Time: 1h:36m:5s
+Finish initializing candidate tree set (20)
+Current best tree score: -94900.394 / CPU time: 733.017
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -94979.730 / Time: 1h:37m:57s (0h:35m:19s left)
+Iteration 40 / LogL: -94986.719 / Time: 1h:41m:23s (0h:27m:56s left)
+Iteration 50 / LogL: -95045.532 / Time: 1h:42m:47s (0h:20m:2s left)
+Iteration 60 / LogL: -94966.903 / Time: 1h:44m:59s (0h:14m:54s left)
+Iteration 70 / LogL: -94974.119 / Time: 1h:46m:22s (0h:10m:15s left)
+Iteration 80 / LogL: -94996.122 / Time: 1h:47m:47s (0h:6m:27s left)
+Iteration 90 / LogL: -95139.509 / Time: 1h:49m:0s (0h:3m:8s left)
+Iteration 100 / LogL: -95009.637 / Time: 1h:50m:34s (0h:0m:16s left)
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 1h:51m:5s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -94900.394
+Optimal log-likelihood: -94900.394
+Rate parameters:  A-C: 1.10163  A-G: 2.43301  A-T: 0.83093  C-G: 0.20629  C-T: 2.43301  G-T: 1.00000
+Base frequencies:  A: 0.137  C: 0.357  G: 0.361  T: 0.145
+Site proportion and rates:  (0.485,0.965) (0.515,0.965) (0.001,64.385)
+Parameters optimization took 1 rounds (1.183 sec)
+BEST SCORE FOUND : -94900.394
+Total tree length: 0.023
+
+Total number of iterations: 102
+CPU time used for tree search: 7385.593 sec (2h:3m:5s)
+Wall-clock time used for tree search: 1632.854 sec (0h:27m:12s)
+Total CPU time used: 28921.055 sec (8h:2m:1s)
+Total wall-clock time used: 6666.768 sec (1h:51m:6s)
+
+Analysis results written to: 
+  IQ-TREE report:                fasta_clean.core.aln.iqtree
+  Maximum-likelihood tree:       fasta_clean.core.aln.treefile
+  Likelihood distances:          fasta_clean.core.aln.mldist
+  Screen log file:               fasta_clean.core.aln.log
+
+Date and Time: Sun Jan 25 21:06:42 2026
+TVM+F+ASC+R3
+IQ-TREE multicore version 2.3.3 COVID-edition for Linux x86 64-bit built Apr 25 2024
+Developed by Bui Quang Minh, James Barbetti, Nguyen Lam Tung, Olga Chernomor,
+Heiko Schmidt, Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    [HOST_REDACTED] (AVX512, FMA3, 6045 GB RAM)
+Command: iqtree -s fasta_clean.core.aln -bb 1000 -nt AUTO -m TVM+F+ASC+R3
+Seed:    716665 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Jan 25 21:06:42 2026
+Kernel:  AVX+FMA - auto-detect threads (384 CPU cores detected)
+
+Reading alignment file fasta_clean.core.aln ... Fasta format detected
+Reading fasta file: done in 0.447213 secs using 51.29% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 385 sequences with 12951 columns, 2552 distinct patterns
+7018 parsimony-informative, 5933 singleton sites, 0 constant sites
+                                                               Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.0972153 secs using 7267% CPU
+   1  GCA_000008145.1_ASM814v1_genomic                                 0.00%    passed     99.63%
+   2  GCA_000018725.1_ASM1872v1_genomic                                0.00%    passed     98.68%
+   3  GCA_000054005.1_ASM5400v1_genomic                                0.00%    passed     98.56%
+   4  GCA_000157675.1_ASM15767v1_genomic                               0.00%    passed     97.53%
+   5  GCA_000157695.1_ASM15769v1_genomic                               0.00%    passed     95.86%
+   6  GCA_000157715.1_ASM15771v1_genomic                               0.00%    passed     49.46%
+   7  GCA_000157735.1_ASM15773v1_genomic                               0.00%    passed     98.61%
+   8  GCA_000158795.1_ASM15879v1_genomic                               0.00%    passed     95.20%
+   9  GCA_000160255.1_ASM16025v1_genomic                               0.00%    passed     99.06%
+  10  GCA_000163115.1_ASM16311v1_genomic                               0.00%    passed     96.87%
+  11  GCA_000182625.1_ASM18262v1_genomic                               0.00%    passed     98.11%
+  12  GCA_000238175.1_ASM23817v1_genomic                               0.00%    passed     99.60%
+  13  GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic                  0.00%    passed     98.51%
+  14  GCA_000245855.1_Bruc_abor_bv1_NI486_V1_genomic                   0.00%    passed     98.80%
+  15  GCA_000245875.1_Bruc_abor_bv1_NI474_V1_genomic                   0.00%    passed     98.73%
+  16  GCA_000245895.1_Bruc_abor_bv1_NI488_V1_genomic                   0.00%    passed     98.57%
+  17  GCA_000245915.1_Bruc_abor_bv1_NI010_V1_genomic                   0.00%    passed     98.06%
+  18  GCA_000245935.1_Bruc_abor_bv1_NI016_V1_genomic                   0.00%    passed     98.60%
+  19  GCA_000245955.1_Bruc_abor_bv1_NI021_V1_genomic                   0.00%    passed     98.19%
+  20  GCA_000245975.1_Bruc_abor_bv1_NI259_V1_genomic                   0.00%    passed     98.96%
+  21  GCA_000250835.2_ASM25083v2_genomic                               0.00%    passed     97.23%
+  22  GCA_000292025.2_ASM29202v2_genomic                               0.00%    passed     97.26%
+  23  GCA_000298635.1_V1.0_of_Brucella_abortus_bv.1_str_134_genomic    0.00%    passed     97.29%
+  24  GCA_000365605.1_Bruc_abor_F2_06-8_V1_genomic                     0.00%    passed     99.01%
+  25  GCA_000365625.1_Bruc_abor_LEVI237_V1_genomic                     0.00%    passed     99.85%
+  26  GCA_000365645.1_Bruc_abor_levi_gila_V1_genomic                   0.00%    passed     96.77%
+  27  GCA_000365665.1_Bruc_abor_NI240_V1_genomic                       0.00%    passed     98.51%
+  28  GCA_000365685.1_Bruc_abor_NI388_V1_genomic                       0.00%    passed     98.51%
+  29  GCA_000365725.1_Bruc_abor_F3_07-1_V1_genomic                     0.00%    passed     98.58%
+  30  GCA_000365745.1_Bruc_abor_F3_01-0300_V1_genomic                  0.00%    passed     98.37%
+  31  GCA_000365765.1_Bruc_abor_F6_05-2_V1_genomic                     0.00%    passed     23.37%
+  32  GCA_000365785.1_Bruc_abor_F1_06-B1_V1_genomic                    0.00%    passed     97.10%
+  33  GCA_000365805.1_Bruc_abor_NI274_V1_genomic                       0.00%    passed     98.57%
+  34  GCA_000365825.1_Bruc_abor_NI492_V1_genomic                       0.00%    passed     98.51%
+  35  GCA_000366025.1_Bruc_abor_RB51_V1_genomic                        0.00%    passed     98.24%
+  36  GCA_000366105.1_Bruc_abor_65_110_V1_genomic                      0.00%    passed     25.64%
+  37  GCA_000366125.1_Bruc_abor_CNGB_752_V1_genomic                    0.00%    passed     99.25%
+  38  GCA_000366145.1_Bruc_abor_CNGB_759_V1_genomic                    0.00%    passed     98.88%
+  39  GCA_000366165.1_Bruc_abor_CNGB_966_V1_genomic                    0.00%    passed     99.93%
+  40  GCA_000366185.1_Bruc_abor_NI380_V1_genomic                       0.00%    passed     98.51%
+  41  GCA_000366285.1_Bruc_abor_64_122_V1_genomic                      0.00%    passed     95.22%
+  42  GCA_000366305.1_Bruc_abor_67_781_V1_genomic                      0.00%    passed     99.12%
+  43  GCA_000366325.1_Bruc_abor_78_36_V1_genomic                       0.00%    passed     19.10%
+  44  GCA_000366345.1_Bruc_abor_80_102_V1_genomic                      0.00%    passed     99.90%
+  45  GCA_000366365.1_Bruc_abor_80_108_V1_genomic                      0.00%    passed     98.17%
+  46  GCA_000366385.1_Bruc_abor_85_140_V1_genomic                      0.00%    passed     95.71%
+  47  GCA_000366405.1_Bruc_abor_863_67_V1_genomic                      0.00%    passed     95.84%
+  48  GCA_000366425.1_Bruc_abor_88_19_V1_genomic                       0.00%    passed     99.31%
+  49  GCA_000366445.1_Bruc_abor_88_226_V1_genomic                      0.00%    passed     96.38%
+  50  GCA_000366465.1_Bruc_abor_90_50_V1_genomic                       0.00%    passed     99.87%
+  51  GCA_000366485.1_Bruc_abor_93_1_V1_genomic                        0.00%    passed     98.79%
+  52  GCA_000366505.1_Bruc_abor_CNGB_1011_V1_genomic                   0.00%    passed     99.14%
+  53  GCA_000366525.1_Bruc_abor_CNGB_1432_V1_genomic                   0.00%    passed     99.39%
+  54  GCA_000366545.1_Bruc_abor_CNGB_308_V1_genomic                    0.00%    passed     99.53%
+  55  GCA_000366565.1_Bruc_abor_CNGB_436_V1_genomic                    0.00%    passed     99.81%
+  56  GCA_000366605.1_Bruc_abor_63_59_V1_genomic                       0.00%    passed     99.20%
+  57  GCA_000366645.1_Bruc_abor_NI518_V1_genomic                       0.00%    passed     98.51%
+  58  GCA_000366665.1_Bruc_abor_NI628_V1_genomic                       0.00%    passed     98.51%
+  59  GCA_000366685.1_Bruc_abor_NI593_V1_genomic                       0.00%    passed     98.19%
+  60  GCA_000366705.1_Bruc_abor_NI639_V1_genomic                       0.00%    passed     98.51%
+  61  GCA_000366725.1_Bruc_abor_NI622_V1_genomic                       0.00%    passed     98.51%
+  62  GCA_000366745.1_Bruc_abor_NI613_V1_genomic                       0.00%    passed     98.51%
+  63  GCA_000366765.1_Bruc_abor_NI633_V1_genomic                       0.00%    passed     98.51%
+  64  GCA_000366785.1_Bruc_abor_NI645_V1_genomic                       0.00%    passed     98.51%
+  65  GCA_000366805.1_Bruc_abor_NI649_V1_genomic                       0.00%    passed     98.51%
+  66  GCA_000369905.1_Bruc_abor_225_65_V1_genomic                      0.00%    passed     99.18%
+  67  GCA_000369925.1_Bruc_abor_355_78_V1_genomic                      0.00%    passed     96.33%
+  68  GCA_000369965.1_Bruc_abor_600_64_V1_genomic                      0.00%    passed     97.61%
+  69  GCA_000369985.1_Bruc_abor_63_130_V1_genomic                      0.00%    passed     99.98%
+  70  GCA_000370005.1_Bruc_abor_63_138_V1_genomic                      0.00%    passed     96.20%
+  71  GCA_000370025.1_Bruc_abor_63_144_V1_genomic                      0.00%    passed     95.65%
+  72  GCA_000370045.1_Bruc_abor_63_168_V1_genomic                      0.00%    passed     82.39%
+  73  GCA_000370065.1_Bruc_abor_63_294_V1_genomic                      0.00%    passed     99.52%
+  74  GCA_000370085.1_Bruc_abor_64_108_V1_genomic                      0.00%    passed     97.41%
+  75  GCA_000370105.1_Bruc_abor_64_81_V1_genomic                       0.00%    passed     98.01%
+  76  GCA_000370125.1_Bruc_abor_65_157_V1_genomic                      0.00%    passed     99.20%
+  77  GCA_000370145.1_Bruc_abor_65_63_V1_genomic                       0.00%    passed     98.41%
+  78  GCA_000370165.1_Bruc_abor_67_93_V1_genomic                       0.00%    passed     99.40%
+  79  GCA_000370185.1_Bruc_abor_78_14_V1_genomic                       0.00%    passed     30.60%
+  80  GCA_000370205.1_Bruc_abor_78_32_V1_genomic                       0.00%    passed     17.75%
+  81  GCA_000370225.1_Bruc_abor_80_101_V1_genomic                      0.00%    passed     15.71%
+  82  GCA_000370245.1_Bruc_abor_80_28_V1_genomic                       0.00%    passed     11.78%
+  83  GCA_000370265.1_Bruc_abor_84_26_V1_genomic                       0.00%    passed     99.92%
+  84  GCA_000370285.1_Bruc_abor_85_69_V1_genomic                       0.00%    passed     97.46%
+  85  GCA_000370305.1_Bruc_abor_87_28_V1_genomic                       0.00%    passed     27.43%
+  86  GCA_000370325.1_Bruc_abor_877_67_V1_genomic                      0.00%    passed     95.48%
+  87  GCA_000370345.1_Bruc_abor_88_217_V1_genomic                      0.00%    passed     90.04%
+  88  GCA_000370365.1_Bruc_abor_F1_06-B21_V1_genomic                   0.00%    passed     52.49%
+  89  GCA_000370385.1_Bruc_abor_F10_05-11_V1_genomic                   0.00%    passed     99.20%
+  90  GCA_000370405.1_Bruc_abor_F10_06-3_V1_genomic                    0.00%    passed     99.27%
+  91  GCA_000370425.1_Bruc_abor_F5_04-7_V1_genomic                     0.00%    passed     99.69%
+  92  GCA_000370445.1_Bruc_abor_F6_05-3_V1_genomic                     0.00%    passed     48.19%
+  93  GCA_000370465.1_Bruc_abor_F6_05-4_V1_genomic                     0.00%    passed     26.80%
+  94  GCA_000370485.1_Bruc_abor_F6_05-9_V1_genomic                     0.00%    passed     18.67%
+  95  GCA_000370505.1_Bruc_abor_NI352_V1_genomic                       0.00%    passed     98.51%
+  96  GCA_000370525.1_Bruc_abor_NI422_V1_genomic                       0.00%    passed     98.80%
+  97  GCA_000370545.1_Bruc_abor_NI495a_V1_genomic                      0.00%    passed     98.51%
+  98  GCA_000370565.1_Bruc_abor_R42-08_V1_genomic                      0.00%    passed     99.78%
+  99  GCA_000398805.1_Bruc_abor_93_2_V1_genomic                        0.00%    passed     98.93%
+ 100  GCA_000399725.1_Bruc_abor_I103_UK3_01_V1_genomic                 0.00%    passed     98.80%
+ 101  GCA_000413495.1_Bruc_abor_biovar_1_76-1413_V1_genomic            0.00%    passed     99.64%
+ 102  GCA_000413535.1_Bruc_abor_biovar_4_68-3396P_V1_genomic           0.00%    passed     99.80%
+ 103  GCA_000413555.1_Bruc_abor_biovar_2_82-3893_V1_genomic            0.00%    passed     99.95%
+ 104  GCA_000413575.1_Bruc_abor_biovar_1_84-0928_V1_genomic            0.00%    passed     97.29%
+ 105  GCA_000413595.1_Bruc_abor_biovar_1_85-1058_V1_genomic            0.00%    passed     97.78%
+ 106  GCA_000413615.1_Bruc_abor_biovar_1_87-0095_V1_genomic            0.00%    passed     99.32%
+ 107  GCA_000413635.1_Bruc_abor_biovar_1_90-0962_V1_genomic            0.00%    passed     99.93%
+ 108  GCA_000413655.1_Bruc_abor_biovar_1_90-0742_V1_genomic            0.00%    passed     98.23%
+ 109  GCA_000413675.1_Bruc_abor_biovar_4_90-0775_V1_genomic            0.00%    passed     99.93%
+ 110  GCA_000413695.1_Bruc_abor_biovar_2_90-0737_V1_genomic            0.00%    passed     99.70%
+ 111  GCA_000413715.1_Bruc_abor_biovar_2_90-1280_V1_genomic            0.00%    passed     99.89%
+ 112  GCA_000413735.1_Bruc_abor_biovar_1_94-1313_V1_genomic            0.00%    passed     97.01%
+ 113  GCA_000413755.1_Bruc_abor_biovar_1_01-0648_V1_genomic            0.00%    passed     99.97%
+ 114  GCA_000413775.1_Bruc_abor_biovar_1_01-0585_V1_genomic            0.00%    passed     99.76%
+ 115  GCA_000413795.1_Bruc_abor_biovar_1_01-0065_V1_genomic            0.00%    passed     98.08%
+ 116  GCA_000413815.1_Bruc_abor_biovar_1_B10-0018_V1_genomic           0.00%    passed     99.85%
+ 117  GCA_000413835.1_Bruc_abor_biovar_1_B10-0973_V1_genomic           0.00%    passed     97.82%
+ 118  GCA_000413955.1_Bruc_abor_biovar_1_B10-0091_V1_genomic           0.00%    passed     99.77%
+ 119  GCA_000413975.1_Bruc_abor_biovar_1_89-0363_V1_genomic            0.00%    passed     98.70%
+ 120  GCA_000413995.1_Bruc_abor_biovar_1_87-2211_V1_genomic            0.00%    passed     98.15%
+ 121  GCA_000414015.1_Bruc_abor_biovar_1_82-2330_V1_genomic            0.00%    passed     98.23%
+ 122  GCA_000472245.1_Denovo_assembly_genomic                          0.00%    passed     97.76%
+ 123  GCA_000473805.1_Brucella82_genomic                               0.00%    passed     99.06%
+ 124  GCA_000477635.1_Bruc_abor_BC95_V1_genomic                        0.00%    passed     99.88%
+ 125  GCA_000478665.1_Bruc_abor_biovar_1_80-1399_V1_genomic            0.00%    passed     98.41%
+ 126  GCA_000479955.1_Bruc_abor_01-4165_V1_genomic                     0.00%    passed     99.82%
+ 127  GCA_000479995.1_Bruc_abor_03-2770-11_V1_genomic                  0.00%    passed     99.75%
+ 128  GCA_000480015.1_Bruc_abor_90-12178_V1_genomic                    0.00%    passed     99.24%
+ 129  GCA_000480075.1_Bruc_abor_03-4923-239-D_V1_genomic               0.00%    passed     90.70%
+ 130  GCA_000480115.1_Bruc_abor_99-9971-159_V1_genomic                 0.00%    passed     96.13%
+ 131  GCA_000480175.1_Bruc_abor_89-2646-1238_V1_genomic                0.00%    passed     98.25%
+ 132  GCA_000480235.1_Bruc_abor_07-0994-2411_V1_genomic                0.00%    passed     99.52%
+ 133  GCA_000480255.1_Bruc_abor_99-9971-135_V1_genomic                 0.00%    passed     96.20%
+ 134  GCA_000739315.1_ASM73931v1_genomic                               0.00%    passed     99.30%
+ 135  GCA_000739325.1_ASM73932v1_genomic                               0.00%    passed     97.20%
+ 136  GCA_000739335.1_ASM73933v1_genomic                               0.00%    passed     95.76%
+ 137  GCA_000740135.1_ASM74013v1_genomic                               0.00%    passed     95.86%
+ 138  GCA_000740155.1_ASM74015v1_genomic                               0.00%    passed     49.46%
+ 139  GCA_000740175.1_ASM74017v1_genomic                               0.00%    passed     97.53%
+ 140  GCA_000740195.1_ASM74019v1_genomic                               0.00%    passed     95.20%
+ 141  GCA_000740215.1_ASM74021v1_genomic                               0.00%    passed     97.53%
+ 142  GCA_000740295.1_ASM74029v1_genomic                               0.00%    passed     96.88%
+ 143  GCA_000740315.1_ASM74031v1_genomic                               0.00%    passed     49.46%
+ 144  GCA_000740375.1_ASM74037v1_genomic                               0.00%    passed     98.37%
+ 145  GCA_000740945.1_ASM74094v1_genomic                               0.00%    passed     93.96%
+ 146  GCA_000742215.1_ASM74221v1_genomic                               0.00%    passed     92.41%
+ 147  GCA_000742275.1_ASM74227v1_genomic                               0.00%    passed     95.05%
+ 148  GCA_000755125.1_ASM75512v1_genomic                               0.00%    passed     96.78%
+ 149  GCA_001038665.1_ASM103866v1_genomic                              0.00%    passed     99.05%
+ 150  GCA_001043295.1_ASM104329v1_genomic                              0.00%    passed     99.98%
+ 151  GCA_001267725.1_ASM126772v1_genomic                              0.00%    passed     98.01%
+ 152  GCA_001296965.1_ASM129696v1_genomic                              0.00%    passed     78.65%
+ 153  GCA_001401915.1_ASM140191v1_genomic                              0.00%    passed     99.51%
+ 154  GCA_001401925.1_ASM140192v1_genomic                              0.00%    passed     97.78%
+ 155  GCA_001401935.1_ASM140193v1_genomic                              0.00%    passed     98.61%
+ 156  GCA_001401945.1_ASM140194v1_genomic                              0.00%    passed     99.78%
+ 157  GCA_001401995.1_ASM140199v1_genomic                              0.00%    passed     98.58%
+ 158  GCA_001402005.1_ASM140200v1_genomic                              0.00%    passed     99.38%
+ 159  GCA_001402025.1_ASM140202v1_genomic                              0.00%    passed     98.58%
+ 160  GCA_001402055.1_ASM140205v1_genomic                              0.00%    passed     99.46%
+ 161  GCA_001402075.1_ASM140207v1_genomic                              0.00%    passed     98.76%
+ 162  GCA_001402095.1_ASM140209v1_genomic                              0.00%    passed     98.30%
+ 163  GCA_001402105.1_ASM140210v1_genomic                              0.00%    passed     97.50%
+ 164  GCA_001715385.1_ASM171538v1_genomic                              0.00%    passed     98.80%
+ 165  GCA_001715505.1_ASM171550v1_genomic                              0.00%    passed     97.77%
+ 166  GCA_001856185.1_ASM185618v1_genomic                              0.00%    passed     99.71%
+ 167  GCA_001856195.1_ASM185619v1_genomic                              0.00%    passed     99.62%
+ 168  GCA_001856205.1_ASM185620v1_genomic                              0.00%    passed     99.43%
+ 169  GCA_001856215.1_ASM185621v1_genomic                              0.00%    passed     99.80%
+ 170  GCA_001856265.1_ASM185626v1_genomic                              0.00%    passed     98.68%
+ 171  GCA_001856305.1_ASM185630v1_genomic                              0.00%    passed     99.18%
+ 172  GCA_001856345.1_ASM185634v1_genomic                              0.00%    passed     99.86%
+ 173  GCA_001866335.1_ASM186633v1_genomic                              0.00%    passed     91.14%
+ 174  GCA_001940595.1_ASM194059v1_genomic                              0.00%    passed     99.76%
+ 175  GCA_002262975.1_ASM226297v1_genomic                              0.00%    passed     99.92%
+ 176  GCA_002262995.1_ASM226299v1_genomic                              0.00%    passed     99.92%
+ 177  GCA_002290665.1_ASM229066v1_genomic                              0.00%    passed     98.83%
+ 178  GCA_002290705.1_ASM229070v1_genomic                              0.00%    passed     99.58%
+ 179  GCA_002290765.1_ASM229076v1_genomic                              0.00%    passed     99.63%
+ 180  GCA_002291205.1_ASM229120v1_genomic                              0.00%    passed     98.24%
+ 181  GCA_002291225.1_ASM229122v1_genomic                              0.00%    passed     99.78%
+ 182  GCA_002291245.1_ASM229124v1_genomic                              0.00%    passed     98.25%
+ 183  GCA_002291345.1_ASM229134v1_genomic                              0.00%    passed     97.96%
+ 184  GCA_002895145.1_ASM289514v1_genomic                              0.00%    passed     98.50%
+ 185  GCA_003194755.1_ASM319475v1_genomic                              0.00%    passed     96.86%
+ 186  GCA_003194765.1_ASM319476v1_genomic                              0.00%    passed     96.86%
+ 187  GCA_003194795.1_ASM319479v1_genomic                              0.00%    passed     96.86%
+ 188  GCA_003194805.1_ASM319480v1_genomic                              0.00%    passed     96.86%
+ 189  GCA_003194825.1_ASM319482v1_genomic                              0.00%    passed     96.16%
+ 190  GCA_003194875.1_ASM319487v1_genomic                              0.00%    passed     96.86%
+ 191  GCA_003194885.1_ASM319488v1_genomic                              0.00%    passed     96.85%
+ 192  GCA_003194895.1_ASM319489v1_genomic                              0.00%    passed     96.86%
+ 193  GCA_003244395.3_ASM324439v3_genomic                              0.00%    passed     99.18%
+ 194  GCA_003253375.1_ASM325337v1_genomic                              0.00%    passed     96.86%
+ 195  GCA_003290345.1_ASM329034v1_genomic                              0.00%    passed     98.67%
+ 196  GCA_003675365.1_ASM367536v1_genomic                              0.00%    passed     99.97%
+ 197  GCA_003965935.1_ASM396593v1_genomic                              0.00%    passed     99.32%
+ 198  GCA_003965945.1_ASM396594v1_genomic                              0.00%    passed     99.41%
+ 199  GCA_003984745.1_ASM398474v1_genomic                              0.00%    passed     99.32%
+ 200  GCA_003984755.1_ASM398475v1_genomic                              0.00%    passed     99.63%
+ 201  GCA_003989715.1_ASM398971v1_genomic                              0.00%    passed     96.29%
+ 202  GCA_003989725.1_ASM398972v1_genomic                              0.00%    passed     98.95%
+ 203  GCA_003989905.1_ASM398990v1_genomic                              0.00%    passed     96.53%
+ 204  GCA_003989955.1_ASM398995v1_genomic                              0.00%    passed     96.70%
+ 205  GCA_003989965.1_ASM398996v1_genomic                              0.00%    passed     98.77%
+ 206  GCA_003989975.1_ASM398997v1_genomic                              0.00%    passed     99.31%
+ 207  GCA_003994025.1_ASM399402v1_genomic                              0.00%    passed     99.76%
+ 208  GCA_003994075.1_ASM399407v1_genomic                              0.00%    passed     99.92%
+ 209  GCA_003994155.1_ASM399415v1_genomic                              0.00%    passed     99.68%
+ 210  GCA_003994435.1_ASM399443v1_genomic                              0.00%    passed     97.72%
+ 211  GCA_004137225.1_ASM413722v1_genomic                              0.00%    passed     96.86%
+ 212  GCA_004137275.1_ASM413727v1_genomic                              0.00%    passed     96.41%
+ 213  GCA_004137325.1_ASM413732v1_genomic                              0.00%    passed     96.86%
+ 214  GCA_004168605.1_ASM416860v1_genomic                              0.00%    passed     96.85%
+ 215  GCA_004168645.1_ASM416864v1_genomic                              0.00%    passed     96.86%
+ 216  GCA_004704905.2_ASM470490v2_genomic                              0.00%    passed     99.23%
+ 217  GCA_008761575.1_ASM876157v1_genomic                              0.00%    passed     98.00%
+ 218  GCA_009728165.1_B_abortus_str_240_genomic                        0.00%    passed     99.24%
+ 219  GCA_009728185.1_ASM972818v1_genomic                              0.00%    passed     99.73%
+ 220  GCA_009733175.1_Brucella_abortus_317_genomic                     0.00%    passed     99.83%
+ 221  GCA_009733195.1_Brucella_abortus_313_genomic                     0.00%    passed     99.80%
+ 222  GCA_009733205.1_Brucella_abortus_264_genomic                     0.00%    passed    100.00%
+ 223  GCA_009733215.1_Brucella_abortus_293_genomic                     0.00%    passed     99.77%
+ 224  GCA_009733255.1_Brucella_abortus_381_genomic                     0.00%    passed     99.56%
+ 225  GCA_009733275.1_Brucella_abortus_401_genomic                     0.00%    passed     99.79%
+ 226  GCA_009733285.1_Brucella_abortus_403_genomic                     0.00%    passed     99.77%
+ 227  GCA_009733335.1_Brucella_abortus_1552_genomic                    0.00%    passed     99.76%
+ 228  GCA_009733365.1_Brucella_abortus_C-550_genomic                   0.00%    passed     98.44%
+ 229  GCA_009733375.1_Brucella_abortus_C-551_genomic                   0.00%    passed     98.71%
+ 230  GCA_009733435.1_Brucella_abortus_I-12_genomic                    0.00%    passed     99.39%
+ 231  GCA_009733455.1_Brucella_abortus_I-29_genomic                    0.00%    passed     99.96%
+ 232  GCA_009733465.1_Brucella_abortus_I-34_genomic                    0.00%    passed     99.82%
+ 233  GCA_009733495.1_Brucella_abortus_I-181_genomic                   0.00%    passed     99.94%
+ 234  GCA_009789215.1_ASM978921v1_genomic                              0.00%    passed     99.98%
+ 235  GCA_009789365.1_ASM978936v1_genomic                              0.00%    passed     96.56%
+ 236  GCA_011801185.1_ASM1180118v1_genomic                             0.00%    passed     98.30%
+ 237  GCA_013425785.1_ASM1342578v1_genomic                             0.00%    passed     96.53%
+ 238  GCA_016107505.1_ASM1610750v1_genomic                             0.00%    passed     99.55%
+ 239  GCA_016126075.1_ASM1612607v1_genomic                             0.00%    passed     99.80%
+ 240  GCA_016126095.1_ASM1612609v1_genomic                             0.00%    passed     99.10%
+ 241  GCA_016126105.1_ASM1612610v1_genomic                             0.00%    passed     99.61%
+ 242  GCA_016126115.1_ASM1612611v1_genomic                             0.00%    passed     99.61%
+ 243  GCA_016126135.1_ASM1612613v1_genomic                             0.00%    passed     99.95%
+ 244  GCA_016126175.1_ASM1612617v1_genomic                             0.00%    passed     99.76%
+ 245  GCA_016126195.1_ASM1612619v1_genomic                             0.00%    passed     99.81%
+ 246  GCA_016126205.1_ASM1612620v1_genomic                             0.00%    passed     99.72%
+ 247  GCA_016126215.1_ASM1612621v1_genomic                             0.00%    passed     99.89%
+ 248  GCA_016126245.1_ASM1612624v1_genomic                             0.00%    passed     99.95%
+ 249  GCA_016483915.1_ASM1648391v1_genomic                             0.00%    passed     99.45%
+ 250  GCA_016483965.1_ASM1648396v1_genomic                             0.00%    passed     99.82%
+ 251  GCA_016483975.1_ASM1648397v1_genomic                             0.00%    passed     98.76%
+ 252  GCA_016484065.1_ASM1648406v1_genomic                             0.00%    passed     96.90%
+ 253  GCA_016484075.1_ASM1648407v1_genomic                             0.00%    passed     99.24%
+ 254  GCA_016484145.1_ASM1648414v1_genomic                             0.00%    passed     97.42%
+ 255  GCA_022426825.1_ASM2242682v1_genomic                             0.00%    passed     94.39%
+ 256  GCA_022426845.1_ASM2242684v1_genomic                             0.00%    passed     99.51%
+ 257  GCA_022426865.1_ASM2242686v1_genomic                             0.00%    passed     97.74%
+ 258  GCA_022426885.1_ASM2242688v1_genomic                             0.00%    passed     98.47%
+ 259  GCA_022426895.1_ASM2242689v1_genomic                             0.00%    passed     98.47%
+ 260  GCA_023650995.1_ASM2365099v1_genomic                             0.00%    passed     98.30%
+ 261  GCA_023651015.1_ASM2365101v1_genomic                             0.00%    passed     97.99%
+ 262  GCA_023651035.1_ASM2365103v1_genomic                             0.00%    passed     98.83%
+ 263  GCA_023651055.1_ASM2365105v1_genomic                             0.00%    passed     97.96%
+ 264  GCA_023651075.1_ASM2365107v1_genomic                             0.00%    passed     97.96%
+ 265  GCA_023651095.1_ASM2365109v1_genomic                             0.00%    passed     97.96%
+ 266  GCA_023651115.1_ASM2365111v1_genomic                             0.00%    passed     98.83%
+ 267  GCA_023651135.1_ASM2365113v1_genomic                             0.00%    passed     98.28%
+ 268  GCA_023651155.1_ASM2365115v1_genomic                             0.00%    passed     97.96%
+ 269  GCA_023651175.1_ASM2365117v1_genomic                             0.00%    passed     98.83%
+ 270  GCA_023651195.1_ASM2365119v1_genomic                             0.00%    passed     97.96%
+ 271  GCA_023651215.1_ASM2365121v1_genomic                             0.00%    passed     97.97%
+ 272  GCA_023651235.1_ASM2365123v1_genomic                             0.00%    passed     97.97%
+ 273  GCA_023651255.1_ASM2365125v1_genomic                             0.00%    passed     97.62%
+ 274  GCA_023651275.1_ASM2365127v1_genomic                             0.00%    passed     97.96%
+ 275  GCA_023651295.1_ASM2365129v1_genomic                             0.00%    passed     97.99%
+ 276  GCA_023651315.1_ASM2365131v1_genomic                             0.00%    passed     97.97%
+ 277  GCA_023651375.1_ASM2365137v1_genomic                             0.00%    passed     98.83%
+ 278  GCA_023651415.1_ASM2365141v1_genomic                             0.00%    passed     98.59%
+ 279  GCA_023651475.1_ASM2365147v1_genomic                             0.00%    passed     97.96%
+ 280  GCA_023651495.1_ASM2365149v1_genomic                             0.00%    passed     98.85%
+ 281  GCA_023651515.1_ASM2365151v1_genomic                             0.00%    passed     97.96%
+ 282  GCA_023651555.1_ASM2365155v1_genomic                             0.00%    passed     97.97%
+ 283  GCA_023651575.1_ASM2365157v1_genomic                             0.00%    passed     98.28%
+ 284  GCA_023651615.1_ASM2365161v1_genomic                             0.00%    passed     97.99%
+ 285  GCA_023651655.1_ASM2365165v1_genomic                             0.00%    passed     97.96%
+ 286  GCA_023651675.1_ASM2365167v1_genomic                             0.00%    passed     98.83%
+ 287  GCA_023651805.1_ASM2365180v1_genomic                             0.00%    passed     97.99%
+ 288  GCA_023651845.1_ASM2365184v1_genomic                             0.00%    passed     97.99%
+ 289  GCA_023704275.1_ASM2370427v1_genomic                             0.00%    passed     98.28%
+ 290  GCA_029324845.1_ASM2932484v1_genomic                             0.00%    passed     99.08%
+ 291  GCA_029324855.1_ASM2932485v1_genomic                             0.00%    passed     98.45%
+ 292  GCA_029324865.1_ASM2932486v1_genomic                             0.00%    passed     99.34%
+ 293  GCA_029324875.1_ASM2932487v1_genomic                             0.00%    passed     97.59%
+ 294  GCA_029324915.1_ASM2932491v1_genomic                             0.00%    passed     89.99%
+ 295  GCA_029324945.1_ASM2932494v1_genomic                             0.00%    passed     98.80%
+ 296  GCA_030282905.1_ASM3028290v1_genomic                             0.00%    passed     94.74%
+ 297  GCA_030761275.1_ASM3076127v1_genomic                             0.00%    passed     99.51%
+ 298  GCA_030761295.1_ASM3076129v1_genomic                             0.00%    passed     99.07%
+ 299  GCA_030761315.1_ASM3076131v1_genomic                             0.00%    passed     98.80%
+ 300  GCA_030761335.1_ASM3076133v1_genomic                             0.00%    passed     99.25%
+ 301  GCA_030761355.1_ASM3076135v1_genomic                             0.00%    passed     98.43%
+ 302  GCA_030761375.1_ASM3076137v1_genomic                             0.00%    passed     98.27%
+ 303  GCA_030761395.1_ASM3076139v1_genomic                             0.00%    passed     99.45%
+ 304  GCA_030761415.1_ASM3076141v1_genomic                             0.00%    passed     99.88%
+ 305  GCA_030761435.1_ASM3076143v1_genomic                             0.00%    passed     98.18%
+ 306  GCA_030761455.1_ASM3076145v1_genomic                             0.00%    passed     98.92%
+ 307  GCA_030761555.1_ASM3076155v1_genomic                             0.00%    passed     99.14%
+ 308  GCA_030761595.1_ASM3076159v1_genomic                             0.00%    passed     99.69%
+ 309  GCA_030761615.1_ASM3076161v1_genomic                             0.00%    passed     99.69%
+ 310  GCA_030761635.1_ASM3076163v1_genomic                             0.00%    passed     99.69%
+ 311  GCA_030761655.1_ASM3076165v1_genomic                             0.00%    passed     99.81%
+ 312  GCA_030761715.1_ASM3076171v1_genomic                             0.00%    passed     99.53%
+ 313  GCA_030761735.1_ASM3076173v1_genomic                             0.00%    passed     99.59%
+ 314  GCA_030761755.1_ASM3076175v1_genomic                             0.00%    passed     99.42%
+ 315  GCA_030761775.1_ASM3076177v1_genomic                             0.00%    passed     99.79%
+ 316  GCA_030761795.1_ASM3076179v1_genomic                             0.00%    passed     99.07%
+ 317  GCA_030761815.1_ASM3076181v1_genomic                             0.00%    passed     99.16%
+ 318  GCA_030761835.1_ASM3076183v1_genomic                             0.00%    passed     99.53%
+ 319  GCA_030761855.1_ASM3076185v1_genomic                             0.00%    passed     99.46%
+ 320  GCA_030761875.1_ASM3076187v1_genomic                             0.00%    passed     99.53%
+ 321  GCA_030761895.1_ASM3076189v1_genomic                             0.00%    passed     99.08%
+ 322  GCA_030761915.1_ASM3076191v1_genomic                             0.00%    passed     99.07%
+ 323  GCA_030761935.1_ASM3076193v1_genomic                             0.00%    passed     99.00%
+ 324  GCA_030761955.1_ASM3076195v1_genomic                             0.00%    passed     98.81%
+ 325  GCA_030761975.1_ASM3076197v1_genomic                             0.00%    passed     99.84%
+ 326  GCA_030761995.1_ASM3076199v1_genomic                             0.00%    passed     99.59%
+ 327  GCA_030762015.1_ASM3076201v1_genomic                             0.00%    passed     99.42%
+ 328  GCA_030762035.1_ASM3076203v1_genomic                             0.00%    passed     99.59%
+ 329  GCA_030762055.1_ASM3076205v1_genomic                             0.00%    passed     99.59%
+ 330  GCA_030762075.1_ASM3076207v1_genomic                             0.00%    passed     99.25%
+ 331  GCA_030762095.1_ASM3076209v1_genomic                             0.00%    passed     98.68%
+ 332  GCA_030762115.1_ASM3076211v1_genomic                             0.00%    passed     99.26%
+ 333  GCA_030762135.1_ASM3076213v1_genomic                             0.00%    passed     99.26%
+ 334  GCA_030762155.1_ASM3076215v1_genomic                             0.00%    passed     99.26%
+ 335  GCA_030762185.1_ASM3076218v1_genomic                             0.00%    passed     99.37%
+ 336  GCA_030762215.1_ASM3076221v1_genomic                             0.00%    passed     99.59%
+ 337  GCA_030762235.1_ASM3076223v1_genomic                             0.00%    passed     99.69%
+ 338  GCA_030762255.1_ASM3076225v1_genomic                             0.00%    passed     98.50%
+ 339  GCA_030762275.1_ASM3076227v1_genomic                             0.00%    passed     99.59%
+ 340  GCA_030762295.1_ASM3076229v1_genomic                             0.00%    passed     99.42%
+ 341  GCA_030762315.1_ASM3076231v1_genomic                             0.00%    passed     99.45%
+ 342  GCA_030762335.1_ASM3076233v1_genomic                             0.00%    passed     99.34%
+ 343  GCA_030762355.1_ASM3076235v1_genomic                             0.00%    passed     99.33%
+ 344  GCA_030762375.1_ASM3076237v1_genomic                             0.00%    passed     99.70%
+ 345  GCA_030762395.1_ASM3076239v1_genomic                             0.00%    passed     99.29%
+ 346  GCA_030762415.1_ASM3076241v1_genomic                             0.00%    passed     99.77%
+ 347  GCA_030762435.1_ASM3076243v1_genomic                             0.00%    passed     99.33%
+ 348  GCA_030762555.1_ASM3076255v1_genomic                             0.00%    passed     99.69%
+ 349  GCA_032424095.1_ASM3242409v1_genomic                             0.00%    passed     99.05%
+ 350  GCA_036287805.1_ASM3628780v1_genomic                             0.00%    passed     97.53%
+ 351  GCA_037450695.1_ASM3745069v1_genomic                             0.00%    passed     99.79%
+ 352  GCA_038420195.1_ASM3842019v1_genomic                             0.00%    passed     98.68%
+ 353  GCA_039649575.1_ASM3964957v1_genomic                             0.00%    passed     98.99%
+ 354  GCA_039649615.1_ASM3964961v1_genomic                             0.00%    passed     94.76%
+ 355  GCA_039748015.1_ASM3974801v1_genomic                             0.00%    passed     97.66%
+ 356  GCA_043420855.1_ASM4342085v1_genomic                             0.00%    passed     99.59%
+ 357  GCA_043420865.1_ASM4342086v1_genomic                             0.00%    passed     99.59%
+ 358  GCA_043420895.1_ASM4342089v1_genomic                             0.00%    passed     96.94%
+ 359  GCA_043420995.1_ASM4342099v1_genomic                             0.00%    passed     99.88%
+ 360  GCA_050496115.1_ASM5049611v1_genomic                             0.00%    passed     99.76%
+ 361  GCA_050496215.1_ASM5049621v1_genomic                             0.00%    passed     99.62%
+ 362  GCA_050496375.1_ASM5049637v1_genomic                             0.00%    passed     97.01%
+ 363  GCA_050496385.1_ASM5049638v1_genomic                             0.00%    passed     99.78%
+ 364  GCA_050497015.1_ASM5049701v1_genomic                             0.00%    passed     97.98%
+ 365  GCA_050497565.1_ASM5049756v1_genomic                             0.00%    passed     97.13%
+ 366  GCA_050497595.1_ASM5049759v1_genomic                             0.00%    passed     97.68%
+ 367  GCA_050498085.1_ASM5049808v1_genomic                             0.00%    passed     49.05%
+ 368  GCA_050498095.1_ASM5049809v1_genomic                             0.00%    passed     98.68%
+ 369  GCA_900095085.1_14913_1_10_genomic                               0.00%    passed     98.83%
+ 370  GCA_900446005.1_58116_B01_genomic                                0.00%    passed     98.79%
+ 371  GCA_900446015.1_58932_C01_genomic                                0.00%    passed     98.71%
+ 372  GCA_900446025.1_58932_E01_genomic                                0.00%    passed     99.48%
+ 373  GCA_900446045.1_58932_D01_genomic                                0.00%    passed     98.39%
+ 374  GCA_900446055.1_59014_A01_genomic                                0.00%    passed     98.89%
+ 375  GCA_900446065.1_58932_F01_genomic                                0.00%    passed     97.99%
+ 376  GCA_963990305.1_FF10_0221.5_genomic                              0.00%    passed      6.72%
+ 377  GCA_965231655.1_BA676_genomic                                    0.00%    passed     97.55%
+ 378  GCA_965231665.1_BAB19_genomic                                    0.00%    passed     99.06%
+ 379  GCA_965231675.1_BA284_genomic                                    0.00%    passed     97.91%
+ 380  GCA_965231685.1_BA571_genomic                                    0.00%    passed     97.55%
+ 381  GCA_965231695.1_BA956_genomic                                    0.00%    passed     97.55%
+ 382  GCA_965231705.1_BA032_genomic                                    0.00%    passed     97.91%
+ 383  GCA_965231715.1_BA849_genomic                                    0.00%    passed     97.91%
+ 384  Outgroup                                                         0.00%    passed     98.11%
+ 385  Reference                                                        0.00%    passed     94.80%
+****  TOTAL                                                            0.00%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: GCA_000740175.1_ASM74017v1_genomic is identical to GCA_000157675.1_ASM15767v1_genomic but kept for subsequent analysis
+NOTE: GCA_000740135.1_ASM74013v1_genomic is identical to GCA_000157695.1_ASM15769v1_genomic but kept for subsequent analysis
+NOTE: GCA_000740155.1_ASM74015v1_genomic is identical to GCA_000157715.1_ASM15771v1_genomic but kept for subsequent analysis
+NOTE: GCA_000740195.1_ASM74019v1_genomic is identical to GCA_000158795.1_ASM15879v1_genomic but kept for subsequent analysis
+NOTE: Outgroup is identical to GCA_000182625.1_ASM18262v1_genomic but kept for subsequent analysis
+NOTE: GCA_000365665.1_Bruc_abor_NI240_V1_genomic is identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic but kept for subsequent analysis
+NOTE: GCA_000740375.1_ASM74037v1_genomic is identical to GCA_000365745.1_Bruc_abor_F3_01-0300_V1_genomic but kept for subsequent analysis
+NOTE: GCA_000480235.1_Bruc_abor_07-0994-2411_V1_genomic is identical to GCA_000370065.1_Bruc_abor_63_294_V1_genomic but kept for subsequent analysis
+NOTE: GCA_000414015.1_Bruc_abor_biovar_1_82-2330_V1_genomic is identical to GCA_000413655.1_Bruc_abor_biovar_1_90-0742_V1_genomic but kept for subsequent analysis
+NOTE: GCA_002291225.1_ASM229122v1_genomic is identical to GCA_001401945.1_ASM140194v1_genomic but kept for subsequent analysis
+NOTE: GCA_001402025.1_ASM140202v1_genomic is identical to GCA_001401995.1_ASM140199v1_genomic but kept for subsequent analysis
+NOTE: GCA_023651055.1_ASM2365105v1_genomic is identical to GCA_002291345.1_ASM229134v1_genomic but kept for subsequent analysis
+NOTE: GCA_003194765.1_ASM319476v1_genomic is identical to GCA_003194755.1_ASM319475v1_genomic but kept for subsequent analysis
+NOTE: GCA_003984745.1_ASM398474v1_genomic is identical to GCA_003965935.1_ASM396593v1_genomic but kept for subsequent analysis
+NOTE: GCA_016484075.1_ASM1648407v1_genomic is identical to GCA_009728165.1_B_abortus_str_240_genomic but kept for subsequent analysis
+NOTE: GCA_016126115.1_ASM1612611v1_genomic is identical to GCA_016126105.1_ASM1612610v1_genomic but kept for subsequent analysis
+NOTE: GCA_022426895.1_ASM2242689v1_genomic is identical to GCA_022426885.1_ASM2242688v1_genomic but kept for subsequent analysis
+NOTE: GCA_023651295.1_ASM2365129v1_genomic is identical to GCA_023651015.1_ASM2365101v1_genomic but kept for subsequent analysis
+NOTE: GCA_023651115.1_ASM2365111v1_genomic is identical to GCA_023651035.1_ASM2365103v1_genomic but kept for subsequent analysis
+NOTE: GCA_023651375.1_ASM2365137v1_genomic is identical to GCA_023651175.1_ASM2365117v1_genomic but kept for subsequent analysis
+NOTE: GCA_023651275.1_ASM2365127v1_genomic is identical to GCA_023651195.1_ASM2365119v1_genomic but kept for subsequent analysis
+NOTE: GCA_023651235.1_ASM2365123v1_genomic is identical to GCA_023651215.1_ASM2365121v1_genomic but kept for subsequent analysis
+NOTE: GCA_023704275.1_ASM2370427v1_genomic is identical to GCA_023651575.1_ASM2365157v1_genomic but kept for subsequent analysis
+NOTE: GCA_030761615.1_ASM3076161v1_genomic is identical to GCA_030761595.1_ASM3076159v1_genomic but kept for subsequent analysis
+NOTE: GCA_030761995.1_ASM3076199v1_genomic is identical to GCA_030761735.1_ASM3076173v1_genomic but kept for subsequent analysis
+NOTE: GCA_030762015.1_ASM3076201v1_genomic is identical to GCA_030761755.1_ASM3076175v1_genomic but kept for subsequent analysis
+NOTE: GCA_030761915.1_ASM3076191v1_genomic is identical to GCA_030761795.1_ASM3076179v1_genomic but kept for subsequent analysis
+NOTE: GCA_030762055.1_ASM3076205v1_genomic is identical to GCA_030762035.1_ASM3076203v1_genomic but kept for subsequent analysis
+NOTE: GCA_038420195.1_ASM3842019v1_genomic is identical to GCA_030762095.1_ASM3076209v1_genomic but kept for subsequent analysis
+NOTE: GCA_030762435.1_ASM3076243v1_genomic is identical to GCA_030762355.1_ASM3076235v1_genomic but kept for subsequent analysis
+NOTE: GCA_043420865.1_ASM4342086v1_genomic is identical to GCA_043420855.1_ASM4342085v1_genomic but kept for subsequent analysis
+NOTE: GCA_965231685.1_BA571_genomic is identical to GCA_965231655.1_BA676_genomic but kept for subsequent analysis
+NOTE: GCA_965231705.1_BA032_genomic is identical to GCA_965231675.1_BA284_genomic but kept for subsequent analysis
+NOTE: 40 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: GCA_000740215.1_ASM74021v1_genomic (identical to GCA_000157675.1_ASM15767v1_genomic) is ignored but added at the end
+NOTE: GCA_000740315.1_ASM74031v1_genomic (identical to GCA_000157715.1_ASM15771v1_genomic) is ignored but added at the end
+NOTE: GCA_000365685.1_Bruc_abor_NI388_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000365825.1_Bruc_abor_NI492_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366185.1_Bruc_abor_NI380_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366645.1_Bruc_abor_NI518_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366665.1_Bruc_abor_NI628_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366705.1_Bruc_abor_NI639_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366725.1_Bruc_abor_NI622_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366745.1_Bruc_abor_NI613_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366765.1_Bruc_abor_NI633_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366785.1_Bruc_abor_NI645_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000366805.1_Bruc_abor_NI649_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000370505.1_Bruc_abor_NI352_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_000370545.1_Bruc_abor_NI495a_V1_genomic (identical to GCA_000245835.1_Bruc_abor_bv1_NI435a_V1_genomic) is ignored but added at the end
+NOTE: GCA_023651075.1_ASM2365107v1_genomic (identical to GCA_002291345.1_ASM229134v1_genomic) is ignored but added at the end
+NOTE: GCA_023651095.1_ASM2365109v1_genomic (identical to GCA_002291345.1_ASM229134v1_genomic) is ignored but added at the end
+NOTE: GCA_023651155.1_ASM2365115v1_genomic (identical to GCA_002291345.1_ASM229134v1_genomic) is ignored but added at the end
+NOTE: GCA_023651475.1_ASM2365147v1_genomic (identical to GCA_002291345.1_ASM229134v1_genomic) is ignored but added at the end
+NOTE: GCA_023651515.1_ASM2365151v1_genomic (identical to GCA_002291345.1_ASM229134v1_genomic) is ignored but added at the end
+NOTE: GCA_023651655.1_ASM2365165v1_genomic (identical to GCA_002291345.1_ASM229134v1_genomic) is ignored but added at the end
+NOTE: GCA_003194795.1_ASM319479v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_003194805.1_ASM319480v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_003194875.1_ASM319487v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_003194895.1_ASM319489v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_003253375.1_ASM325337v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_004137225.1_ASM413722v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_004137325.1_ASM413732v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_004168645.1_ASM416864v1_genomic (identical to GCA_003194755.1_ASM319475v1_genomic) is ignored but added at the end
+NOTE: GCA_023651615.1_ASM2365161v1_genomic (identical to GCA_023651015.1_ASM2365101v1_genomic) is ignored but added at the end
+NOTE: GCA_023651675.1_ASM2365167v1_genomic (identical to GCA_023651175.1_ASM2365117v1_genomic) is ignored but added at the end
+NOTE: GCA_023651315.1_ASM2365131v1_genomic (identical to GCA_023651215.1_ASM2365121v1_genomic) is ignored but added at the end
+NOTE: GCA_030761635.1_ASM3076163v1_genomic (identical to GCA_030761595.1_ASM3076159v1_genomic) is ignored but added at the end
+NOTE: GCA_030762555.1_ASM3076255v1_genomic (identical to GCA_030761595.1_ASM3076159v1_genomic) is ignored but added at the end
+NOTE: GCA_030762215.1_ASM3076221v1_genomic (identical to GCA_030761735.1_ASM3076173v1_genomic) is ignored but added at the end
+NOTE: GCA_030762275.1_ASM3076227v1_genomic (identical to GCA_030761735.1_ASM3076173v1_genomic) is ignored but added at the end
+NOTE: GCA_030762295.1_ASM3076229v1_genomic (identical to GCA_030761755.1_ASM3076175v1_genomic) is ignored but added at the end
+NOTE: GCA_050498095.1_ASM5049809v1_genomic (identical to GCA_030762095.1_ASM3076209v1_genomic) is ignored but added at the end
+NOTE: GCA_965231695.1_BA956_genomic (identical to GCA_965231655.1_BA676_genomic) is ignored but added at the end
+NOTE: GCA_965231715.1_BA849_genomic (identical to GCA_965231675.1_BA284_genomic) is ignored but added at the end
+Alignment was printed to fasta_clean.core.aln.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to fasta_clean.core.aln.uniqueseq.phy
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 1.251 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 716665)...
+
+NOTE: 95 MB RAM (0 GB) is required!
+Measuring multi-threading efficiency up to 384 CPU cores
+Increase to 10 rounds for branch lengths
+66 trees examined
+Threads: 1 / Time: 421.434 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -512335
+Threads: 2 / Time: 221.241 sec / Speedup: 1.905 / Efficiency: 95% / LogL: -512335
+Threads: 3 / Time: 169.540 sec / Speedup: 2.486 / Efficiency: 83% / LogL: -512335
+Threads: 4 / Time: 147.724 sec / Speedup: 2.853 / Efficiency: 71% / LogL: -512335
+Threads: 5 / Time: 163.213 sec / Speedup: 2.582 / Efficiency: 52% / LogL: -512335
+BEST NUMBER OF THREADS: 4
+
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -107464.008
+2. Current log-likelihood: -97264.434
+3. Current log-likelihood: -94939.404
+4. Current log-likelihood: -94936.205
+Optimal log-likelihood: -94936.059
+Rate parameters:  A-C: 1.10214  A-G: 2.43253  A-T: 0.83211  C-G: 0.20649  C-T: 2.43253  G-T: 1.00000
+Base frequencies:  A: 0.137  C: 0.357  G: 0.361  T: 0.145
+Site proportion and rates:  (0.426,0.932) (0.572,0.933) (0.002,39.560)
+Parameters optimization took 4 rounds (11.505 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.357281 secs using 380% CPU
+Computing ML distances took 0.397749 sec (of wall-clock time) 1.436117 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.0133122 secs using 203.6% CPU
+Computing RapidNJ tree took 5.387461 sec (of wall-clock time) 6.901793 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -95223.115
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 187.969 second
+Computing log-likelihood of 98 initial trees ... 24.065 seconds
+Current best score: -94936.056
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -94936.054
+Iteration 10 / LogL: -95001.876 / Time: 0h:32m:28s
+Iteration 20 / LogL: -95004.411 / Time: 0h:43m:17s
+Finish initializing candidate tree set (20)
+Current best tree score: -94936.054 / CPU time: 1415.752
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -95088.954 / Time: 0h:46m:42s (1h:53m:16s left)
+Iteration 40 / LogL: -95429.980 / Time: 0h:49m:3s (1h:16m:1s left)
+Iteration 50 / LogL: -95135.210 / Time: 0h:50m:27s (0h:52m:3s left)
+Log-likelihood cutoff on original alignment: -95059.419
+Iteration 60 / LogL: -95311.490 / Time: 0h:52m:41s (0h:36m:18s left)
+Iteration 70 / LogL: -95011.557 / Time: 0h:54m:27s (0h:24m:16s left)
+Iteration 80 / LogL: -95209.837 / Time: 0h:56m:1s (0h:14m:46s left)
+Iteration 90 / LogL: -95076.390 / Time: 0h:57m:18s (0h:7m:1s left)
+Iteration 100 / LogL: -95080.040 / Time: 0h:58m:52s (0h:0m:35s left)
+Log-likelihood cutoff on original alignment: -95059.419
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:59m:16s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -94936.051
+Optimal log-likelihood: -94936.049
+Rate parameters:  A-C: 1.10233  A-G: 2.43269  A-T: 0.83142  C-G: 0.20612  C-T: 2.43269  G-T: 1.00000
+Base frequencies:  A: 0.137  C: 0.357  G: 0.361  T: 0.145
+Site proportion and rates:  (0.426,0.932) (0.572,0.933) (0.002,39.534)
+Parameters optimization took 1 rounds (0.829 sec)
+BEST SCORE FOUND : -94936.049
+Creating bootstrap support values...
+Split supports printed to NEXUS file fasta_clean.core.aln.splits.nex
+Total tree length: 0.017
+
+Total number of iterations: 102
+CPU time used for tree search: 8689.107 sec (2h:24m:49s)
+Wall-clock time used for tree search: 2374.815 sec (0h:39m:34s)
+Total CPU time used: 13837.600 sec (3h:50m:37s)
+Total wall-clock time used: 3559.840 sec (0h:59m:19s)
+
+Computing bootstrap consensus tree...
+Reading input file fasta_clean.core.aln.splits.nex...
+345 taxa and 1352 splits.
+Consensus tree written to fasta_clean.core.aln.contree
+Reading input trees file fasta_clean.core.aln.contree
+Log-likelihood of consensus tree: -95109.350
+
+Analysis results written to: 
+  IQ-TREE report:                fasta_clean.core.aln.iqtree
+  Maximum-likelihood tree:       fasta_clean.core.aln.treefile
+  Likelihood distances:          fasta_clean.core.aln.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          fasta_clean.core.aln.splits.nex
+  Consensus tree:                fasta_clean.core.aln.contree
+  Screen log file:               fasta_clean.core.aln.log
+
+Date and Time: Sun Jan 25 22:06:19 2026
+5. 打印 fasta_clean.core.aln 的 SNP 数量：
+SNP : 12951
+6. 生成 SNP 矩阵：fasta_clean.core.aln.tab
+This is snp-dists 0.8.2
+Will use 1 threads.
+Read 385 sequences of length 12951
+SNP 矩阵已生成并保存为 fasta_clean.core.aln.tab
+Pipeline execution completed. Logs are saved in pipeline.log.

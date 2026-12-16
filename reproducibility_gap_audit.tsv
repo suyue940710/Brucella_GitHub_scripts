@@ -1,0 +1,15 @@
+Module	Status	Evidence available	Outstanding
+Metadata	Partial	Parser, NCBI snapshot, S2	Actual retrieval command/raw BioSample export, original metadata recoding and full species mapping
+QC	Partial	S1, metric script, candidate list 131	Actual filter steps and per-accession reasons; boundary and accession versions
+FastANI	Partial	Actual command, 28 threads, reshape script	query.list, reference.list, version, raw output and Excel conversion
+MLST	Partial	Original command --scheme brucella, S2/S7	Raw output/log, version/database snapshot and input list
+Resistance screening	Critical discrepancy	ABRicate command fragment and original summary, S3	Full run script, actual db value, ABRicate version/database snapshot, raw output and curation; reconcile ResFinder wording
+Species trees	Partial	Two exact tree pairs, IQ-TREE logs, run summary	Confirm final method, B. anthropi/B. lupini/ST8 logs, full alignment/pre-mask counts, actual support trees, reference/outgroup mapping
+RhierBAPS	Partial	Actual R script max.depth 2, n.pops 20	all_SP.aln, FastBaps.csv, package version, level used, seed record if available
+ST8 dating	Partial	Five model scripts, S4/S5	Actual VCF/reference/date/tree inputs; TempEst and seven excluded records
+ST8 geography	Partial	Mugration scripts and S6	Actual clean tree, strip_comments.py, per-route outputs and replicate outputs
+Descriptive ARG statistics	New check tested	S3 summary and synthetic worked example	Complete acquired/intrinsic curation, formal tests and scripts if reported
+GUI figures	Partial, scripts not required	S1–S8, two iTOL trees/tracks, two R scripts	Panel-input tables, actual GUI project or settings, other iTOL tracks, two host mismatches
+MGE context	Missing records	S8, stated RAST/Easyfig workflow	Original annotations, region accessions/coordinates, manual curation, comparison/project inputs
+Environment	Partial	Versions in manuscript and two logs	Actual environment/package versions for final runs; historical environment is not final
+Archive	Not yet public	V3 draft	Review permissions/privacy, GitHub release and permanent DOI; test end-to-end

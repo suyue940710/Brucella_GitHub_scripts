@@ -1,0 +1,11 @@
+Species	Issue	Tree node ID	Assembly accession	iTOL label	S2 label or note
+Brucella melitensis	special_tree_node	Outgroup		1	Verify original tree and reference/outgroup mapping
+Brucella melitensis	special_tree_node	Reference		2	Verify original tree and reference/outgroup mapping
+Brucella melitensis	S2_accession_not_explicit_in_tree_annotation		GCA_000007125.1		May correspond to special tree nodes; unverified
+Brucella melitensis	S2_accession_not_explicit_in_tree_annotation		GCA_003516085.1		May correspond to special tree nodes; unverified
+Brucella abortus	special_tree_node	Reference		Cattle	Verify original tree and reference/outgroup mapping
+Brucella abortus	host_label_mismatch	GCA_011801185.1_ASM1180118v1_genomic	GCA_011801185.1	Unknown	Others
+Brucella abortus	special_tree_node	Outgroup		Unknown	Verify original tree and reference/outgroup mapping
+Brucella abortus	host_label_mismatch	GCA_016107505.1_ASM1610750v1_genomic	GCA_016107505.1	Unknown	Sheep
+Brucella abortus	S2_accession_not_explicit_in_tree_annotation		GCA_000369945.1		May correspond to special tree nodes; unverified
+Brucella abortus	S2_accession_not_explicit_in_tree_annotation		GCA_000742195.1		May correspond to special tree nodes; unverified

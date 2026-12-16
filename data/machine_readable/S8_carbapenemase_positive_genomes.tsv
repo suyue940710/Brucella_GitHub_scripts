@@ -1,0 +1,6 @@
+NCBI Assembly accession (reference genome)	BioSample	Species	Location	Date	Source	Gene	Assembly evidence
+GCA_003937425.1	SAMN10249151	B. lupini	Pakistan	2016	Environment	blaVIM-4	Scaffold
+GCA_003937445.1	SAMN10249178	B. lupini	Pakistan	2016	Environment	blaVIM-4	Scaffold
+GCA_021165815.1	SAMN23500291	B. lupini	China	2021	Human	blaIMP-8	Circular plasmid reported in original publication
+GCA_024720755.1	SAMN29815251	B. lupini	China	2018	Environment	blaIMP-1	Not verified
+GCA_029835385.1	SAMN30525587	B. lupini	Pakistan	2018	Unknown	blaVIM-4	Contig

@@ -1,0 +1,132 @@
+Assembly accession	Organism as recorded in supplied NCBI snapshot	BioSample	Status	Exclusion reason
+GCA_000157795.1	Brucella pinnipedialis M163/99/10	SAMN02595281	Not present in final S2	Not verified
+GCA_000332835.1	Brucella intermedia M86	SAMN02470612	Not present in final S2	Not verified
+GCA_000409625.1	Brucella anthropi 60a	SAMN02471780	Not present in final S2	Not verified
+GCA_000559065.1	Brucella rhizosphaerae SJY1	SAMN02952963	Not present in final S2	Not verified
+GCA_001586735.1	Brucella anthropi	SAMN03764499	Not present in final S2	Not verified
+GCA_001637305.1	Brucella intermedia	SAMN04584778	Not present in final S2	Not verified
+GCA_002290685.1	Brucella abortus	SAMN07572673	Not present in final S2	Not verified
+GCA_002290725.1	Brucella abortus	SAMN07572671	Not present in final S2	Not verified
+GCA_002290745.1	Brucella abortus	SAMN07572666	Not present in final S2	Not verified
+GCA_002290785.1	Brucella abortus	SAMN07572681	Not present in final S2	Not verified
+GCA_002290805.1	Brucella abortus	SAMN07572686	Not present in final S2	Not verified
+GCA_002291285.1	Brucella abortus	SAMN07572693	Not present in final S2	Not verified
+GCA_002291305.1	Brucella abortus	SAMN07572692	Not present in final S2	Not verified
+GCA_002291325.1	Brucella abortus	SAMN07572694	Not present in final S2	Not verified
+GCA_002291365.1	Brucella abortus	SAMN07572695	Not present in final S2	Not verified
+GCA_002291385.1	Brucella abortus	SAMN07572659	Not present in final S2	Not verified
+GCA_002298235.1	Brucellaceae bacterium UBA688	SAMN06457064	Not present in final S2	Not verified
+GCA_002310355.1	Brucella abortus	SAMN07572607	Not present in final S2	Not verified
+GCA_002342125.1	Brucella intermedia	SAMN06452796	Not present in final S2	Not verified
+GCA_002359875.1	Brucellaceae bacterium UBA2630	SAMN06451725	Not present in final S2	Not verified
+GCA_002391935.1	Brucella anthropi	SAMN06453880	Not present in final S2	Not verified
+GCA_002453395.1	Brucella anthropi	SAMN06457537	Not present in final S2	Not verified
+GCA_002453635.1	Brucellaceae bacterium UBA6749	SAMN06457277	Not present in final S2	Not verified
+GCA_002453855.1	Brucellaceae bacterium UBA6738	SAMN06452002	Not present in final S2	Not verified
+GCA_002454055.1	Brucellaceae bacterium UBA6728	SAMN06457014	Not present in final S2	Not verified
+GCA_002454835.1	Brucella anthropi	SAMN06450616	Not present in final S2	Not verified
+GCA_002472885.1	Brucella anthropi	SAMN06451511	Not present in final S2	Not verified
+GCA_002476875.1	Brucellaceae bacterium UBA7531	SAMN06450835	Not present in final S2	Not verified
+GCA_003049685.2	Brucella pituitosa	SAMN08800193	Not present in final S2	Not verified
+GCA_003528245.1	Brucella anthropi	SAMN08019521	Not present in final S2	Not verified
+GCA_003852825.1	Brucella intermedia	SAMN10169096	Not present in final S2	Not verified
+GCA_003860205.1	Brucellaceae bacterium VT-16-1752	SAMN10334429	Not present in final S2	Not verified
+GCA_008932305.1	Brucella tritici	SAMN12821301	Not present in final S2	Not verified
+GCA_008932555.1	Brucella intermedia	SAMN12821288	Not present in final S2	Not verified
+GCA_008932705.1	Brucella anthropi	SAMN12821280	Not present in final S2	Not verified
+GCA_008932815.1	Brucella anthropi	SAMN12821275	Not present in final S2	Not verified
+GCA_012103035.1	Brucella oryzae	SAMN12500703	Not present in final S2	Not verified
+GCA_012395205.1	Brucella pseudogrignonensis	SAMN12500699	Not present in final S2	Not verified
+GCA_012395245.1	Brucella tritici	SAMN12500705	Not present in final S2	Not verified
+GCA_012839885.1	Brucella intermedia	SAMN13893596	Not present in final S2	Not verified
+GCA_013109225.1	Brucella pseudogrignonensis	SAMN08166471	Not present in final S2	Not verified
+GCA_014640615.1	Brucella endophytica	SAMD00245013	Not present in final S2	Not verified
+GCA_014860045.1	Brucella anthropi	SAMN16148045	Not present in final S2	Not verified
+GCA_016700235.1	Brucella anthropi	SAMN16577140	Not present in final S2	Not verified
+GCA_020637695.1	Brucellaceae bacterium	SAMN15687937	Not present in final S2	Not verified
+GCA_020637715.1	Brucellaceae bacterium	SAMN15687936	Not present in final S2	Not verified
+GCA_020637735.1	Brucellaceae bacterium	SAMN15687935	Not present in final S2	Not verified
+GCA_020637755.1	Brucellaceae bacterium	SAMN15687934	Not present in final S2	Not verified
+GCA_020637775.1	Brucellaceae bacterium	SAMN15687933	Not present in final S2	Not verified
+GCA_023108915.1	Brucella tritici	SAMN24256305	Not present in final S2	Not verified
+GCA_023554105.1	Brucella sp. 21LCYQ03	SAMN28512000	Not present in final S2	Not verified
+GCA_023650975.1	Brucella abortus	SAMN28689831	Not present in final S2	Not verified
+GCA_023651335.1	Brucella abortus	SAMN28700314	Not present in final S2	Not verified
+GCA_023651355.1	Brucella abortus	SAMN28700307	Not present in final S2	Not verified
+GCA_023651395.1	Brucella abortus	SAMN28699917	Not present in final S2	Not verified
+GCA_023651435.1	Brucella abortus	SAMN28699911	Not present in final S2	Not verified
+GCA_023651455.1	Brucella abortus	SAMN28693226	Not present in final S2	Not verified
+GCA_023651535.1	Brucella abortus	SAMN28693189	Not present in final S2	Not verified
+GCA_023651595.1	Brucella abortus	SAMN28690480	Not present in final S2	Not verified
+GCA_023651635.1	Brucella abortus	SAMN28690478	Not present in final S2	Not verified
+GCA_023651695.1	Brucella abortus	SAMN28690472	Not present in final S2	Not verified
+GCA_023660055.1	Brucella pseudogrignonensis	SAMN09005636	Not present in final S2	Not verified
+GCA_025846885.2	Brucella sp. HL-2	SAMN31210271	Not present in final S2	Not verified
+GCA_026256565.1	Brucella intermedia	SAMN30712867	Not present in final S2	Not verified
+GCA_026256595.1	Brucella intermedia	SAMN30712865	Not present in final S2	Not verified
+GCA_026256925.1	Brucella intermedia	SAMN30712862	Not present in final S2	Not verified
+GCA_028620865.1	Brucella anthropi	SAMN32818113	Not present in final S2	Not verified
+GCA_028621035.1	Brucella gallinifaecis	SAMN32818139	Not present in final S2	Not verified
+GCA_028621395.1	Brucella intermedia	SAMN32818115	Not present in final S2	Not verified
+GCA_029834515.1	Brucella intermedia	SAMN34087056	Not present in final S2	Not verified
+GCA_029835035.1	Brucella intermedia GD04153	SAMN30525609	Not present in final S2	Not verified
+GCA_029836675.1	Brucella anthropi	SAMN30525522	Not present in final S2	Not verified
+GCA_029837975.1	Brucella anthropi	SAMN30525457	Not present in final S2	Not verified
+GCA_029840335.1	Brucella anthropi	SAMN30525345	Not present in final S2	Not verified
+GCA_029844765.1	Brucella anthropi	SAMN30525125	Not present in final S2	Not verified
+GCA_030268145.1	Brucella sp. NBRC 12950	SAMD00557614	Not present in final S2	Not verified
+GCA_031253705.1	Brucellaceae bacterium	SAMN21241353	Not present in final S2	Not verified
+GCA_031277755.1	Brucellaceae bacterium	SAMN21242443	Not present in final S2	Not verified
+GCA_031454375.1	Brucella pseudogrignonensis	SAMN18247422	Not present in final S2	Not verified
+GCA_031985945.1	Brucella anthropi	SAMN29160658	Not present in final S2	Not verified
+GCA_031987745.1	Brucella sp.	SAMN29160614	Not present in final S2	Not verified
+GCA_031988045.1	Brucella cytisi	SAMN29160605	Not present in final S2	Not verified
+GCA_031993465.1	Brucella anthropi	SAMN29159248	Not present in final S2	Not verified
+GCA_032007605.1	Brucella sp.	SAMN29159923	Not present in final S2	Not verified
+GCA_032015765.1	Brucella intermedia	SAMN29160087	Not present in final S2	Not verified
+GCA_032056605.1	Brucella anthropi	SAMN29161368	Not present in final S2	Not verified
+GCA_032062405.1	Brucella intermedia	SAMN29161727	Not present in final S2	Not verified
+GCA_032069165.1	Brucella anthropi	SAMN29162156	Not present in final S2	Not verified
+GCA_032070845.1	Brucella intermedia	SAMN29161073	Not present in final S2	Not verified
+GCA_032071785.1	Brucella intermedia	SAMN29161040	Not present in final S2	Not verified
+GCA_032078055.1	Brucella sp.	SAMN29161195	Not present in final S2	Not verified
+GCA_032079925.1	Brucella anthropi	SAMN29161142	Not present in final S2	Not verified
+GCA_032085995.1	Brucella sp.	SAMN29163420	Not present in final S2	Not verified
+GCA_032102745.1	Brucella anthropi	SAMN29163681	Not present in final S2	Not verified
+GCA_032104425.1	Brucella sp.	SAMN29163024	Not present in final S2	Not verified
+GCA_032105565.1	Brucella anthropi	SAMN29163260	Not present in final S2	Not verified
+GCA_032114075.1	Brucella sp.	SAMN29163333	Not present in final S2	Not verified
+GCA_032190615.1	Brucella pseudogrignonensis	SAMN37196901	Not present in final S2	Not verified
+GCA_036042865.1	Brucella abortus	SAMN39278654	Not present in final S2	Not verified
+GCA_036807145.1	Brucella anthropi	SAMN28750023	Not present in final S2	Not verified
+GCA_036817065.1	Brucella anthropi	SAMN28750271	Not present in final S2	Not verified
+GCA_036837905.1	Brucella intermedia	SAMN28751172	Not present in final S2	Not verified
+GCA_039206955.1	Brucella pseudogrignonensis	SAMN40501454	Not present in final S2	Not verified
+GCA_039545455.1	Brucella sp. BE17	SAMN41107911	Not present in final S2	Not verified
+GCA_039674265.1	Brucella sp. TWI559	SAMN40712739	Not present in final S2	Not verified
+GCA_039674445.1	Brucella sp. TWI432	SAMN40712732	Not present in final S2	Not verified
+GCA_040371715.1	Brucella sp. NBRC 14130	SAMD00644053	Not present in final S2	Not verified
+GCA_040391195.1	Brucella sp.	SAMN39477570	Not present in final S2	Not verified
+GCA_040392765.1	Brucella pituitosa	SAMN39477498	Not present in final S2	Not verified
+GCA_040394535.1	Brucella pecoris	SAMN39477410	Not present in final S2	Not verified
+GCA_040395575.1	Brucella thiophenivorans	SAMN39477358	Not present in final S2	Not verified
+GCA_040396385.1	Brucella tritici	SAMN39477317	Not present in final S2	Not verified
+GCA_041930125.1	Brucella endophytica	SAMN15236484	Not present in final S2	Not verified
+GCA_046630315.1	Brucella anthropi	SAMN04370557	Not present in final S2	Not verified
+GCA_047308065.1	Brucella sp. H1_1004	SAMN38777125	Not present in final S2	Not verified
+GCA_048799565.1	Brucella sp.	SAMN47143661	Not present in final S2	Not verified
+GCA_049065635.1	Brucella sp. SA075A	SAMN39941984	Not present in final S2	Not verified
+GCA_049065735.1	Brucella sp. IR073	SAMN39941976	Not present in final S2	Not verified
+GCA_049646845.1	Brucella anthropi	SAMN40011767	Not present in final S2	Not verified
+GCA_049670625.1	Brucella anthropi	SAMN40011576	Not present in final S2	Not verified
+GCA_050990715.1	Brucella pseudogrignonensis	SAMN41551843	Not present in final S2	Not verified
+GCA_051016495.1	Brucella abortus	SAMN49096533	Not present in final S2	Not verified
+GCA_051133335.1	Brucella canis	SAMN49504157	Not present in final S2	Not verified
+GCA_051451765.1	Brucella anthropi	SAMN48730277	Not present in final S2	Not verified
+GCA_051451985.1	Brucella anthropi	SAMN48730266	Not present in final S2	Not verified
+GCA_902825325.1	Brucella tritici	SAMEA6623800	Not present in final S2	Not verified
+GCA_921447385.1	Brucella melitensis	SAMEA11323388	Not present in final S2	Not verified
+GCA_947241995.1	Brucella melitensis	SAMEA111525744	Not present in final S2	Not verified
+GCA_947242235.1	Brucella melitensis	SAMEA111525768	Not present in final S2	Not verified
+GCA_947242515.1	Brucella melitensis	SAMEA111525737	Not present in final S2	Not verified
+GCA_947242715.1	Brucella melitensis	SAMEA111525774	Not present in final S2	Not verified

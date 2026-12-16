@@ -1,0 +1,1668 @@
+ID	GenBank accession	Assembly BioSample Accession	ST	geographic location	Continent	collection date	host	Species	Taxonomic group	Assembly size (Mb)
+1	GCA_000370045.1	SAMN00811159	1	Poland	Europe	1963	Pig	Brucella abortus	Classical Brucella	3.287091
+2	GCA_000366325.1	SAMN00811160	35	Unknown	Unknown	1978	Unknown	Brucella abortus	Classical Brucella	3.278535
+3	GCA_000370225.1	SAMN00811161	36	Nigeria	Africa	1980	Unknown	Brucella abortus	Classical Brucella	3.27873
+4	GCA_000366345.1	SAMN00811162	2	Spain	Europe	1980	Cattle	Brucella abortus	Classical Brucella	3.27851
+5	GCA_000366365.1	SAMN00811163	1	New Zealand	Oceania	1980	Cattle	Brucella abortus	Classical Brucella	3.295972
+6	GCA_000366385.1	SAMN00811164	2	Greece	Europe	1985	Cattle	Brucella abortus	Classical Brucella	3.281183
+7	GCA_000370285.1	SAMN00811165	31	India	Asia	1985	Cattle	Brucella abortus	Classical Brucella	3.275083
+8	GCA_000366405.1	SAMN00811166	1	United Kingdom	Europe	1967	Cattle	Brucella abortus	Classical Brucella	3.284164
+9	GCA_000370325.1	SAMN00811167	2	United Kingdom	Europe	1967	Cattle	Brucella abortus	Classical Brucella	3.278582
+10	GCA_000366425.1	SAMN00811168	1	Spain	Europe	1988	Cattle	Brucella abortus	Classical Brucella	3.284328
+11	GCA_000366445.1	SAMN00811169	1	Mozambique	Africa	1988	Cattle	Brucella abortus	Classical Brucella	3.286132
+12	GCA_000366465.1	SAMN00811171	1	Saudi Arabia	Asia	1990	Cattle	Brucella abortus	Classical Brucella	3.28633
+13	GCA_000366485.1	SAMN00811172	1	Bolivia	South America	1993	Cattle	Brucella abortus	Classical Brucella	3.285426
+14	GCA_000365785.1	SAMN00811173	1	Zimbabwe	Africa	2006	Cattle	Brucella abortus	Classical Brucella	3.286043
+15	GCA_000365605.1	SAMN00811174	1	Portugal	Europe	2006	Sheep	Brucella abortus	Classical Brucella	3.284467
+16	GCA_000365725.1	SAMN00811176	1	Italy	Europe	2007	Unknown	Brucella abortus	Classical Brucella	3.285803
+17	GCA_000370425.1	SAMN00811177	2	Portugal	Europe	2004	Cattle	Brucella abortus	Classical Brucella	3.279933
+18	GCA_000365765.1	SAMN00811178	33	Sudan	Africa	2005	Cattle	Brucella abortus	Classical Brucella	3.279063
+19	GCA_000370445.1	SAMN00811179	6	Sudan	Africa	2005	Unknown	Brucella abortus	Classical Brucella	3.278987
+20	GCA_000370465.1	SAMN00811180	34	Sudan	Africa	2005	Unknown	Brucella abortus	Classical Brucella	3.280699
+21	GCA_000370065.1	SAMN00811181	38	Kenya	Africa	1963	Cattle	Brucella abortus	Classical Brucella	3.28563
+22	GCA_000370485.1	SAMN00811182	34	Sudan	Africa	2005	Cattle	Brucella abortus	Classical Brucella	3.280952
+23	GCA_000399725.1	SAMN00811183	1	Ireland	Europe	unknown	Cattle	Brucella abortus	Classical Brucella	3.286244
+24	GCA_000365645.1	SAMN00811184	29	Israel	Asia	unknown	Sheep	Brucella abortus	Classical Brucella	3.286
+25	GCA_000365625.1	SAMN00811185	2	Israel	Asia	unknown	Cattle	Brucella abortus	Classical Brucella	3.262795
+26	GCA_000365665.1	SAMN00811186	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.285688
+27	GCA_000365805.1	SAMN00811187	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.28548
+28	GCA_000370505.1	SAMN00811188	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.286581
+29	GCA_000366185.1	SAMN00811189	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.28646
+30	GCA_000365685.1	SAMN00811190	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.287413
+31	GCA_000370525.1	SAMN00811191	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.286304
+32	GCA_000366605.1	SAMN00811192	1	Poland	Europe	1963	Cattle	Brucella abortus	Classical Brucella	3.286377
+33	GCA_000365825.1	SAMN00811193	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.281037
+34	GCA_000370545.1	SAMN00811194	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.286963
+35	GCA_000366645.1	SAMN00811195	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.286494
+36	GCA_000366685.1	SAMN00811196	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.285845
+37	GCA_000366745.1	SAMN00811197	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.285926
+38	GCA_000366725.1	SAMN00811198	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.28641
+39	GCA_000366665.1	SAMN00811199	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.286455
+40	GCA_000366765.1	SAMN00811200	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.286129
+41	GCA_000366705.1	SAMN00811201	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.286209
+42	GCA_000366785.1	SAMN00811202	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.285848
+43	GCA_000370085.1	SAMN00811203	1	India	Asia	1964	Sheep	Brucella abortus	Classical Brucella	3.287431
+44	GCA_000366805.1	SAMN00811204	1	United Kingdom	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.286031
+45	GCA_000366845.1	SAMN00811206	41	Unknown	Unknown	1964	Cattle	Brucella melitensis	Classical Brucella	3.297832
+46	GCA_000366865.1	SAMN00811207	8	India	Asia	1966	Sheep	Brucella melitensis	Classical Brucella	3.297701
+47	GCA_000370645.1	SAMN00811208	12	Zimbabwe	Africa	2006	Sheep	Brucella melitensis	Classical Brucella	3.29686
+48	GCA_000366925.1	SAMN00811209	7	Portugal	Europe	2005	Cattle	Brucella melitensis	Classical Brucella	3.319669
+49	GCA_000366945.1	SAMN00811210	8	Portugal	Europe	2006	Sheep	Brucella melitensis	Classical Brucella	3.29761
+50	GCA_000366965.1	SAMN00811211	7	Norway	Europe	2002	Human	Brucella melitensis	Classical Brucella	3.290007
+51	GCA_000366985.1	SAMN00811212	11	Italy	Europe	2007	Sheep	Brucella melitensis	Classical Brucella	3.300614
+52	GCA_000370685.1	SAMN00811213	8	Kosovo	Europe	2001	Cattle	Brucella melitensis	Classical Brucella	3.299548
+53	GCA_000366285.1	SAMN00811214	2	United Kingdom	Europe	1964	Cattle	Brucella abortus	Classical Brucella	3.278557
+54	GCA_000367025.1	SAMN00811215	43	Unknown	Unknown	2007	Unknown	Brucella melitensis	Classical Brucella	3.300654
+55	GCA_000370725.1	SAMN00811216	12	Somalia	Africa	2006	Human	Brucella melitensis	Classical Brucella	3.295672
+56	GCA_000367045.1	SAMN00811217	12	Somalia	Africa	2005	Human	Brucella melitensis	Classical Brucella	3.296038
+57	GCA_000370745.1	SAMN00811218	10	United Kingdom	Europe	2004	Human	Brucella melitensis	Classical Brucella	3.322387
+58	GCA_000366585.1	SAMN00811219	42	Somalia	Africa	2006	Human	Brucella melitensis	Classical Brucella	3.232427
+59	GCA_000370765.1	SAMN00811220	12	Somalia	Africa	2006	Human	Brucella melitensis	Classical Brucella	3.295911
+60	GCA_000370785.1	SAMN00811221	12	Nigeria	Africa	2006	Human	Brucella melitensis	Classical Brucella	3.295037
+61	GCA_000370865.1	SAMN00811222	8	United Kingdom	Europe	2005	Human	Brucella melitensis	Classical Brucella	3.301172
+62	GCA_000370945.1	SAMN00811223	47	Thailand	Asia	1963	Unknown	Brucella microti	Classical Brucella	3.353781
+63	GCA_000371005.1	SAMN00811224	25	USA	North America	1999	Others	Brucella microti	Classical Brucella	3.313861
+64	GCA_000366105.1	SAMN00811225	34	Nigeria	Africa	1965	Unknown	Brucella abortus	Classical Brucella	3.281592
+65	GCA_000371045.1	SAMN00811226	23	Unknown	Unknown	1997	Others	Brucella microti	Classical Brucella	3.307641
+66	GCA_000367125.1	SAMN00811227	26	United Kingdom	Europe	2005	Others	Others	Classical Brucella	3.3149
+67	GCA_000371065.1	SAMN00811228	25	United Kingdom	Europe	1999	Others	Brucella microti	Classical Brucella	3.376429
+68	GCA_000367105.1	SAMN00811229	25	United Kingdom	Europe	2001	Others	Brucella microti	Classical Brucella	3.373727
+69	GCA_000371105.1	SAMN00811230	18	Unknown	Unknown	1963	Unknown	Brucella canis	Classical Brucella	3.308133
+70	GCA_000366085.1	SAMN00811231	17	Unknown	Unknown	1963	Unknown	Brucella canis	Classical Brucella	3.308242
+71	GCA_000371125.1	SAMN00811232	46	Denmark	Europe	1963	Unknown	Brucella suis	Classical Brucella	3.321466
+72	GCA_000366205.1	SAMN00811233	14	Unknown	Unknown	1992	Unknown	Brucella suis	Classical Brucella	3.308809
+73	GCA_000366225.1	SAMN00811234	15	Czechoslovakia	Europe	1992	Others	Brucella suis	Classical Brucella	3.324925
+74	GCA_000371165.1	SAMN00811235	15	Unknown	Unknown	2002	Unknown	Brucella suis	Classical Brucella	3.32504
+75	GCA_000370125.1	SAMN00811236	2	Uganda	Africa	1965	Unknown	Brucella abortus	Classical Brucella	3.278954
+76	GCA_000365565.1	SAMN00811237	15	Belgium	Europe	unknown	Unknown	Brucella suis	Classical Brucella	3.297901
+77	GCA_000366305.1	SAMN00811238	1	United Kingdom	Europe	1967	Unknown	Brucella abortus	Classical Brucella	3.286195
+78	GCA_000371305.1	SAMN00839695	45	Belgium	Europe	unknown	Pig	Brucella suis	Classical Brucella	3.335164
+79	GCA_000371205.1	SAMN00839696	16	France	Europe	unknown	Pig	Brucella suis	Classical Brucella	3.348941
+80	GCA_000370665.1	SAMN00839697	39	Thailand	Asia	2006	Human	Brucella melitensis	Classical Brucella	3.298896
+81	GCA_000370265.1	SAMN00839698	29	Mexico	North America	1984	Human	Brucella abortus	Classical Brucella	3.305799
+82	GCA_000370385.1	SAMN00839699	28	Portugal	Europe	2005	Cattle	Brucella abortus	Classical Brucella	3.292824
+83	GCA_000370245.1	SAMN00839700	32	Chad	Africa	1980	Cattle	Brucella abortus	Classical Brucella	3.293675
+84	GCA_000370305.1	SAMN00839701	34	Sudan	Africa	1987	Cattle	Brucella abortus	Classical Brucella	3.303778
+85	GCA_000370805.1	SAMN00839702	40	United Kingdom	Europe	2005	Human	Brucella melitensis	Classical Brucella	3.30717
+86	GCA_000370585.1	SAMN00839703	21	Japan	Asia	1979	Others	Brucella canis	Classical Brucella	3.28963
+87	GCA_000369945.1	SAMN00839704	1	United Kingdom	Europe	unknown	Cattle	Brucella abortus	Classical Brucella	3.296863
+88	GCA_000370105.1	SAMN00839705	5	Zimbabwe	Africa	1964	Cattle	Brucella abortus	Classical Brucella	3.294944
+89	GCA_000370145.1	SAMN00839706	5	USA	North America	1965	Human	Brucella abortus	Classical Brucella	3.293789
+90	GCA_000370565.1	SAMN00839707	2	Mongolia	Asia	2008	Cattle	Brucella abortus	Classical Brucella	3.291715
+91	GCA_000398805.1	SAMN00839708	2	Bolivia	South America	1993	Cattle	Brucella abortus	Classical Brucella	3.289675
+92	GCA_000370405.1	SAMN00839709	2	Thailand	Asia	2006	Cattle	Brucella abortus	Classical Brucella	3.28684
+93	GCA_000370165.1	SAMN00839710	2	Iraq	Asia	1967	Cattle	Brucella abortus	Classical Brucella	3.30775
+94	GCA_000370845.1	SAMN00839711	11	Egypt	Africa	1999	Human	Brucella melitensis	Classical Brucella	3.3238
+95	GCA_000371085.1	SAMN00839712	14	Unknown	Unknown	unknown	Unknown	Brucella suis	Classical Brucella	3.311044
+96	GCA_000371185.1	SAMN00839713	15	France	Europe	unknown	Others	Brucella suis	Classical Brucella	3.346445
+97	GCA_000371265.1	SAMN00839714	44	Germany	Europe	unknown	Others	Brucella suis	Classical Brucella	3.333083
+98	GCA_000371245.1	SAMN00839715	16	Germany	Europe	unknown	Pig	Brucella suis	Classical Brucella	3.33596
+99	GCA_000370925.1	SAMN00839716	25	Unknown	Unknown	1994	Others	Brucella microti	Classical Brucella	3.324827
+100	GCA_000369905.1	SAMN00839717	1	United Kingdom	Europe	1965	Cattle	Brucella abortus	Classical Brucella	3.273643
+101	GCA_000369985.1	SAMN00839718	2	Egypt	Africa	1963	Unknown	Brucella abortus	Classical Brucella	3.30442
+102	GCA_000370025.1	SAMN00839719	2	France	Europe	1963	Human	Brucella abortus	Classical Brucella	3.284092
+103	GCA_000369925.1	SAMN00839720	2	United Kingdom	Europe	1978	Unknown	Brucella abortus	Classical Brucella	3.302935
+104	GCA_000370005.1	SAMN00839721	2	Germany	Europe	1963	Unknown	Brucella abortus	Classical Brucella	3.297446
+105	GCA_000370365.1	SAMN00839722	6	Zimbabwe	Africa	2006	Cattle	Brucella abortus	Classical Brucella	3.303558
+106	GCA_000370185.1	SAMN00839723	34	Chad	Africa	1978	Cattle	Brucella abortus	Classical Brucella	3.288055
+107	GCA_000370825.1	SAMN00839724	8	Cyprus	Europe	2006	Human	Brucella melitensis	Classical Brucella	3.310006
+108	GCA_000371025.1	SAMN00839725	23	Germany	Europe	1996	Others	Brucella microti	Classical Brucella	3.361076
+109	GCA_000370885.1	SAMN00839726	13	Argentina	South America	1963	Sheep	Others	Classical Brucella	3.279023
+110	GCA_000371225.1	SAMN00839727	16	Germany	Europe	2006	Pig	Brucella suis	Classical Brucella	3.341187
+111	GCA_000370985.1	SAMN00839728	49	Spain	Europe	2006	Others	Others	Classical Brucella	3.360293
+112	GCA_000369965.1	SAMN00839729	1	United Kingdom	Europe	1964	Cattle	Brucella abortus	Classical Brucella	3.315738
+113	GCA_000370705.1	SAMN00839730	8	Turkey	Europe	2005	Unknown	Brucella melitensis	Classical Brucella	3.299419
+114	GCA_000367005.1	SAMN00839731	8	Sudan	Africa	2005	Cattle	Brucella melitensis	Classical Brucella	3.298746
+115	GCA_000370625.1	SAMN00839732	8	Pakistan	Asia	2008	Sheep	Brucella melitensis	Classical Brucella	3.29778
+116	GCA_000365585.1	SAMN00839733	15	Unknown	Unknown	2003	Unknown	Brucella suis	Classical Brucella	3.31612
+117	GCA_000371285.1	SAMN00839734	15	Belgium	Europe	unknown	Pig	Brucella suis	Classical Brucella	3.320904
+118	GCA_000371325.1	SAMN00839735	15	Italy	Europe	unknown	Pig	Brucella suis	Classical Brucella	3.321764
+119	GCA_000370905.1	SAMN00839736	13	Spain	Europe	1981	Sheep	Others	Classical Brucella	3.300454
+120	GCA_000367065.1	SAMN00839737	13	New Zealand	Oceania	1980	Sheep	Others	Classical Brucella	3.303334
+121	GCA_000331635.1	SAMN00847564	14	Unknown	Unknown	unknown	Unknown	Brucella suis	Classical Brucella	3.299107
+122	GCA_000367085.1	SAMN01047729	13	Croatia	Europe	2005	Sheep	Others	Classical Brucella	3.267028
+123	GCA_000366625.1	SAMN01047730	7	Argentina	South America	2006	Human	Brucella melitensis	Classical Brucella	3.29182
+124	GCA_000366885.1	SAMN01047731	7	Argentina	South America	2006	Human	Brucella melitensis	Classical Brucella	3.292448
+125	GCA_000366905.1	SAMN01047732	7	Argentina	South America	1996	Human	Brucella melitensis	Classical Brucella	3.290983
+126	GCA_000366265.1	SAMN01047733	14	Argentina	South America	2004	Human	Brucella suis	Classical Brucella	3.307773
+127	GCA_000371145.1	SAMN01047734	14	Argentina	South America	1996	Human	Brucella suis	Classical Brucella	3.306601
+128	GCA_000367285.1	SAMN01047735	20	Argentina	South America	2008	Human	Brucella canis	Classical Brucella	3.313757
+129	GCA_000370605.1	SAMN01047736	20	Chile	South America	2001	Human	Brucella canis	Classical Brucella	3.314031
+130	GCA_000367265.1	SAMN01047737	-	Colombia	South America	2006	Human	Brucella canis	Classical Brucella	3.228338
+131	GCA_000366565.1	SAMN01047738	1	Argentina	South America	2000	Human	Brucella abortus	Classical Brucella	3.285441
+132	GCA_000366545.1	SAMN01047739	1	Argentina	South America	1996	Human	Brucella abortus	Classical Brucella	3.284291
+133	GCA_000366125.1	SAMN01047740	1	Argentina	South America	2004	Human	Brucella abortus	Classical Brucella	3.284909
+134	GCA_000366145.1	SAMN01047741	1	Argentina	South America	2004	Human	Brucella abortus	Classical Brucella	3.285661
+135	GCA_000366165.1	SAMN01047742	1	Argentina	South America	2005	Human	Brucella abortus	Classical Brucella	3.285875
+136	GCA_000366505.1	SAMN01047743	1	Argentina	South America	2005	Human	Brucella abortus	Classical Brucella	3.286002
+137	GCA_000366525.1	SAMN01047744	1	Argentina	South America	2009	Human	Brucella abortus	Classical Brucella	3.283758
+138	GCA_000365705.1	SAMN01047745	15	Spain	Europe	2006	Pig	Brucella suis	Classical Brucella	3.317103
+139	GCA_000366245.1	SAMN01047746	16	Unknown	Unknown	1994	Unknown	Brucella suis	Classical Brucella	3.319332
+140	GCA_000366825.1	SAMN01047747	20	Unknown	Unknown	2002	Unknown	Brucella canis	Classical Brucella	3.307765
+141	GCA_000370345.1	SAMN01047748	37	Mozambique	Africa	1988	Cattle	Brucella abortus	Classical Brucella	3.271247
+142	GCA_000370205.1	SAMN01047749	36	Senegal	Africa	1978	Cattle	Brucella abortus	Classical Brucella	3.282227
+143	GCA_000367305.1	SAMN01047750	21	South Africa	Africa	2005	Others	Brucella canis	Classical Brucella	3.217065
+144	GCA_000370965.1	SAMN01047751	23	France	Europe	1997	Others	Brucella microti	Classical Brucella	3.312508
+145	GCA_000366025.1	SAMN01047752	5	Unknown	Unknown	unknown	Others	Brucella abortus	Classical Brucella	3.286693
+146	GCA_000236255.1	SAMN01093721	14	Unknown	Unknown	unknown	Unknown	Brucella suis	Classical Brucella	3.316088
+147	GCA_000365745.1	SAMN01757984	1	Kosovo	Europe	2001	Cattle	Brucella abortus	Classical Brucella	3.286422
+148	GCA_000365865.1	SAMN01798236	7	Malta	Europe	1962	Sheep	Brucella melitensis	Classical Brucella	3.291764
+149	GCA_000365845.1	SAMN01798237	11	Italy	Europe	2006	Human	Brucella melitensis	Classical Brucella	3.300543
+150	GCA_000413515.1	SAMN01921145	13	Argentina	South America	2009	Sheep	Others	Classical Brucella	3.233955
+151	GCA_000366045.1	SAMN01921146	13	Argentina	South America	2009	Sheep	Others	Classical Brucella	3.291315
+152	GCA_000371345.1	SAMN01921147	13	Argentina	South America	2010	Sheep	Others	Classical Brucella	3.291421
+153	GCA_000365905.1	SAMN01921148	13	Argentina	South America	2011	Sheep	Others	Classical Brucella	3.290844
+154	GCA_000365925.1	SAMN01921149	13	Argentina	South America	2002	Sheep	Others	Classical Brucella	3.290866
+155	GCA_000365945.1	SAMN01921150	13	Argentina	South America	2001	Sheep	Others	Classical Brucella	3.276805
+156	GCA_000365965.1	SAMN01921151	13	Argentina	South America	2001	Sheep	Others	Classical Brucella	3.291724
+157	GCA_000365985.1	SAMN01921152	13	Unknown	Unknown	2008	Sheep	Others	Classical Brucella	3.290674
+158	GCA_000366005.1	SAMN01921153	13	Argentina	South America	1993	Sheep	Others	Classical Brucella	3.310455
+159	GCA_000366065.1	SAMN01921154	13	Argentina	South America	2006	Sheep	Others	Classical Brucella	3.289504
+160	GCA_000365885.1	SAMN01921155	13	Argentina	South America	2006	Sheep	Others	Classical Brucella	3.289392
+161	GCA_000413535.1	SAMN02092502	1	USA	North America	1968	Unknown	Brucella abortus	Classical Brucella	3.286104
+162	GCA_000413495.1	SAMN02092503	1	USA	North America	1978	Unknown	Brucella abortus	Classical Brucella	3.286423
+163	GCA_000478665.1	SAMN02092504	5	USA	North America	1980	Cattle	Brucella abortus	Classical Brucella	3.28187
+164	GCA_000414015.1	SAMN02092505	5	USA	North America	1982	Others	Brucella abortus	Classical Brucella	3.282039
+165	GCA_000413555.1	SAMN02092506	29	USA	North America	1982	Cattle	Brucella abortus	Classical Brucella	3.286088
+166	GCA_000413575.1	SAMN02092507	1	USA	North America	1984	Cattle	Brucella abortus	Classical Brucella	3.286543
+167	GCA_000413595.1	SAMN02092508	1	USA	North America	1985	Cattle	Brucella abortus	Classical Brucella	3.286425
+168	GCA_000413615.1	SAMN02092509	1	USA	North America	1986	Cattle	Brucella abortus	Classical Brucella	3.286575
+169	GCA_000413995.1	SAMN02092510	5	USA	North America	1987	Cattle	Brucella abortus	Classical Brucella	3.287056
+170	GCA_000413975.1	SAMN02092511	5	USA	North America	1989	Cattle	Brucella abortus	Classical Brucella	3.283679
+171	GCA_000413635.1	SAMN02092512	1	USA	North America	1990	Cattle	Brucella abortus	Classical Brucella	3.285923
+172	GCA_000413655.1	SAMN02092513	5	USA	North America	1990	Cattle	Brucella abortus	Classical Brucella	3.283303
+173	GCA_000413675.1	SAMN02092514	29	USA	North America	1990	Cattle	Brucella abortus	Classical Brucella	3.285596
+174	GCA_000413695.1	SAMN02092515	1	USA	North America	1990	Cattle	Brucella abortus	Classical Brucella	3.286408
+175	GCA_000413715.1	SAMN02092516	1	USA	North America	1990	Human	Brucella abortus	Classical Brucella	3.285499
+176	GCA_000413735.1	SAMN02092517	1	USA	North America	1994	Others	Brucella abortus	Classical Brucella	3.285956
+177	GCA_000413755.1	SAMN02092518	1	USA	North America	2001	Cattle	Brucella abortus	Classical Brucella	3.286959
+178	GCA_000413775.1	SAMN02092519	1	USA	North America	2001	Cattle	Brucella abortus	Classical Brucella	3.286218
+179	GCA_000413795.1	SAMN02092520	1	USA	North America	2000	Cattle	Brucella abortus	Classical Brucella	3.28674
+180	GCA_000413815.1	SAMN02092521	1	USA	North America	2010	Cattle	Brucella abortus	Classical Brucella	3.286678
+181	GCA_000413955.1	SAMN02092522	1	USA	North America	2010	Others	Brucella abortus	Classical Brucella	3.286586
+182	GCA_000413835.1	SAMN02092523	1	USA	North America	2010	Cattle	Brucella abortus	Classical Brucella	3.286446
+183	GCA_000477635.1	SAMN02297859	-	Spain	Europe	1997	Cattle	Brucella abortus	Classical Brucella	3.255174
+184	GCA_000480315.1	SAMN02334508	15	Unknown	Unknown	unknown	Cattle	Brucella suis	Classical Brucella	3.321549
+185	GCA_000480295.1	SAMN02334509	20	Unknown	Unknown	unknown	Cattle	Brucella canis	Classical Brucella	3.313525
+186	GCA_000480275.1	SAMN02334510	20	Unknown	Unknown	unknown	Cattle	Brucella canis	Classical Brucella	3.312907
+187	GCA_000480255.1	SAMN02334511	-	Unknown	Unknown	unknown	Cattle	Brucella abortus	Classical Brucella	3.433231
+188	GCA_000480235.1	SAMN02334512	-	Unknown	Unknown	unknown	Cattle	Brucella abortus	Classical Brucella	3.504296
+189	GCA_000480215.1	SAMN02334513	8	Unknown	Unknown	unknown	Cattle	Brucella melitensis	Classical Brucella	3.298248
+190	GCA_000480195.1	SAMN02334514	-	Unknown	Unknown	unknown	Cattle	Brucella canis	Classical Brucella	3.306897
+191	GCA_000480175.1	SAMN02334515	1	Unknown	Unknown	unknown	Cattle	Brucella abortus	Classical Brucella	3.286099
+192	GCA_000480095.1	SAMN02334516	8	Unknown	Unknown	unknown	Cattle	Brucella melitensis	Classical Brucella	3.300422
+193	GCA_000480155.1	SAMN02334517	15	Unknown	Unknown	unknown	Cattle	Brucella suis	Classical Brucella	3.318204
+194	GCA_000480075.1	SAMN02334518	3	Unknown	Unknown	unknown	Cattle	Brucella abortus	Classical Brucella	3.371126
+195	GCA_000480135.1	SAMN02334519	16	Unknown	Unknown	unknown	Cattle	Brucella suis	Classical Brucella	3.321746
+196	GCA_000480115.1	SAMN02334520	2	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.322941
+197	GCA_000480055.1	SAMN02334521	15	Unknown	Unknown	unknown	Unknown	Brucella suis	Classical Brucella	3.318006
+198	GCA_000480035.1	SAMN02334522	15	Unknown	Unknown	unknown	Unknown	Brucella suis	Classical Brucella	3.31552
+199	GCA_000480015.1	SAMN02334523	2	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.528544
+200	GCA_000479995.1	SAMN02334524	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.329019
+201	GCA_000479975.1	SAMN02334525	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.299275
+202	GCA_000479955.1	SAMN02334526	-	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.364174
+203	GCA_000590815.1	SAMN02371861	-	Mediterranean Sea	Europe	unknown	Others	Others	Classical Brucella	3.277545
+204	GCA_000590795.1	SAMN02402452	26	Mediterranean Sea	Europe	unknown	Others	Others	Classical Brucella	3.278034
+205	GCA_000661995.2	SAMN02427354	-	Unknown	Unknown	unknown	Unknown	Others	Classical Brucella	3.347849
+206	GCA_000662015.2	SAMN02427355	-	Unknown	Unknown	unknown	Unknown	Brucella canis	Classical Brucella	3.207684
+207	GCA_000662035.2	SAMN02427356	-	Unknown	Unknown	unknown	Unknown	Brucella microti	Classical Brucella	3.272897
+208	GCA_000712255.2	SAMN02427357	-	Unknown	Unknown	unknown	Unknown	Others	Classical Brucella	3.289681
+209	GCA_000292205.2	SAMN02469333	-	China	Asia	2010	Cattle	Brucella suis	Classical Brucella	3.273508
+210	GCA_000298575.1	SAMN02469334	21	China	Asia	2008	Human	Brucella canis	Classical Brucella	3.234827
+211	GCA_000298615.1	SAMN02469335	8	China	Asia	1986	Human	Brucella melitensis	Classical Brucella	3.276288
+212	GCA_000292185.2	SAMN02469336	21	China	Asia	1988	Human	Brucella canis	Classical Brucella	3.247324
+213	GCA_000292165.2	SAMN02469337	8	China	Asia	1956	Sheep	Brucella melitensis	Classical Brucella	3.286398
+214	GCA_000292065.1	SAMN02469338	8	China	Asia	unknown	Unknown	Brucella melitensis	Classical Brucella	3.282791
+215	GCA_000292045.1	SAMN02469340	14	China	Asia	unknown	Unknown	Brucella suis	Classical Brucella	3.287273
+216	GCA_000298595.1	SAMN02469341	8	China	Asia	1998	Human	Brucella melitensis	Classical Brucella	3.265383
+217	GCA_000292005.2	SAMN02469342	14	China	Asia	2001	Pig	Brucella suis	Classical Brucella	3.28655
+218	GCA_000292145.2	SAMN02469343	-	China	Asia	1983	Others	Brucella melitensis	Classical Brucella	3.240915
+219	GCA_000292125.1	SAMN02469344	7	China	Asia	unknown	Unknown	Brucella melitensis	Classical Brucella	3.270017
+220	GCA_000292085.2	SAMN02469345	8	China	Asia	2006	Human	Brucella melitensis	Classical Brucella	3.266259
+221	GCA_000292105.2	SAMN02469346	14	China	Asia	2008	Pig	Brucella suis	Classical Brucella	3.276782
+222	GCA_000292025.2	SAMN02469347	1	China	Asia	2000	Human	Brucella abortus	Classical Brucella	3.257978
+223	GCA_000298635.1	SAMN02469348	1	China	Asia	2001	Human	Brucella abortus	Classical Brucella	3.248564
+224	GCA_000250815.2	SAMN02469567	8	China	Asia	2011	Others	Brucella melitensis	Classical Brucella	3.283366
+225	GCA_000250775.2	SAMN02469569	14	China	Asia	2009	Human	Brucella suis	Classical Brucella	3.287279
+226	GCA_000250835.2	SAMN02469570	1	Unknown	Unknown	2011	Others	Brucella abortus	Classical Brucella	3.259991
+227	GCA_000250795.2	SAMN02469571	8	China	Asia	2011	Unknown	Brucella melitensis	Classical Brucella	3.283081
+228	GCA_000251205.1	SAMN02469799	-	China	Asia	2005	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.726982
+229	GCA_000209595.2	SAMN02470028	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.278734
+230	GCA_000209615.2	SAMN02470029	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.279805
+231	GCA_000209635.2	SAMN02470031	14	Unknown	Unknown	unknown	Unknown	Brucella suis	Classical Brucella	3.283723
+232	GCA_000209575.2	SAMN02470035	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.277964
+233	GCA_000444515.1	SAMN02470286	-	India	Asia	2013	Sheep	Brucella melitensis	Classical Brucella	3.284982
+234	GCA_000472245.1	SAMN02470287	-	India	Asia	unknown	Cattle	Brucella abortus	Classical Brucella	3.253175
+235	GCA_000472165.1	SAMN02470619	-	India	Asia	unknown	Human	Others	Ochrobactrum-like taxa	4.808223
+236	GCA_000348645.1	SAMN02470637	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.289919
+237	GCA_000473805.1	SAMN02470870	-	Russia	Asia	1960	Cattle	Brucella abortus	Classical Brucella	3.250206
+238	GCA_000331655.1	SAMN02470982	8	China	Asia	unknown	Sheep	Brucella melitensis	Classical Brucella	3.289116
+239	GCA_000182725.1	SAMN02472076	52	Unknown	Unknown	unknown	Human	Others	Classical Brucella	3.366774
+240	GCA_000182625.1	SAMN02472082	5	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.277197
+241	GCA_000177135.1	SAMN02472084	-	Unknown	Unknown	unknown	Human	Others	Classical Brucella	3.305941
+242	GCA_000177155.1	SAMN02472085	50	Australia	Oceania	unknown	Others	Brucella microti	Classical Brucella	3.110281
+243	GCA_000182425.1	SAMN02472088	27	Unknown	Unknown	unknown	Others	Brucella microti	Classical Brucella	3.389269
+244	GCA_000182645.1	SAMN02472089	-	Unknown	Unknown	unknown	Unknown	Others	Ochrobactrum-like taxa	4.725392
+245	GCA_000612245.1	SAMN02592615	-	China	Asia	2013	Environment	Brucella ciceri	Ochrobactrum-like taxa	4.800175
+246	GCA_000157675.1	SAMN02595275	4	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.270344
+247	GCA_000157695.1	SAMN02595276	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.272945
+248	GCA_000157715.1	SAMN02595277	6	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.282764
+249	GCA_000157735.1	SAMN02595278	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.294912
+250	GCA_000157755.1	SAMN02595279	19	Unknown	Unknown	unknown	Unknown	Brucella microti	Classical Brucella	3.323676
+251	GCA_000157775.1	SAMN02595280	17	Unknown	Unknown	unknown	Unknown	Brucella canis	Classical Brucella	3.298529
+252	GCA_000157815.1	SAMN02595282	25	Unknown	Unknown	unknown	Unknown	Brucella microti	Classical Brucella	3.398674
+253	GCA_000157835.1	SAMN02595283	26	Unknown	Unknown	unknown	Unknown	Others	Classical Brucella	3.334689
+254	GCA_000157855.1	SAMN02595284	26	Unknown	Unknown	unknown	Unknown	Others	Classical Brucella	3.33723
+255	GCA_000157875.1	SAMN02595285	50	Unknown	Unknown	unknown	Unknown	Brucella microti	Classical Brucella	3.153851
+256	GCA_000158675.1	SAMN02595287	24	Unknown	Unknown	unknown	Unknown	Brucella microti	Classical Brucella	3.373519
+257	GCA_000158695.1	SAMN02595288	7	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.305822
+258	GCA_000158715.1	SAMN02595289	22	Unknown	Unknown	unknown	Unknown	Others	Classical Brucella	3.329623
+259	GCA_000158735.1	SAMN02595290	9	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.308792
+260	GCA_000158755.1	SAMN02595291	23	Unknown	Unknown	unknown	Unknown	Brucella microti	Classical Brucella	3.345471
+261	GCA_000158775.1	SAMN02595292	23	Unknown	Unknown	unknown	Unknown	Brucella microti	Classical Brucella	3.337159
+262	GCA_000158795.1	SAMN02595293	2	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.269576
+263	GCA_000182235.1	SAMN02595294	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.284951
+264	GCA_000158995.1	SAMN02595303	27	Unknown	Unknown	unknown	Unknown	Brucella microti	Classical Brucella	3.336716
+265	GCA_000160255.1	SAMN02595309	5	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.276866
+266	GCA_000160275.1	SAMN02595310	17	Unknown	Unknown	unknown	Unknown	Brucella canis	Classical Brucella	3.30726
+267	GCA_000160295.1	SAMN02595311	7	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291248
+268	GCA_000163115.1	SAMN02595354	2	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.343441
+269	GCA_000163135.1	SAMN02595355	54	Unknown	Unknown	unknown	Unknown	Brucella microti	Classical Brucella	3.297137
+270	GCA_000245835.1	SAMN02596739	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.303039
+271	GCA_000245875.1	SAMN02596740	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.303032
+272	GCA_000245855.1	SAMN02596741	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.285698
+273	GCA_000245895.1	SAMN02596742	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.295757
+274	GCA_000245915.1	SAMN02596743	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.2967
+275	GCA_000245935.1	SAMN02596744	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.286592
+276	GCA_000245955.1	SAMN02596745	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.297792
+277	GCA_000245975.1	SAMN02596746	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.282437
+278	GCA_000017405.1	SAMN02598421	-	Unknown	Unknown	unknown	Unknown	Brucella lupini	Ochrobactrum-like taxa	5.205777
+279	GCA_000591005.1	SAMN02602918	-	Russia	Asia	1948	Sheep	Brucella melitensis	Classical Brucella	3.274707
+280	GCA_000227645.1	SAMN02603116	8	China	Asia	2007	Cattle	Brucella melitensis	Classical Brucella	3.294475
+281	GCA_000022745.1	SAMN02603148	53	Unknown	Unknown	unknown	Unknown	Brucella microti	Classical Brucella	3.337369
+282	GCA_000221005.1	SAMN02603341	25	Unknown	Unknown	unknown	Unknown	Brucella microti	Classical Brucella	3.399268
+283	GCA_000007125.1	SAMN02603416	7	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.294931
+284	GCA_000238175.1	SAMN02603577	5	South Korea	Asia	unknown	Cattle	Brucella abortus	Classical Brucella	3.286032
+285	GCA_000238195.1	SAMN02603578	21	South Korea	Asia	unknown	Others	Brucella canis	Classical Brucella	3.277512
+286	GCA_000192885.1	SAMN02603654	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.312229
+287	GCA_000192725.1	SAMN02603655	8	Unknown	Unknown	unknown	Sheep	Brucella melitensis	Classical Brucella	3.311748
+288	GCA_000007505.1	SAMN02603682	14	Unknown	Unknown	unknown	Unknown	Brucella suis	Classical Brucella	3.315175
+289	GCA_000016845.1	SAMN02604024	13	Unknown	Unknown	unknown	Unknown	Others	Classical Brucella	3.27559
+290	GCA_000008145.1	SAMN02604220	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.286445
+291	GCA_000018725.1	SAMN02604294	5	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.283936
+292	GCA_000018525.1	SAMN02604295	20	Unknown	Unknown	unknown	Unknown	Brucella canis	Classical Brucella	3.312769
+293	GCA_000022625.1	SAMN02604296	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.311219
+294	GCA_000223195.1	SAMN02604297	14	Unknown	Unknown	unknown	Unknown	Brucella suis	Classical Brucella	3.315163
+295	GCA_000018905.1	SAMN02604298	15	Unknown	Unknown	unknown	Unknown	Brucella suis	Classical Brucella	3.324607
+296	GCA_000701065.1	SAMN02640305	-	Unknown	Unknown	unknown	Unknown	Brucella suis	Classical Brucella	3.280616
+297	GCA_000585655.1	SAMN02644454	-	China	Asia	2013	Environment	Brucella anthropi	Ochrobactrum-like taxa	5.277818
+298	GCA_000705095.1	SAMN02650267	-	Russia	Asia	2012	Human	Brucella melitensis	Classical Brucella	3.278724
+299	GCA_000705115.1	SAMN02650270	8	Russia	Asia	2012	Human	Brucella melitensis	Classical Brucella	3.280518
+300	GCA_000698245.1	SAMN02689927	15	Portugal	Europe	2009	Pig	Brucella suis	Classical Brucella	3.324765
+301	GCA_000698285.1	SAMN02690837	15	Portugal	Europe	2009	Pig	Brucella suis	Classical Brucella	3.325042
+302	GCA_000699025.1	SAMN02691711	15	Spain	Europe	2005	Unknown	Brucella suis	Classical Brucella	3.324539
+303	GCA_000698325.1	SAMN02692306	15	Spain	Europe	2008	Pig	Brucella suis	Classical Brucella	3.328972
+304	GCA_000698345.1	SAMN02692662	15	Spain	Europe	2009	Pig	Brucella suis	Classical Brucella	3.328458
+305	GCA_000685375.1	SAMN02699098	8	India	Asia	2007	Sheep	Brucella melitensis	Classical Brucella	3.28436
+306	GCA_001043295.1	SAMN02712083	2	China	Asia	2013	Human	Brucella abortus	Classical Brucella	3.27311
+307	GCA_001431745.1	SAMN02714221	8	China	Asia	2012	Human	Brucella melitensis	Classical Brucella	3.311875
+308	GCA_000755125.1	SAMN02721312	-	Zimbabwe	Africa	unknown	Cattle	Brucella abortus	Classical Brucella	3.444257
+309	GCA_000714755.1	SAMN02727742	8	Russia	Asia	2013	Human	Brucella melitensis	Classical Brucella	3.278991
+310	GCA_000691585.1	SAMN02739937	20	Sweden	Europe	2013	Others	Brucella canis	Classical Brucella	3.310315
+311	GCA_000742195.1	SAMN02767381	5	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.270786
+312	GCA_000742215.1	SAMN02767521	2	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.32198
+313	GCA_000740295.1	SAMN02767544	2	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.28031
+314	GCA_000740135.1	SAMN02767917	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.2895
+315	GCA_000740155.1	SAMN02767934	6	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.288518
+316	GCA_000742275.1	SAMN02767940	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.262739
+317	GCA_000742255.1	SAMN02768006	22	Unknown	Unknown	unknown	Unknown	Others	Classical Brucella	3.329464
+318	GCA_000740255.1	SAMN02769637	17	Unknown	Unknown	2005	Unknown	Brucella canis	Classical Brucella	3.29726
+319	GCA_000740175.1	SAMN02769901	4	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.285289
+320	GCA_000740195.1	SAMN02769911	2	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.279946
+321	GCA_000740945.1	SAMN02769912	2	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.281754
+322	GCA_000740215.1	SAMN02770262	4	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.281154
+323	GCA_000740375.1	SAMN02770266	1	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.286128
+324	GCA_000742005.1	SAMN02777545	14	Unknown	Unknown	unknown	Pig	Brucella suis	Classical Brucella	3.296001
+325	GCA_000741995.1	SAMN02777546	17	Unknown	Unknown	unknown	Unknown	Brucella canis	Classical Brucella	3.309264
+326	GCA_000742055.1	SAMN02777841	15	Unknown	Unknown	unknown	Unknown	Brucella suis	Classical Brucella	3.317431
+327	GCA_000740235.1	SAMN02780910	19	United Kingdom	Europe	unknown	Unknown	Brucella microti	Classical Brucella	3.319697
+328	GCA_000740275.1	SAMN02781126	25	Unknown	Unknown	unknown	Unknown	Brucella microti	Classical Brucella	3.331029
+329	GCA_000740395.1	SAMN02786857	8	India	Asia	unknown	Human	Brucella melitensis	Classical Brucella	3.312958
+330	GCA_000740315.1	SAMN02786918	6	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.288158
+331	GCA_000740435.1	SAMN02787065	17	Unknown	Unknown	unknown	Unknown	Brucella canis	Classical Brucella	3.313865
+332	GCA_000740335.1	SAMN02795942	20	Unknown	Unknown	unknown	Unknown	Brucella canis	Classical Brucella	3.312751
+333	GCA_000740355.1	SAMN02795947	9	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.310727
+334	GCA_000740415.1	SAMN02795970	7	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.294775
+335	GCA_000742955.1	SAMN02873951	-	Unknown	Unknown	unknown	Unknown	Brucella lupini	Ochrobactrum-like taxa	4.901165
+336	GCA_000739335.1	SAMN02904644	-	India	Asia	2013	Cattle	Brucella abortus	Classical Brucella	3.395952
+337	GCA_000739325.1	SAMN02904714	-	India	Asia	2013	Pig	Brucella abortus	Classical Brucella	3.334792
+338	GCA_000739315.1	SAMN02904715	1	India	Asia	2013	Cattle	Brucella abortus	Classical Brucella	3.289409
+339	GCA_000755105.1	SAMN02942801	-	Zimbabwe	Africa	unknown	Cattle	Brucella suis	Classical Brucella	3.440864
+340	GCA_000755085.1	SAMN02942803	-	Zimbabwe	Africa	unknown	Cattle	Brucella suis	Classical Brucella	3.493279
+341	GCA_000600055.1	SAMN03068300	14	China	Asia	1960	Pig	Brucella suis	Classical Brucella	3.315275
+342	GCA_001296965.1	SAMN03108762	1	China	Asia	2013	Cattle	Brucella abortus	Classical Brucella	3.285427
+343	GCA_000054005.1	SAMEA3138256	5	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.278307
+344	GCA_000530495.1	SAMEA3138887	20	Unknown	Unknown	unknown	Unknown	Brucella canis	Classical Brucella	3.318655
+345	GCA_000875695.1	SAMN03292446	14	USA	North America	1981	Pig	Brucella suis	Classical Brucella	3.315086
+346	GCA_000878465.1	SAMN03328791	-	Viet Nam	Asia	2014	Others	Brucella anthropi	Ochrobactrum-like taxa	4.904177
+347	GCA_900095085.1	SAMEA2821531	5	USA	North America	1940	Cattle	Brucella abortus	Classical Brucella	3.266118
+348	GCA_000940435.1	SAMEA2813925	39	Malaysia	Asia	2009	Human	Brucella melitensis	Classical Brucella	3.290051
+349	GCA_000938035.1	SAMEA2815451	39	Malaysia	Asia	2012	Human	Brucella melitensis	Classical Brucella	3.292358
+350	GCA_003993825.1	SAMN03380770	8	China	Asia	1963	Sheep	Brucella melitensis	Classical Brucella	3.284364
+351	GCA_003993875.1	SAMN03380772	8	China	Asia	1973	Human	Brucella melitensis	Classical Brucella	3.287579
+352	GCA_003993905.1	SAMN03380773	8	China	Asia	1957	Sheep	Brucella melitensis	Classical Brucella	3.282449
+353	GCA_003993935.1	SAMN03380775	8	China	Asia	1980	Sheep	Brucella melitensis	Classical Brucella	3.284441
+354	GCA_003993955.1	SAMN03380776	8	China	Asia	1957	Human	Brucella melitensis	Classical Brucella	3.283956
+355	GCA_003993965.1	SAMN03380818	8	China	Asia	2012	Human	Brucella melitensis	Classical Brucella	3.284472
+356	GCA_003993995.1	SAMN03380820	8	China	Asia	1980	Sheep	Brucella melitensis	Classical Brucella	3.284377
+357	GCA_003994015.1	SAMN03381084	8	China	Asia	1991	Sheep	Brucella melitensis	Classical Brucella	3.281774
+358	GCA_003993855.1	SAMN03381105	8	China	Asia	1990	Sheep	Brucella melitensis	Classical Brucella	3.281997
+359	GCA_003993895.1	SAMN03381106	8	China	Asia	2012	Human	Brucella melitensis	Classical Brucella	3.279753
+360	GCA_003994045.1	SAMN03381147	14	China	Asia	2008	Cattle	Brucella suis	Classical Brucella	3.290268
+361	GCA_003994075.1	SAMN03381195	2	China	Asia	2009	Cattle	Brucella abortus	Classical Brucella	3.249431
+362	GCA_003994155.1	SAMN03382533	2	China	Asia	2010	Cattle	Brucella abortus	Classical Brucella	3.2502
+363	GCA_003994105.1	SAMN03382535	8	China	Asia	2010	Sheep	Brucella melitensis	Classical Brucella	3.28445
+364	GCA_003994175.1	SAMN03382537	15	China	Asia	2012	Cattle	Brucella suis	Classical Brucella	3.295757
+365	GCA_003994185.1	SAMN03382540	8	China	Asia	2010	Sheep	Brucella melitensis	Classical Brucella	3.277773
+366	GCA_003994205.1	SAMN03382541	8	China	Asia	2013	Sheep	Brucella melitensis	Classical Brucella	3.278613
+367	GCA_003994095.1	SAMN03382542	8	China	Asia	2011	Human	Brucella melitensis	Classical Brucella	3.285492
+368	GCA_003994115.1	SAMN03382543	8	China	Asia	2011	Human	Brucella melitensis	Classical Brucella	3.278054
+369	GCA_003994025.1	SAMN03387012	2	China	Asia	2008	Cattle	Brucella abortus	Classical Brucella	3.241996
+370	GCA_000988815.1	SAMN03418620	11	USA	North America	1995	Human	Brucella melitensis	Classical Brucella	3.297183
+371	GCA_001702255.1	SAMN03433318	8	Kuwait	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.28962
+372	GCA_900454235.1	SAMEA3146533	-	Unknown	Unknown	unknown	Unknown	Brucella lupini	Ochrobactrum-like taxa	5.239764
+373	GCA_900454225.1	SAMEA3146534	-	Unknown	Unknown	unknown	Unknown	Others	Ochrobactrum-like taxa	4.727886
+374	GCA_001702305.1	SAMN03733278	8	Kuwait	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.289577
+375	GCA_001702335.1	SAMN03733279	8	Kuwait	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.290511
+376	GCA_001702315.1	SAMN03733280	8	Kuwait	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.289202
+377	GCA_001702375.1	SAMN03733464	-	Kuwait	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.283635
+378	GCA_001402005.1	SAMN03734747	2	Italy	Europe	2011	Cattle	Brucella abortus	Classical Brucella	3.263455
+379	GCA_001038665.1	SAMN03764498	5	India	Asia	2014	Cattle	Brucella abortus	Classical Brucella	3.271238
+380	GCA_001302485.1	SAMN03797527	8	Russia	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.281445
+381	GCA_001078335.1	SAMN03842025	20	Chile	South America	2008	Others	Brucella canis	Classical Brucella	3.284845
+382	GCA_001302525.1	SAMN03860172	8	Russia	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.279896
+383	GCA_001307425.1	SAMN03860321	8	Russia	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.282433
+384	GCA_001302495.1	SAMN03860322	8	Russia	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.282488
+385	GCA_001302545.1	SAMN03860328	8	Russia	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.282125
+386	GCA_001307445.1	SAMN03860330	8	Russia	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.283069
+387	GCA_001307475.2	SAMN03860331	8	Russia	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.310789
+388	GCA_001267725.1	SAMN03945529	1	India	Asia	2014	Cattle	Brucella abortus	Classical Brucella	3.27713
+389	GCA_001401925.1	SAMN03965478	30	Italy	Europe	2011	Cattle	Brucella abortus	Classical Brucella	3.262309
+390	GCA_001401945.1	SAMN03965479	2	Italy	Europe	2011	Cattle	Brucella abortus	Classical Brucella	3.266812
+391	GCA_001401935.1	SAMN03965480	2	Italy	Europe	2011	Cattle	Brucella abortus	Classical Brucella	3.270818
+392	GCA_001402095.1	SAMN03965481	2	Italy	Europe	2011	Cattle	Brucella abortus	Classical Brucella	3.259678
+393	GCA_001402025.1	SAMN03965482	1	Italy	Europe	2011	Cattle	Brucella abortus	Classical Brucella	3.267534
+394	GCA_001402055.1	SAMN03965483	2	Italy	Europe	2011	Cattle	Brucella abortus	Classical Brucella	3.261518
+395	GCA_001401915.1	SAMN03965484	2	Italy	Europe	2011	Cattle	Brucella abortus	Classical Brucella	3.321536
+396	GCA_001401995.1	SAMN03965485	1	Italy	Europe	2011	Cattle	Brucella abortus	Classical Brucella	3.267534
+397	GCA_001402075.1	SAMN03965486	2	Italy	Europe	2011	Cattle	Brucella abortus	Classical Brucella	3.307982
+398	GCA_001402105.1	SAMN03965487	1	Italy	Europe	2011	Cattle	Brucella abortus	Classical Brucella	3.27711
+399	GCA_001608425.1	SAMN04260151	11	Egypt	Africa	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291364
+400	GCA_001608355.1	SAMN04260152	11	Egypt	Africa	unknown	Unknown	Brucella melitensis	Classical Brucella	3.289977
+401	GCA_001996385.1	SAMN04279001	-	India	Asia	2005	Human	Others	Ochrobactrum-like taxa	4.681757
+402	GCA_001940595.1	SAMN04323936	1	Colombia	South America	1997	Cattle	Brucella abortus	Classical Brucella	3.234721
+403	GCA_900000005.1	SAMEA3715143	-	Austria	Europe	2008	Others	Brucella microti	Classical Brucella	3.238137
+404	GCA_001511795.1	SAMEA3715144	-	Austria	Europe	2008	Others	Brucella microti	Classical Brucella	3.238138
+405	GCA_001594165.1	SAMN04404261	14	China	Asia	1983	Sheep	Brucella suis	Classical Brucella	3.302824
+406	GCA_001575075.1	SAMN04495806	-	USA	North America	2013	Environment	Others	Ochrobactrum-like taxa	4.538068
+407	GCA_001917355.1	SAMN04520138	-	Saudi Arabia	Asia	2014	Environment	Brucella ciceri	Ochrobactrum-like taxa	4.913201
+408	GCA_001641495.1	SAMN04943269	-	USA	North America	2015	Cattle	Brucella ciceri	Ochrobactrum-like taxa	4.703586
+409	GCA_001652485.1	SAMN04994838	-	Malaysia	Asia	2010	Environment	Others	Ochrobactrum-like taxa	4.992805
+410	GCA_001742815.1	SAMN05277611	80	USA	North America	2010	Others	Others	Classical Brucella	3.153099
+411	GCA_001758265.1	SAMN05363686	21	Sweden	Europe	2010	Others	Brucella canis	Classical Brucella	3.264495
+412	GCA_001856305.1	SAMN05526331	-	Georgia	Europe	2010	Cattle	Brucella abortus	Classical Brucella	3.257594
+413	GCA_001856185.1	SAMN05526332	2	Georgia	Europe	2011	Cattle	Brucella abortus	Classical Brucella	3.256149
+414	GCA_001856205.1	SAMN05526333	2	Georgia	Europe	2012	Human	Brucella abortus	Classical Brucella	3.257611
+415	GCA_001856195.1	SAMN05526409	2	Georgia	Europe	2013	Human	Brucella abortus	Classical Brucella	3.258544
+416	GCA_001856345.1	SAMN05526410	2	Georgia	Europe	2010	Sheep	Brucella abortus	Classical Brucella	3.256654
+417	GCA_001856215.1	SAMN05526411	2	Georgia	Europe	2010	Cattle	Brucella abortus	Classical Brucella	3.256317
+418	GCA_001856265.1	SAMN05526412	2	Georgia	Europe	2010	Human	Brucella abortus	Classical Brucella	3.259733
+419	GCA_001715365.1	SAMN05559048	20	USA	North America	2009	Human	Brucella canis	Classical Brucella	3.307321
+420	GCA_001715405.1	SAMN05559077	21	USA	North America	2010	Others	Brucella canis	Classical Brucella	3.277586
+421	GCA_001715425.1	SAMN05559129	14	USA	North America	2003	Human	Brucella suis	Classical Brucella	3.315231
+422	GCA_001715485.1	SAMN05559134	11	USA	North America	2007	Human	Brucella melitensis	Classical Brucella	3.309874
+423	GCA_001715385.1	SAMN05577733	5	USA	North America	2005	Others	Brucella abortus	Classical Brucella	3.283485
+424	GCA_001715445.1	SAMN05578250	20	USA	North America	2009	Human	Brucella canis	Classical Brucella	3.313885
+425	GCA_001908355.1	SAMN05578251	-	USA	North America	2011	Human	Brucella suis	Classical Brucella	3.317988
+426	GCA_001715465.1	SAMN05578252	8	Canada	North America	2010	Human	Brucella melitensis	Classical Brucella	3.312776
+427	GCA_001715505.1	SAMN05601081	-	India	Asia	2013	Cattle	Brucella abortus	Classical Brucella	3.268343
+428	GCA_001857585.1	SAMN05603589	8	India	Asia	2015	Sheep	Brucella melitensis	Classical Brucella	3.294979
+429	GCA_001856285.1	SAMN05615422	8	Georgia	Europe	2012	Human	Brucella melitensis	Classical Brucella	3.28477
+430	GCA_001856295.1	SAMN05615423	8	Georgia	Europe	2010	Cattle	Brucella melitensis	Classical Brucella	3.284294
+431	GCA_001856365.1	SAMN05615424	8	Georgia	Europe	2011	Cattle	Brucella melitensis	Classical Brucella	3.28615
+432	GCA_002266745.1	SAMN05823553	8	Russia	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.282192
+433	GCA_002266765.1	SAMN05823560	8	Russia	Asia	1999	Human	Brucella melitensis	Classical Brucella	3.282226
+434	GCA_001937805.1	SAMN05853576	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.290766
+435	GCA_001937895.1	SAMN05853579	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.297691
+436	GCA_001937915.1	SAMN05853689	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.291305
+437	GCA_001937825.1	SAMN05853690	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.322766
+438	GCA_001937795.1	SAMN05853701	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.290178
+439	GCA_001937875.1	SAMN05853708	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.290677
+440	GCA_001937885.1	SAMN05853709	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.294704
+441	GCA_001766425.1	SAMN05869263	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.296299
+442	GCA_001766405.1	SAMN05869292	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.304813
+443	GCA_001766475.1	SAMN05869294	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.299689
+444	GCA_001971805.1	SAMN05890480	64	Germany	Europe	2009	Others	Brucella microti	Classical Brucella	3.592978
+445	GCA_001971625.1	SAMN05890481	66	Germany	Europe	2009	Others	Others	Classical Brucella	3.434749
+446	GCA_001938045.1	SAMN05913791	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.297935
+447	GCA_900095155.1	SAMEA4378174	86	Germany	Europe	2014	Others	Others	Classical Brucella	3.442381
+448	GCA_001938135.1	SAMN05929023	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.290045
+449	GCA_001938165.1	SAMN05929026	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.295882
+450	GCA_001938175.1	SAMN05929593	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.293907
+451	GCA_002191635.1	SAMN05932916	8	Turkey	Europe	2014	Human	Brucella melitensis	Classical Brucella	3.312547
+452	GCA_002192175.1	SAMN05932917	8	Turkey	Europe	2014	Human	Brucella melitensis	Classical Brucella	3.311587
+453	GCA_002191615.1	SAMN05932920	8	Turkey	Europe	2014	Human	Brucella melitensis	Classical Brucella	3.312739
+454	GCA_002191435.1	SAMN05932921	12	Somalia	Africa	2014	Human	Brucella melitensis	Classical Brucella	3.303199
+455	GCA_002191935.1	SAMN05932922	12	Somalia	Africa	2014	Human	Brucella melitensis	Classical Brucella	3.303645
+456	GCA_002191655.1	SAMN05932930	8	Turkey	Europe	2014	Human	Brucella melitensis	Classical Brucella	3.312719
+457	GCA_002191315.1	SAMN05932931	8	Iraq	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.312286
+458	GCA_002192195.1	SAMN05932932	8	Turkey	Europe	2014	Human	Brucella melitensis	Classical Brucella	3.31435
+459	GCA_002191295.1	SAMN05932947	8	Iran	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.313492
+460	GCA_002191455.1	SAMN05932948	8	Syria	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.31267
+461	GCA_002191915.1	SAMN05932949	8	Saudi Arabia	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.311334
+462	GCA_002191815.1	SAMN05932950	8	Unknown	Unknown	2015	Human	Brucella melitensis	Classical Brucella	3.313536
+463	GCA_002191575.1	SAMN05932951	71	Turkmenistan	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.311409
+464	GCA_002191395.1	SAMN05932952	8	Jordan	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.312622
+465	GCA_002192095.1	SAMN05932953	8	Syria	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.312779
+466	GCA_002191255.1	SAMN05932954	8	Albania	Europe	2015	Human	Brucella melitensis	Classical Brucella	3.313147
+467	GCA_002191355.1	SAMN05932955	43	Italy	Europe	2015	Human	Brucella melitensis	Classical Brucella	3.310467
+468	GCA_002191475.1	SAMN05932956	8	Syria	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.311691
+469	GCA_002191275.1	SAMN05932957	-	Iran	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.311132
+470	GCA_002191995.1	SAMN05932958	8	Syria	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.311385
+471	GCA_002191875.1	SAMN05932959	8	Iraq	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.312703
+472	GCA_002191515.1	SAMN05932960	8	Syria	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.312548
+473	GCA_002191695.1	SAMN05932961	8	Turkey	Europe	2015	Human	Brucella melitensis	Classical Brucella	3.314625
+474	GCA_002191555.1	SAMN05932962	8	Syria	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.313072
+475	GCA_002191495.1	SAMN05932963	8	Syria	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.31278
+476	GCA_002192055.1	SAMN05932964	8	Syria	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.312579
+477	GCA_002191795.1	SAMN05932965	8	Unknown	Unknown	2015	Human	Brucella melitensis	Classical Brucella	3.312757
+478	GCA_002192075.1	SAMN05932966	8	Syria	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.312952
+479	GCA_002192015.1	SAMN05932967	8	Syria	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.313634
+480	GCA_002192035.1	SAMN05932968	8	Syria	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.313251
+481	GCA_002191235.1	SAMN05932969	8	Afghanistan	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.311054
+482	GCA_002191535.1	SAMN05932970	8	Syria	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.312631
+483	GCA_002191735.1	SAMN05932971	8	Turkey	Europe	2014	Human	Brucella melitensis	Classical Brucella	3.31472
+484	GCA_002191775.1	SAMN05932972	8	Turkey	Europe	2014	Human	Brucella melitensis	Classical Brucella	3.312594
+485	GCA_002191755.1	SAMN05932973	8	Turkey	Europe	2014	Human	Brucella melitensis	Classical Brucella	3.312616
+486	GCA_002191335.1	SAMN05932974	8	Iraq	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.311923
+487	GCA_002191675.1	SAMN05932975	8	Turkey	Europe	2014	Human	Brucella melitensis	Classical Brucella	3.312621
+488	GCA_002192155.1	SAMN05932976	8	Turkey	Europe	2014	Human	Brucella melitensis	Classical Brucella	3.312521
+489	GCA_002191715.1	SAMN05932978	8	Turkey	Europe	2015	Human	Brucella melitensis	Classical Brucella	3.311118
+490	GCA_002192115.1	SAMN05932979	8	Syria	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.312673
+491	GCA_002191835.1	SAMN05932980	102	Unknown	Unknown	2015	Human	Brucella melitensis	Classical Brucella	3.312633
+492	GCA_002192135.1	SAMN05932983	8	Turkey	Europe	2015	Human	Brucella melitensis	Classical Brucella	3.312503
+493	GCA_002191895.1	SAMN05932984	8	Kuwait	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.311497
+494	GCA_002191415.1	SAMN05932985	11	Morocco	Africa	2016	Human	Brucella melitensis	Classical Brucella	3.310615
+495	GCA_002191855.1	SAMN05932986	8	Bulgaria	Europe	2016	Human	Brucella melitensis	Classical Brucella	3.312294
+496	GCA_002191375.1	SAMN05932987	11	Italy	Europe	2016	Human	Brucella melitensis	Classical Brucella	3.309727
+497	GCA_002191595.1	SAMN05932989	8	Turkey	Europe	2016	Human	Brucella melitensis	Classical Brucella	3.313533
+498	GCA_001876955.1	SAMN05941866	-	Russia	Asia	2012	Others	Others	Ochrobactrum-like taxa	5.965364
+499	GCA_001866335.1	SAMN05969919	5	Unknown	Unknown	unknown	Unknown	Brucella abortus	Classical Brucella	3.267498
+500	GCA_002631235.1	SAMN06075482	-	Russia	Asia	1959	Human	Brucella melitensis	Classical Brucella	3.285503
+501	GCA_002266775.1	SAMN06075483	8	Russia	Asia	1970	Human	Brucella melitensis	Classical Brucella	3.286361
+502	GCA_002266785.1	SAMN06075487	8	Russia	Asia	1993	Human	Brucella melitensis	Classical Brucella	3.285883
+503	GCA_002025625.1	SAMN06130960	-	USA	North America	2012	Others	Others	Ochrobactrum-like taxa	5.46737
+504	GCA_002150345.1	SAMN06131426	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.294714
+505	GCA_002150355.1	SAMN06131434	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.29216
+506	GCA_002150445.1	SAMN06131490	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.295706
+507	GCA_002150395.1	SAMN06131530	8	Lebanon	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.296658
+508	GCA_900092405.1	SAMEA4063032	67	Tanzania	Africa	2009	Others	Brucella microti	Classical Brucella	3.562813
+509	GCA_002296345.1	SAMN06451070	-	USA	North America	unknown	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.977838
+510	GCA_002431065.1	SAMN06452080	-	USA	North America	unknown	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.802997
+511	GCA_002477165.1	SAMN06452204	-	USA	North America	unknown	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.584499
+512	GCA_002462635.1	SAMN06457281	-	USA	North America	unknown	Environment	Brucella anthropi	Ochrobactrum-like taxa	5.074424
+513	GCA_002387885.1	SAMN06457832	-	USA	North America	unknown	Environment	Brucella lupini	Ochrobactrum-like taxa	4.910867
+514	GCA_002204265.1	SAMN06644734	39	Malaysia	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.288579
+515	GCA_002204335.1	SAMN06687272	39	Malaysia	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.288783
+516	GCA_002204295.1	SAMN06687274	39	Malaysia	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.288964
+517	GCA_002204345.1	SAMN06687275	39	Malaysia	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.288126
+518	GCA_028129065.1	SAMN06711084	39	Malaysia	Asia	2011	Human	Brucella melitensis	Classical Brucella	3.289335
+519	GCA_028129075.1	SAMN06718473	39	Malaysia	Asia	2011	Human	Brucella melitensis	Classical Brucella	3.288248
+520	GCA_028129085.1	SAMN06754998	39	Malaysia	Asia	2011	Human	Brucella melitensis	Classical Brucella	3.288559
+521	GCA_028129055.1	SAMN06759068	39	Malaysia	Asia	2011	Human	Brucella melitensis	Classical Brucella	3.289428
+522	GCA_002245225.1	SAMN06909302	39	Malaysia	Asia	2011	Sheep	Brucella melitensis	Classical Brucella	3.288719
+523	GCA_002245205.1	SAMN06909303	39	Malaysia	Asia	2011	Sheep	Brucella melitensis	Classical Brucella	3.288365
+524	GCA_002245235.1	SAMN06909304	39	Malaysia	Asia	2015	Sheep	Brucella melitensis	Classical Brucella	3.288129
+525	GCA_002214285.1	SAMN07224390	8	China	Asia	2015	Sheep	Brucella melitensis	Classical Brucella	3.311252
+526	GCA_002252445.1	SAMN07258021	-	Germany	Europe	unknown	Environment	Others	Ochrobactrum-like taxa	4.364783
+527	GCA_002252475.1	SAMN07258022	-	Austria	Europe	unknown	Others	Others	Ochrobactrum-like taxa	4.904011
+528	GCA_002252505.1	SAMN07258023	-	France	Europe	unknown	Environment	Others	Ochrobactrum-like taxa	4.838271
+529	GCA_002252525.1	SAMN07258024	-	Sweden	Europe	unknown	Human	Others	Ochrobactrum-like taxa	5.531562
+530	GCA_002252535.1	SAMN07259926	-	Argentina	South America	unknown	Others	Brucella lupini	Ochrobactrum-like taxa	5.582813
+531	GCA_002245555.1	SAMN07270939	27	Croatia	Europe	2015	Others	Brucella microti	Classical Brucella	3.36545
+532	GCA_002591255.1	SAMN07312464	20	Unknown	Unknown	unknown	Others	Brucella canis	Classical Brucella	3.312764
+533	GCA_002994775.1	SAMN07488835	-	Costa Rica	North America	1984	Others	Brucella microti	Classical Brucella	3.256483
+534	GCA_002278585.1	SAMN07498373	8	Russia	Asia	1961	Sheep	Brucella melitensis	Classical Brucella	3.289329
+535	GCA_002278575.1	SAMN07498437	-	Russia	Asia	1983	Human	Brucella melitensis	Classical Brucella	3.286415
+536	GCA_002262955.1	SAMN07499375	8	China	Asia	2013	Sheep	Brucella melitensis	Classical Brucella	3.311862
+537	GCA_002263015.1	SAMN07508058	8	China	Asia	2012	Cattle	Brucella melitensis	Classical Brucella	3.312673
+538	GCA_002262975.1	SAMN07508059	2	China	Asia	2008	Cattle	Brucella abortus	Classical Brucella	3.271067
+539	GCA_002262995.1	SAMN07508100	2	China	Asia	2011	Cattle	Brucella abortus	Classical Brucella	3.270868
+540	GCA_002278675.1	SAMN07510711	8	Russia	Asia	1965	Human	Brucella melitensis	Classical Brucella	3.286088
+541	GCA_002278695.1	SAMN07510723	-	Russia	Asia	1995	Human	Brucella melitensis	Classical Brucella	3.287682
+542	GCA_002278715.1	SAMN07510738	-	Russia	Asia	2010	Human	Brucella melitensis	Classical Brucella	3.286898
+543	GCA_002278735.1	SAMN07510740	71	Russia	Asia	1986	Human	Brucella melitensis	Classical Brucella	3.28665
+544	GCA_002291205.1	SAMN07572670	1	Italy	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.302933
+545	GCA_002290665.1	SAMN07572672	-	Italy	Europe	2008	Cattle	Brucella abortus	Classical Brucella	3.302607
+546	GCA_002290705.1	SAMN07572674	-	Italy	Europe	2015	Cattle	Brucella abortus	Classical Brucella	3.095396
+547	GCA_002290765.1	SAMN07572685	2	Italy	Europe	2016	Cattle	Brucella abortus	Classical Brucella	3.303691
+548	GCA_002291245.1	SAMN07572688	-	Italy	Europe	2010	Cattle	Brucella abortus	Classical Brucella	3.306578
+549	GCA_002291345.1	SAMN07572696	1	Italy	Europe	2010	Cattle	Brucella abortus	Classical Brucella	3.306552
+550	GCA_002290125.1	SAMN07580939	8	India	Asia	2007	Human	Brucella melitensis	Classical Brucella	3.302684
+551	GCA_002979335.1	SAMN07581394	-	Germany	Europe	unknown	Others	Others	Ochrobactrum-like taxa	4.657555
+552	GCA_002979295.1	SAMN07581402	-	Germany	Europe	unknown	Others	Others	Ochrobactrum-like taxa	4.9392
+553	GCA_002975235.1	SAMN07581407	-	Germany	Europe	unknown	Others	Others	Ochrobactrum-like taxa	4.974493
+554	GCA_002979215.1	SAMN07581411	-	Germany	Europe	unknown	Others	Others	Ochrobactrum-like taxa	4.936467
+555	GCA_002291225.1	SAMN07602350	-	Italy	Europe	2011	Cattle	Brucella abortus	Classical Brucella	3.435467
+556	GCA_002749475.1	SAMN07840743	14	China	Asia	2013	Cattle	Brucella suis	Classical Brucella	3.315195
+557	GCA_002763615.1	SAMN07967141	8	China	Asia	2015	Cattle	Brucella melitensis	Classical Brucella	3.311767
+558	GCA_002953595.1	SAMN07981100	7	USA	North America	1970	Sheep	Brucella melitensis	Classical Brucella	3.29917
+559	GCA_003452125.1	SAMN08017777	7	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.25247
+560	GCA_003452115.1	SAMN08017778	7	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.234148
+561	GCA_003457115.1	SAMN08017780	11	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.237837
+562	GCA_003514625.1	SAMN08019334	11	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.22071
+563	GCA_003514345.1	SAMN08019370	11	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.241396
+564	GCA_003538745.1	SAMN08020050	7	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.250953
+565	GCA_002803535.1	SAMN08100214	-	Tunisia	Africa	2012	Environment	Others	Ochrobactrum-like taxa	4.885407
+566	GCA_900236585.1	SAMEA104369526	12	Norway	Europe	2005	Human	Brucella melitensis	Classical Brucella	3.295066
+567	GCA_900236445.1	SAMEA104369527	8	Norway	Europe	2006	Human	Brucella melitensis	Classical Brucella	3.295128
+568	GCA_900236535.1	SAMEA104369528	12	Norway	Europe	2006	Human	Brucella melitensis	Classical Brucella	3.295033
+569	GCA_900236555.1	SAMEA104369529	8	Norway	Europe	1999	Human	Brucella melitensis	Classical Brucella	3.295047
+570	GCA_900236525.1	SAMEA104369530	8	Norway	Europe	1999	Human	Brucella melitensis	Classical Brucella	3.295083
+571	GCA_900236335.1	SAMEA104369531	8	Norway	Europe	2002	Human	Brucella melitensis	Classical Brucella	3.295083
+572	GCA_900236565.1	SAMEA104369532	8	Norway	Europe	2003	Human	Brucella melitensis	Classical Brucella	3.295107
+573	GCA_900236375.1	SAMEA104369533	12	Norway	Europe	2003	Human	Brucella melitensis	Classical Brucella	3.295073
+574	GCA_900236575.1	SAMEA104369534	8	Norway	Europe	2009	Human	Brucella melitensis	Classical Brucella	3.294987
+575	GCA_900236425.1	SAMEA104369535	12	Norway	Europe	2010	Human	Brucella melitensis	Classical Brucella	3.295104
+576	GCA_900236405.1	SAMEA104369536	8	Norway	Europe	2010	Human	Brucella melitensis	Classical Brucella	3.295161
+577	GCA_900236355.1	SAMEA104369537	8	Norway	Europe	2011	Human	Brucella melitensis	Classical Brucella	3.295079
+578	GCA_900236435.1	SAMEA104369538	8	Norway	Europe	2012	Human	Brucella melitensis	Classical Brucella	3.295145
+579	GCA_900236485.1	SAMEA104369539	12	Norway	Europe	2012	Human	Brucella melitensis	Classical Brucella	3.295085
+580	GCA_900236545.1	SAMEA104369540	8	Norway	Europe	2013	Human	Brucella melitensis	Classical Brucella	3.295203
+581	GCA_900236385.1	SAMEA104369541	8	Norway	Europe	2013	Human	Brucella melitensis	Classical Brucella	3.295156
+582	GCA_900236365.1	SAMEA104369542	8	Norway	Europe	2014	Human	Brucella melitensis	Classical Brucella	3.29523
+583	GCA_900236395.1	SAMEA104369543	8	Norway	Europe	2014	Human	Brucella melitensis	Classical Brucella	3.295219
+584	GCA_900236515.1	SAMEA104369544	8	Norway	Europe	2015	Human	Brucella melitensis	Classical Brucella	3.29507
+585	GCA_900236455.1	SAMEA104369545	8	Norway	Europe	2015	Human	Brucella melitensis	Classical Brucella	3.295212
+586	GCA_900236465.1	SAMEA104369546	8	Norway	Europe	2016	Human	Brucella melitensis	Classical Brucella	3.295087
+587	GCA_900236495.1	SAMEA104369547	12	Norway	Europe	2016	Human	Brucella melitensis	Classical Brucella	3.295056
+588	GCA_900236345.1	SAMEA104369548	8	Norway	Europe	2016	Human	Brucella melitensis	Classical Brucella	3.294929
+589	GCA_900236415.1	SAMEA104369549	8	Norway	Europe	2016	Human	Brucella melitensis	Classical Brucella	3.295221
+590	GCA_002895105.1	SAMN08176517	8	India	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.31121
+591	GCA_002895125.1	SAMN08242171	8	India	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.310711
+592	GCA_002871075.1	SAMN08286889	8	India	Asia	2016	Sheep	Brucella melitensis	Classical Brucella	3.311766
+593	GCA_002895145.1	SAMN08295219	1	India	Asia	2016	Others	Brucella abortus	Classical Brucella	3.286445
+594	GCA_003516045.1	SAMN08322134	8	China	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.311401
+595	GCA_003516085.1	SAMN08322135	8	China	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.31186
+596	GCA_003516065.1	SAMN08322136	8	China	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.311514
+597	GCA_900446125.1	SAMEA104210778	22	Unknown	Unknown	1960	Others	Others	Classical Brucella	3.329628
+598	GCA_900446005.1	SAMEA104307684	1	Unknown	Unknown	1960	Unknown	Brucella abortus	Classical Brucella	3.281432
+599	GCA_900446135.1	SAMEA104307685	13	Unknown	Unknown	1959	Unknown	Others	Classical Brucella	3.283386
+600	GCA_900460605.1	SAMEA104307694	14	United Kingdom	Europe	1962	Unknown	Brucella suis	Classical Brucella	3.315136
+601	GCA_002943495.1	SAMN08457661	-	Brazil	South America	2017	Human	Others	Ochrobactrum-like taxa	4.467006
+602	GCA_003010715.1	SAMN08644039	21	China	Asia	2012	Others	Brucella canis	Classical Brucella	3.277308
+603	GCA_900446075.1	SAMEA104318187	-	Unknown	Unknown	1951	Unknown	Brucella melitensis	Classical Brucella	3.497127
+604	GCA_900446095.1	SAMEA104318188	39	Unknown	Unknown	1951	Human	Brucella melitensis	Classical Brucella	3.298036
+605	GCA_900446035.1	SAMEA104318189	8	India	Asia	1963	Human	Brucella melitensis	Classical Brucella	3.348893
+606	GCA_900446145.1	SAMEA104318190	14	USA	North America	1937	Pig	Brucella suis	Classical Brucella	3.357786
+607	GCA_900446015.1	SAMEA104338390	1	United Kingdom	Europe	1919	Cattle	Brucella abortus	Classical Brucella	3.303043
+608	GCA_900446045.1	SAMEA104338391	1	Unknown	Unknown	1922	Unknown	Brucella abortus	Classical Brucella	3.286962
+609	GCA_900446025.1	SAMEA104338392	1	Ireland	Europe	1931	Human	Brucella abortus	Classical Brucella	3.286361
+610	GCA_900446065.1	SAMEA104338393	1	United Kingdom	Europe	1948	Others	Brucella abortus	Classical Brucella	3.286366
+611	GCA_900446055.1	SAMEA104338394	5	Unknown	Unknown	1949	Unknown	Brucella abortus	Classical Brucella	3.286444
+612	GCA_004127225.1	SAMN08848314	21	China	Asia	2015	Human	Brucella canis	Classical Brucella	3.262532
+613	GCA_004127195.1	SAMN08848315	21	China	Asia	2015	Others	Brucella canis	Classical Brucella	3.260552
+614	GCA_006506605.1	SAMN08887918	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.289594
+615	GCA_006507665.1	SAMN08887919	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.289743
+616	GCA_006506425.1	SAMN08887920	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.349461
+617	GCA_006506545.1	SAMN08887921	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.28762
+618	GCA_006507965.1	SAMN08887922	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.289402
+619	GCA_006507295.1	SAMN08887923	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.287017
+620	GCA_006517315.1	SAMN08887924	11	Italy	Europe	2016	Cattle	Brucella melitensis	Classical Brucella	3.289069
+621	GCA_006508025.1	SAMN08887925	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.288649
+622	GCA_006506295.1	SAMN08887926	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.290558
+623	GCA_006507795.1	SAMN08887927	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.409889
+624	GCA_006506385.1	SAMN08887928	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.288583
+625	GCA_006506685.1	SAMN08887929	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.290047
+626	GCA_006507285.1	SAMN08887930	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.288756
+627	GCA_006507185.1	SAMN08887931	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.288094
+628	GCA_006507345.1	SAMN08887932	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.288333
+629	GCA_006507915.1	SAMN08887933	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.290145
+630	GCA_006507365.1	SAMN08887934	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.288261
+631	GCA_006508005.1	SAMN08887935	11	Italy	Europe	2014	Sheep	Brucella melitensis	Classical Brucella	3.289262
+632	GCA_006506745.1	SAMN08887936	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.287972
+633	GCA_006507945.1	SAMN08887937	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.288116
+634	GCA_006507235.1	SAMN08887938	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.287806
+635	GCA_006506515.1	SAMN08887939	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.353513
+636	GCA_006506505.1	SAMN08887940	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.288707
+637	GCA_006507975.1	SAMN08887941	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.288618
+638	GCA_006507245.1	SAMN08887942	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.288518
+639	GCA_006506465.1	SAMN08887943	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.288889
+640	GCA_006507075.1	SAMN08887944	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.288259
+641	GCA_006507675.1	SAMN08887945	11	Italy	Europe	2015	Sheep	Brucella melitensis	Classical Brucella	3.289429
+642	GCA_006507765.1	SAMN08887946	11	Italy	Europe	2014	Sheep	Brucella melitensis	Classical Brucella	3.29002
+643	GCA_006506395.1	SAMN08887947	11	Italy	Europe	2016	Cattle	Brucella melitensis	Classical Brucella	3.287998
+644	GCA_006507015.1	SAMN08887948	11	Italy	Europe	2015	Cattle	Brucella melitensis	Classical Brucella	3.290822
+645	GCA_006506785.1	SAMN08887949	11	Italy	Europe	2015	Cattle	Brucella melitensis	Classical Brucella	3.289539
+646	GCA_006517335.1	SAMN08887950	11	Italy	Europe	2016	Sheep	Brucella melitensis	Classical Brucella	3.289266
+647	GCA_006507105.1	SAMN08887951	43	Italy	Europe	2015	Unknown	Brucella melitensis	Classical Brucella	3.291614
+648	GCA_006507135.1	SAMN08887952	43	Italy	Europe	2015	Unknown	Brucella melitensis	Classical Brucella	3.288664
+649	GCA_006506665.1	SAMN08887953	43	Italy	Europe	2015	Unknown	Brucella melitensis	Classical Brucella	3.288381
+650	GCA_006507775.1	SAMN08887954	43	Italy	Europe	2015	Unknown	Brucella melitensis	Classical Brucella	3.288872
+651	GCA_006507815.1	SAMN08887955	8	Italy	Europe	2011	Human	Brucella melitensis	Classical Brucella	3.29049
+652	GCA_006507645.1	SAMN08887956	7	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.295204
+653	GCA_006505895.1	SAMN08887957	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.287902
+654	GCA_006507875.1	SAMN08887958	11	Italy	Europe	2011	Human	Brucella melitensis	Classical Brucella	3.290917
+655	GCA_006507425.1	SAMN08887959	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288099
+656	GCA_006507585.1	SAMN08887960	11	Italy	Europe	2011	Human	Brucella melitensis	Classical Brucella	3.288874
+657	GCA_006506095.1	SAMN08887961	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.289346
+658	GCA_006507825.1	SAMN08887962	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.302579
+659	GCA_006505935.1	SAMN08887963	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.289535
+660	GCA_006505995.1	SAMN08887964	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288136
+661	GCA_006506875.1	SAMN08887965	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288488
+662	GCA_006517325.1	SAMN08887966	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288689
+663	GCA_006508035.1	SAMN08887967	11	Italy	Europe	2016	Human	Brucella melitensis	Classical Brucella	3.288396
+664	GCA_006507325.1	SAMN08887968	11	Italy	Europe	2012	Sheep	Brucella melitensis	Classical Brucella	3.289454
+665	GCA_006507125.1	SAMN08887969	11	Italy	Europe	2012	Sheep	Brucella melitensis	Classical Brucella	3.28905
+666	GCA_006507225.1	SAMN08887970	11	Italy	Europe	2013	Sheep	Brucella melitensis	Classical Brucella	3.287774
+667	GCA_006506035.1	SAMN08887971	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288437
+668	GCA_006507445.1	SAMN08887972	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.287661
+669	GCA_006507685.1	SAMN08887973	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288339
+670	GCA_006506115.1	SAMN08887974	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288466
+671	GCA_006507545.1	SAMN08887975	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288226
+672	GCA_006507495.1	SAMN08887976	11	Italy	Europe	2011	Cattle	Brucella melitensis	Classical Brucella	3.288387
+673	GCA_006506135.1	SAMN08887977	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288115
+674	GCA_006506015.1	SAMN08887978	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288916
+675	GCA_006506965.1	SAMN08887979	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.304092
+676	GCA_006506735.1	SAMN08887980	11	Italy	Europe	2013	Sheep	Brucella melitensis	Classical Brucella	3.325892
+677	GCA_006507905.1	SAMN08887981	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.291194
+678	GCA_006507335.1	SAMN08887982	11	Italy	Europe	2013	Sheep	Brucella melitensis	Classical Brucella	3.286077
+679	GCA_006506125.1	SAMN08887983	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.289586
+680	GCA_006507475.1	SAMN08887984	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288812
+681	GCA_006506635.1	SAMN08887985	11	Italy	Europe	2013	Cattle	Brucella melitensis	Classical Brucella	3.287736
+682	GCA_006506625.1	SAMN08887986	43	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.295448
+683	GCA_006506485.1	SAMN08887987	43	Italy	Europe	2013	Sheep	Brucella melitensis	Classical Brucella	3.28554
+684	GCA_006506985.1	SAMN08887988	43	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.290329
+685	GCA_006506235.1	SAMN08887989	43	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.289283
+686	GCA_006506925.1	SAMN08887990	43	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.290412
+687	GCA_006506725.1	SAMN08887991	43	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.297307
+688	GCA_006506935.1	SAMN08887992	43	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288249
+689	GCA_006506855.1	SAMN08887993	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288834
+690	GCA_006506835.1	SAMN08887994	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288814
+691	GCA_006507065.1	SAMN08887995	11	Italy	Europe	2015	Human	Brucella melitensis	Classical Brucella	3.287675
+692	GCA_006507855.1	SAMN08887996	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.292426
+693	GCA_006506675.1	SAMN08887997	11	Italy	Europe	2013	Sheep	Brucella melitensis	Classical Brucella	3.285982
+694	GCA_006508015.1	SAMN08887998	11	Italy	Europe	2013	Sheep	Brucella melitensis	Classical Brucella	3.287457
+695	GCA_006507175.1	SAMN08887999	11	Italy	Europe	2012	Sheep	Brucella melitensis	Classical Brucella	3.288449
+696	GCA_006506025.1	SAMN08888000	11	Italy	Europe	2011	Cattle	Brucella melitensis	Classical Brucella	3.288088
+697	GCA_006507165.1	SAMN08888001	11	Italy	Europe	2013	Sheep	Brucella melitensis	Classical Brucella	3.286385
+698	GCA_006507565.1	SAMN08888002	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.289269
+699	GCA_006517305.1	SAMN08888003	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.322265
+700	GCA_006506225.1	SAMN08888004	11	Italy	Europe	2011	Cattle	Brucella melitensis	Classical Brucella	3.2892
+701	GCA_006506005.1	SAMN08888005	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288504
+702	GCA_006505925.1	SAMN08888006	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.289658
+703	GCA_006507375.1	SAMN08888007	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.289306
+704	GCA_006507465.1	SAMN08888008	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288308
+705	GCA_006517295.1	SAMN08888009	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.29034
+706	GCA_006507595.1	SAMN08888010	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.289355
+707	GCA_006507455.1	SAMN08888011	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288782
+708	GCA_006506195.1	SAMN08888012	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288842
+709	GCA_006506215.1	SAMN08888013	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.291459
+710	GCA_006506205.1	SAMN08888014	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.289205
+711	GCA_006506895.1	SAMN08888015	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.289146
+712	GCA_006506565.1	SAMN08888016	11	Italy	Europe	2017	Human	Brucella melitensis	Classical Brucella	3.296924
+713	GCA_006506435.1	SAMN08888017	11	Italy	Europe	2016	Sheep	Brucella melitensis	Classical Brucella	3.288397
+714	GCA_006506815.1	SAMN08888018	88	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.311135
+715	GCA_006506105.1	SAMN08888019	88	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288713
+716	GCA_006506975.1	SAMN08888020	88	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288626
+717	GCA_006507555.1	SAMN08888021	88	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.287787
+718	GCA_006506575.1	SAMN08888022	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288766
+719	GCA_006506995.1	SAMN08888023	11	Italy	Europe	2011	Sheep	Brucella melitensis	Classical Brucella	3.288163
+720	GCA_006507745.1	SAMN08888024	11	Italy	Europe	2011	Cattle	Brucella melitensis	Classical Brucella	3.289041
+721	GCA_006507695.1	SAMN08888025	11	Italy	Europe	2013	Human	Brucella melitensis	Classical Brucella	3.287526
+722	GCA_900446155.1	SAMEA104318191	14	Unknown	Unknown	1960	Unknown	Brucella suis	Classical Brucella	2.807256
+723	GCA_900446115.1	SAMEA104318192	-	USA	North America	1959	Others	Others	Classical Brucella	2.936974
+724	GCA_900446105.1	SAMEA104318193	22	USA	North America	1959	Others	Others	Classical Brucella	3.120788
+725	GCA_900446085.1	SAMEA104318195	9	Italy	Europe	1961	Human	Brucella melitensis	Classical Brucella	3.213452
+726	GCA_003253375.1	SAMN09273424	1	India	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.289339
+727	GCA_003194875.1	SAMN09273425	1	India	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.289653
+728	GCA_003194825.1	SAMN09273426	-	India	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.276928
+729	GCA_003194895.1	SAMN09273429	-	India	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.292853
+730	GCA_003194885.1	SAMN09273431	1	India	Asia	2017	Sheep	Brucella abortus	Classical Brucella	3.29003
+731	GCA_003194765.1	SAMN09273432	1	India	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.25521
+732	GCA_003194755.1	SAMN09273435	1	India	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.266613
+733	GCA_003194805.1	SAMN09273437	1	India	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.265742
+734	GCA_003194795.1	SAMN09273438	1	India	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.253628
+735	GCA_003194855.1	SAMN09273442	14	India	Asia	2017	Pig	Brucella suis	Classical Brucella	3.30396
+736	GCA_003205535.1	SAMN09296271	8	India	Asia	2016	Others	Brucella melitensis	Classical Brucella	3.311757
+737	GCA_003325675.1	SAMN09379566	-	Spain	Europe	2010	Unknown	Brucella lupini	Ochrobactrum-like taxa	4.904693
+738	GCA_003244395.3	SAMN09405586	5	Russia	Asia	1951	Unknown	Brucella abortus	Classical Brucella	3.284174
+739	GCA_003290345.1	SAMN09499628	5	China	Asia	2017	Unknown	Brucella abortus	Classical Brucella	3.286167
+740	GCA_900491915.1	SAMEA4772404	20	Brazil	South America	1998	Others	Brucella canis	Classical Brucella	3.292531
+741	GCA_900491895.1	SAMEA4772405	106	Brazil	South America	1995	Others	Brucella canis	Classical Brucella	3.290866
+742	GCA_900491905.1	SAMEA4772407	20	Spain	Europe	1996	Others	Brucella canis	Classical Brucella	3.294648
+743	GCA_900491925.1	SAMEA4772408	20	Brazil	South America	2005	Others	Brucella canis	Classical Brucella	3.29324
+744	GCA_900497665.1	SAMEA4796620	21	Finland	Europe	2009	Others	Brucella canis	Classical Brucella	3.255541
+745	GCA_003432005.1	SAMN09780836	8	Saudi Arabia	Asia	2017	Sheep	Brucella melitensis	Classical Brucella	3.290234
+746	GCA_009361155.1	SAMN10148457	-	USA	North America	2017	Environment	Brucella ciceri	Ochrobactrum-like taxa	4.975626
+747	GCA_003675365.1	SAMN10238131	2	China	Asia	2017	Others	Brucella abortus	Classical Brucella	3.270584
+748	GCA_003937425.1	SAMN10249151	-	Pakistan	Asia	2016	Environment	Brucella lupini	Ochrobactrum-like taxa	5.066712
+749	GCA_003937445.1	SAMN10249178	-	Pakistan	Asia	2016	Environment	Brucella lupini	Ochrobactrum-like taxa	5.020564
+750	GCA_003856415.1	SAMN10439570	8	China	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.312257
+751	GCA_003994435.1	SAMN10484931	1	India	Asia	1995	Human	Brucella abortus	Classical Brucella	3.295536
+752	GCA_003991385.1	SAMN10518779	8	China	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.323809
+753	GCA_003984755.1	SAMN10584386	2	Russia	Asia	2018	Cattle	Brucella abortus	Classical Brucella	3.251534
+754	GCA_003966035.1	SAMN10584459	8	Russia	Asia	2017	Human	Brucella melitensis	Classical Brucella	3.281623
+755	GCA_003965945.1	SAMN10584495	2	Russia	Asia	2017	Human	Brucella abortus	Classical Brucella	3.252236
+756	GCA_003965935.1	SAMN10584522	2	Russia	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.253206
+757	GCA_003984745.1	SAMN10584523	2	Russia	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.252363
+758	GCA_003989975.1	SAMN10640295	1	India	Asia	2018	Cattle	Brucella abortus	Classical Brucella	3.375378
+759	GCA_003989715.1	SAMN10640296	1	India	Asia	2018	Cattle	Brucella abortus	Classical Brucella	3.379906
+760	GCA_003989965.1	SAMN10640297	1	India	Asia	2018	Cattle	Brucella abortus	Classical Brucella	3.381925
+761	GCA_003989725.1	SAMN10640298	1	India	Asia	2018	Cattle	Brucella abortus	Classical Brucella	3.380556
+762	GCA_003989955.1	SAMN10640299	1	India	Asia	2018	Cattle	Brucella abortus	Classical Brucella	3.409392
+763	GCA_003989905.1	SAMN10640300	1	India	Asia	2018	Cattle	Brucella abortus	Classical Brucella	3.379868
+764	GCA_003989895.1	SAMN10640301	8	India	Asia	2018	Sheep	Brucella melitensis	Classical Brucella	3.260156
+765	GCA_003989885.1	SAMN10640302	8	India	Asia	2018	Sheep	Brucella melitensis	Classical Brucella	3.26059
+766	GCA_003989635.1	SAMN10640303	8	India	Asia	2018	Sheep	Brucella melitensis	Classical Brucella	3.261531
+767	GCA_003989875.1	SAMN10640304	8	India	Asia	2018	Sheep	Brucella melitensis	Classical Brucella	3.261381
+768	GCA_900417195.1	SAMEA4681501	11	France	Europe	2001	Cattle	Brucella melitensis	Classical Brucella	3.28798
+769	GCA_900417205.1	SAMEA4681502	11	France	Europe	2000	Cattle	Brucella melitensis	Classical Brucella	3.288388
+770	GCA_900417215.1	SAMEA4681503	11	France	Europe	2000	Human	Brucella melitensis	Classical Brucella	3.288023
+771	GCA_900417225.1	SAMEA4681504	11	France	Europe	2000	Sheep	Brucella melitensis	Classical Brucella	3.289519
+772	GCA_900417235.1	SAMEA4681505	11	France	Europe	2000	Sheep	Brucella melitensis	Classical Brucella	3.28816
+773	GCA_900417245.1	SAMEA4681506	11	France	Europe	2000	Sheep	Brucella melitensis	Classical Brucella	3.288087
+774	GCA_900417255.1	SAMEA4681507	11	France	Europe	2000	Sheep	Brucella melitensis	Classical Brucella	3.287971
+775	GCA_902807045.1	SAMEA4681661	53	France	Europe	2017	Others	Brucella microti	Classical Brucella	3.316479
+776	GCA_004137325.1	SAMN10823634	1	India	Asia	2013	Cattle	Brucella abortus	Classical Brucella	3.274
+777	GCA_004168605.1	SAMN10823635	-	India	Asia	2013	Cattle	Brucella abortus	Classical Brucella	3.281823
+778	GCA_004137275.1	SAMN10823636	1	India	Asia	2014	Cattle	Brucella abortus	Classical Brucella	3.294163
+779	GCA_004137225.1	SAMN10823637	1	India	Asia	2013	Cattle	Brucella abortus	Classical Brucella	3.269594
+780	GCA_004168645.1	SAMN10823638	1	India	Asia	2013	Cattle	Brucella abortus	Classical Brucella	3.268175
+781	GCA_004208695.1	SAMN10829698	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.311825
+782	GCA_004208675.1	SAMN10829699	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.311846
+783	GCA_004208655.1	SAMN10829700	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.311869
+784	GCA_004704905.2	SAMN11288435	2	Bangladesh	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.244234
+785	GCA_004684165.1	SAMN11295844	14	Germany	Europe	2018	Human	Brucella suis	Classical Brucella	3.306334
+786	GCA_005938105.1	SAMN11855631	-	Sweden	Europe	1997	Human	Others	Ochrobactrum-like taxa	5.503262
+787	GCA_006476605.1	SAMN11998090	-	Unknown	Unknown	2003	Unknown	Others	Ochrobactrum-like taxa	3.742416
+788	GCA_006376675.1	SAMN11998268	-	Unknown	Unknown	2010	Unknown	Others	Ochrobactrum-like taxa	5.05734
+789	GCA_014138145.1	SAMN12024925	-	Unknown	Unknown	unknown	Unknown	Brucella anthropi	Ochrobactrum-like taxa	4.808005
+790	GCA_014199265.1	SAMN12025165	-	Unknown	Unknown	unknown	Unknown	Others	Ochrobactrum-like taxa	4.642379
+791	GCA_014138165.1	SAMN12025762	-	Unknown	Unknown	unknown	Unknown	Brucella ciceri	Ochrobactrum-like taxa	4.926184
+792	GCA_009601725.1	SAMN12091575	85	Australia	Oceania	2019	Human	Others	Classical Brucella	3.584454
+793	GCA_012103055.1	SAMN12500697	-	France	Europe	unknown	Human	Others	Ochrobactrum-like taxa	4.884802
+794	GCA_012395285.1	SAMN12500698	-	Bosnia and Herzegovina	Europe	unknown	Sheep	Others	Ochrobactrum-like taxa	5.238773
+795	GCA_012103095.1	SAMN12500700	-	South Korea	Asia	unknown	Environment	Others	Ochrobactrum-like taxa	4.788561
+796	GCA_012103085.1	SAMN12500704	-	France	Europe	unknown	Environment	Others	Ochrobactrum-like taxa	5.031369
+797	GCA_012103155.1	SAMN12500706	-	Pakistan	Asia	unknown	Others	Brucella ciceri	Ochrobactrum-like taxa	4.660902
+798	GCA_012103105.1	SAMN12500707	-	Sweden	Europe	unknown	Human	Others	Ochrobactrum-like taxa	5.548056
+799	GCA_012103185.1	SAMN12500708	-	Unknown	Unknown	unknown	Human	Brucella lupini	Ochrobactrum-like taxa	5.383739
+800	GCA_012103075.1	SAMN12500709	-	Spain	Europe	unknown	Others	Others	Ochrobactrum-like taxa	5.865807
+801	GCA_009017375.1	SAMN12541229	-	South Korea	Asia	2015	Others	Brucella anthropi	Ochrobactrum-like taxa	4.736879
+802	GCA_009218085.1	SAMN12657808	-	Croatia	Europe	2003	Pig	Brucella suis	Classical Brucella	3.306791
+803	GCA_008801705.1	SAMN12697579	-	Sweden	Europe	unknown	Environment	Others	Ochrobactrum-like taxa	5.170436
+804	GCA_008932905.1	SAMN12821270	-	France	Europe	unknown	Environment	Brucella lupini	Ochrobactrum-like taxa	4.813838
+805	GCA_008932885.1	SAMN12821271	-	Czech Republic	Europe	1993	Others	Brucella lupini	Ochrobactrum-like taxa	4.83915
+806	GCA_008932875.1	SAMN12821272	-	Unknown	Unknown	unknown	Unknown	Brucella anthropi	Ochrobactrum-like taxa	5.119314
+807	GCA_008932825.1	SAMN12821273	-	Sweden	Europe	unknown	Human	Brucella anthropi	Ochrobactrum-like taxa	5.142012
+808	GCA_008932835.1	SAMN12821274	-	Sweden	Europe	1995	Human	Brucella lupini	Ochrobactrum-like taxa	5.179
+809	GCA_008932785.1	SAMN12821276	-	Germany	Europe	unknown	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.797768
+810	GCA_008932765.1	SAMN12821277	-	Sweden	Europe	1978	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.904887
+811	GCA_008932745.1	SAMN12821278	-	USA	North America	1977	Human	Brucella lupini	Ochrobactrum-like taxa	4.958302
+812	GCA_008932725.1	SAMN12821279	-	France	Europe	unknown	Environment	Brucella lupini	Ochrobactrum-like taxa	4.912846
+813	GCA_008932685.1	SAMN12821281	-	France	Europe	unknown	Human	Brucella lupini	Ochrobactrum-like taxa	5.191372
+814	GCA_008932675.1	SAMN12821282	-	France	Europe	unknown	Human	Brucella anthropi	Ochrobactrum-like taxa	5.007797
+815	GCA_008932625.1	SAMN12821283	-	Denmark	Europe	unknown	Human	Brucella lupini	Ochrobactrum-like taxa	4.80815
+816	GCA_008932635.1	SAMN12821284	-	USA	North America	unknown	Human	Brucella lupini	Ochrobactrum-like taxa	4.854606
+817	GCA_008932615.1	SAMN12821285	-	Australia	Oceania	unknown	Cattle	Brucella lupini	Ochrobactrum-like taxa	4.978335
+818	GCA_008932585.1	SAMN12821286	-	Belgium	Europe	1979	Environment	Brucella lupini	Ochrobactrum-like taxa	4.806735
+819	GCA_008932575.1	SAMN12821287	-	Czech Republic	Europe	unknown	Others	Others	Ochrobactrum-like taxa	4.846268
+820	GCA_008932505.1	SAMN12821289	-	USA	North America	unknown	Human	Brucella ciceri	Ochrobactrum-like taxa	4.644694
+821	GCA_008932485.1	SAMN12821290	-	France	Europe	unknown	Environment	Brucella ciceri	Ochrobactrum-like taxa	4.851039
+822	GCA_008932495.1	SAMN12821291	-	Austria	Europe	unknown	Environment	Others	Ochrobactrum-like taxa	4.531554
+823	GCA_008932475.1	SAMN12821292	-	Austria	Europe	unknown	Environment	Brucella ciceri	Ochrobactrum-like taxa	4.44412
+824	GCA_008932385.1	SAMN12821293	-	Argentina	South America	2002	Others	Brucella lupini	Ochrobactrum-like taxa	5.43096
+825	GCA_008932435.1	SAMN12821294	-	Sweden	Europe	unknown	Environment	Others	Ochrobactrum-like taxa	4.394636
+826	GCA_008932425.1	SAMN12821295	-	Norway	Europe	unknown	Human	Others	Ochrobactrum-like taxa	4.979464
+827	GCA_008932295.1	SAMN12821298	-	France	Europe	unknown	Others	Others	Ochrobactrum-like taxa	5.203002
+828	GCA_008932275.1	SAMN12821299	-	USA	North America	unknown	Human	Others	Ochrobactrum-like taxa	4.96805
+829	GCA_008932285.1	SAMN12821300	-	Austria	Europe	unknown	Environment	Others	Ochrobactrum-like taxa	5.025724
+830	GCA_008761575.1	SAMN12827000	5	China	Asia	2019	Unknown	Brucella abortus	Classical Brucella	3.278466
+831	GCA_008761595.1	SAMN12827001	8	China	Asia	2018	Unknown	Brucella melitensis	Classical Brucella	3.311895
+832	GCA_008761615.1	SAMN12827002	8	China	Asia	2018	Unknown	Brucella melitensis	Classical Brucella	3.306324
+833	GCA_011801185.1	SAMN12837785	5	USA	North America	2005	Others	Brucella abortus	Classical Brucella	3.284191
+834	GCA_009017355.1	SAMN12917484	8	India	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.311614
+835	GCA_009017395.1	SAMN12917575	8	India	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.311723
+836	GCA_014197065.1	SAMN13172821	-	Bosnia and Herzegovina	Europe	unknown	Unknown	Others	Ochrobactrum-like taxa	5.067169
+837	GCA_009664925.1	SAMN13243680	-	Germany	Europe	2009	Others	Others	Classical Brucella	3.331583
+838	GCA_009664935.1	SAMN13243681	65	Germany	Europe	2009	Others	Others	Classical Brucella	3.355451
+839	GCA_009664965.1	SAMN13243682	66	Germany	Europe	2009	Others	Others	Classical Brucella	3.439636
+840	GCA_009665015.1	SAMN13243683	64	Germany	Europe	2009	Others	Brucella microti	Classical Brucella	3.53316
+841	GCA_009664915.1	SAMN13243684	-	Germany	Europe	2009	Others	Brucella microti	Classical Brucella	3.505336
+842	GCA_009665065.1	SAMN13243685	64	Germany	Europe	2009	Others	Brucella microti	Classical Brucella	3.483775
+843	GCA_009728165.1	SAMN13381877	2	Russia	Asia	1963	Cattle	Brucella abortus	Classical Brucella	3.304099
+844	GCA_009733205.1	SAMN13381880	2	Russia	Asia	1965	Cattle	Brucella abortus	Classical Brucella	3.25889
+845	GCA_009733215.1	SAMN13381898	2	Russia	Asia	1967	Cattle	Brucella abortus	Classical Brucella	3.251252
+846	GCA_009733195.1	SAMN13381901	2	Russia	Asia	1970	Cattle	Brucella abortus	Classical Brucella	3.26319
+847	GCA_009733175.1	SAMN13381912	2	Russia	Asia	1970	Cattle	Brucella abortus	Classical Brucella	3.251364
+848	GCA_009733255.1	SAMN13381921	2	Russia	Asia	1971	Cattle	Brucella abortus	Classical Brucella	3.252284
+849	GCA_009728185.1	SAMN13386654	2	Russia	Asia	1971	Cattle	Brucella abortus	Classical Brucella	3.252594
+850	GCA_009733275.1	SAMN13386655	2	Russia	Asia	1971	Cattle	Brucella abortus	Classical Brucella	3.249242
+851	GCA_009733285.1	SAMN13386681	2	Russia	Asia	1971	Cattle	Brucella abortus	Classical Brucella	3.250683
+852	GCA_009733315.1	SAMN13386788	8	Armenia	Europe	1972	Cattle	Brucella melitensis	Classical Brucella	3.281853
+853	GCA_009733335.1	SAMN13386803	2	Russia	Asia	1962	Human	Brucella abortus	Classical Brucella	3.250336
+854	GCA_009733365.1	SAMN13386894	2	Russia	Asia	2012	Human	Brucella abortus	Classical Brucella	3.252314
+855	GCA_009733375.1	SAMN13386896	2	Russia	Asia	2012	Human	Brucella abortus	Classical Brucella	3.250916
+856	GCA_009733355.1	SAMN13386900	8	Russia	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.279925
+857	GCA_009733415.1	SAMN13386911	8	Russia	Asia	1945	Human	Brucella melitensis	Classical Brucella	3.28046
+858	GCA_009733435.1	SAMN13386912	2	Russia	Asia	1948	Human	Brucella abortus	Classical Brucella	3.250398
+859	GCA_009733455.1	SAMN13386970	-	Russia	Asia	1958	Cattle	Brucella abortus	Classical Brucella	3.252659
+860	GCA_009733465.1	SAMN13386990	2	Russia	Asia	1958	Cattle	Brucella abortus	Classical Brucella	3.251995
+861	GCA_009733495.1	SAMN13387000	4	Russia	Asia	1982	Human	Brucella abortus	Classical Brucella	3.252762
+862	GCA_009733515.1	SAMN13387006	-	Russia	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.282426
+863	GCA_009789215.1	SAMN13565751	2	China	Asia	2019	Cattle	Brucella abortus	Classical Brucella	3.270027
+864	GCA_009789365.1	SAMN13565773	2	China	Asia	2016	Cattle	Brucella abortus	Classical Brucella	3.258013
+865	GCA_009789445.1	SAMN13567302	8	China	Asia	2016	Cattle	Brucella melitensis	Classical Brucella	3.286957
+866	GCA_009789465.1	SAMN13567303	8	China	Asia	2013	Sheep	Brucella melitensis	Classical Brucella	3.286474
+867	GCA_009789435.1	SAMN13567304	8	China	Asia	2014	Sheep	Brucella melitensis	Classical Brucella	3.288094
+868	GCA_009789415.1	SAMN13567305	8	China	Asia	2015	Sheep	Brucella melitensis	Classical Brucella	3.287507
+869	GCA_009789395.1	SAMN13567306	8	China	Asia	2014	Sheep	Brucella melitensis	Classical Brucella	3.288458
+870	GCA_009789335.1	SAMN13567307	8	China	Asia	2011	Sheep	Brucella melitensis	Classical Brucella	3.287443
+871	GCA_009789305.1	SAMN13567308	8	China	Asia	2014	Sheep	Brucella melitensis	Classical Brucella	3.286702
+872	GCA_009789295.1	SAMN13567309	8	China	Asia	2013	Sheep	Brucella melitensis	Classical Brucella	3.287078
+873	GCA_009789345.1	SAMN13567310	8	China	Asia	2015	Sheep	Brucella melitensis	Classical Brucella	3.287364
+874	GCA_014084005.1	SAMN13656845	80	France	Europe	2019	Human	Others	Classical Brucella	3.37831
+875	GCA_009823705.1	SAMN13669159	8	China	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.291054
+876	GCA_009823695.1	SAMN13670886	17	China	Asia	2019	Human	Brucella canis	Classical Brucella	3.276072
+877	GCA_009797905.1	SAMN13670944	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.290164
+878	GCA_018604785.1	SAMN14309819	8	India	Asia	2018	Cattle	Brucella melitensis	Classical Brucella	3.286662
+879	GCA_013409355.1	SAMN14515434	-	Unknown	Unknown	unknown	Unknown	Others	Ochrobactrum-like taxa	4.63717
+880	GCA_902825335.1	SAMEA6623799	-	Israel	Asia	2019	Others	Brucella ciceri	Ochrobactrum-like taxa	4.607187
+881	GCA_902825355.1	SAMEA6623801	-	Israel	Asia	2019	Others	Others	Ochrobactrum-like taxa	4.270779
+882	GCA_902825315.1	SAMEA6623802	-	Israel	Asia	2019	Others	Others	Ochrobactrum-like taxa	4.807944
+883	GCA_902825345.1	SAMEA6623803	-	Israel	Asia	2019	Others	Brucella ciceri	Ochrobactrum-like taxa	4.904698
+884	GCA_016126075.1	SAMN15091469	2	Russia	Asia	1961	Cattle	Brucella abortus	Classical Brucella	3.250852
+885	GCA_016126095.1	SAMN15091484	5	Russia	Asia	1960	Cattle	Brucella abortus	Classical Brucella	3.259261
+886	GCA_016126175.1	SAMN15091487	2	Russia	Asia	1961	Cattle	Brucella abortus	Classical Brucella	3.252748
+887	GCA_016126115.1	SAMN15091509	2	Russia	Asia	1965	Cattle	Brucella abortus	Classical Brucella	3.254687
+888	GCA_016126105.1	SAMN15097881	2	Russia	Asia	1965	Cattle	Brucella abortus	Classical Brucella	3.254257
+889	GCA_016126135.1	SAMN15097890	2	Russia	Asia	1966	Cattle	Brucella abortus	Classical Brucella	3.254785
+890	GCA_016126205.1	SAMN15097892	2	Russia	Asia	1966	Sheep	Brucella abortus	Classical Brucella	3.253489
+891	GCA_016126215.1	SAMN15097902	2	Russia	Asia	1966	Cattle	Brucella abortus	Classical Brucella	3.255513
+892	GCA_016126195.1	SAMN15097903	2	Russia	Asia	1970	Cattle	Brucella abortus	Classical Brucella	3.253841
+893	GCA_016126245.1	SAMN15097920	2	Russia	Asia	1971	Cattle	Brucella abortus	Classical Brucella	3.255389
+894	GCA_014884585.1	SAMN15196296	104	Croatia	Europe	2000	Pig	Brucella suis	Classical Brucella	3.328019
+895	GCA_014884565.1	SAMN15196297	14	Croatia	Europe	2003	Others	Brucella suis	Classical Brucella	3.315357
+896	GCA_014884545.1	SAMN15196298	14	Croatia	Europe	2003	Others	Brucella suis	Classical Brucella	3.315569
+897	GCA_014884525.1	SAMN15196299	-	Slovenia	Europe	2004	Unknown	Brucella canis	Classical Brucella	3.3037
+898	GCA_014884505.1	SAMN15196300	-	Slovenia	Europe	2004	Unknown	Brucella canis	Classical Brucella	3.31384
+899	GCA_014884485.1	SAMN15196301	-	Slovenia	Europe	2004	Unknown	Brucella microti	Classical Brucella	3.319604
+900	GCA_014884465.1	SAMN15196302	16	Croatia	Europe	2004	Pig	Brucella suis	Classical Brucella	3.329966
+901	GCA_014884445.1	SAMN15196303	-	Croatia	Europe	2009	Pig	Brucella suis	Classical Brucella	3.325448
+902	GCA_014884425.1	SAMN15196304	-	Croatia	Europe	2015	Pig	Brucella suis	Classical Brucella	3.327937
+903	GCA_014884405.1	SAMN15196305	15	Slovenia	Europe	2017	Unknown	Brucella suis	Classical Brucella	3.324593
+904	GCA_041930145.1	SAMN15236481	-	Unknown	Unknown	unknown	Unknown	Brucella ciceri	Ochrobactrum-like taxa	4.571272
+905	GCA_041930165.1	SAMN15236482	-	Unknown	Unknown	unknown	Unknown	Others	Ochrobactrum-like taxa	5.79302
+906	GCA_041930105.1	SAMN15236483	-	Unknown	Unknown	unknown	Unknown	Others	Ochrobactrum-like taxa	4.648749
+907	GCA_041930085.1	SAMN15236485	-	Unknown	Unknown	unknown	Unknown	Others	Ochrobactrum-like taxa	4.92797
+908	GCA_041930065.1	SAMN15236486	-	Unknown	Unknown	unknown	Unknown	Others	Ochrobactrum-like taxa	5.509493
+909	GCA_041930045.1	SAMN15236487	-	Unknown	Unknown	unknown	Unknown	Brucella lupini	Ochrobactrum-like taxa	5.592093
+910	GCA_041929965.1	SAMN15236488	-	Unknown	Unknown	unknown	Unknown	Others	Ochrobactrum-like taxa	4.774262
+911	GCA_041929985.1	SAMN15236489	-	Unknown	Unknown	unknown	Unknown	Others	Ochrobactrum-like taxa	5.1608
+912	GCA_041929945.1	SAMN15236490	-	Unknown	Unknown	unknown	Unknown	Others	Ochrobactrum-like taxa	5.541011
+913	GCA_041930005.1	SAMN15236491	-	Unknown	Unknown	unknown	Unknown	Others	Ochrobactrum-like taxa	4.904948
+914	GCA_041930025.1	SAMN15236492	-	Unknown	Unknown	unknown	Unknown	Others	Ochrobactrum-like taxa	4.370581
+915	GCA_013375275.1	SAMN15345212	-	China	Asia	2019	Human	Brucella ciceri	Ochrobactrum-like taxa	4.861024
+916	GCA_903131625.1	SAMEA6806071	-	Unknown	Unknown	unknown	Unknown	Others	Classical Brucella	3.34175
+917	GCA_017140095.1	SAMN15402910	8	Croatia	Europe	2018	Cattle	Brucella melitensis	Classical Brucella	3.311219
+918	GCA_017139975.1	SAMN15402912	8	Croatia	Europe	2018	Cattle	Brucella melitensis	Classical Brucella	3.311219
+919	GCA_013425785.1	SAMN15438790	1	India	Asia	2016	Cattle	Brucella abortus	Classical Brucella	3.255402
+920	GCA_017177875.1	SAMN15586354	8	Austria	Europe	2017	Human	Brucella melitensis	Classical Brucella	3.294389
+921	GCA_017177895.1	SAMN15586355	8	Austria	Europe	2019	Human	Brucella melitensis	Classical Brucella	3.292548
+922	GCA_017177825.2	SAMN15586356	11	Unknown	Unknown	2018	Cattle	Brucella melitensis	Classical Brucella	3.307495
+923	GCA_017177815.2	SAMN15586357	11	Unknown	Unknown	2018	Cattle	Brucella melitensis	Classical Brucella	3.318253
+924	GCA_017177855.2	SAMN15586358	11	Unknown	Unknown	2018	Cattle	Brucella melitensis	Classical Brucella	3.291094
+925	GCA_017177745.2	SAMN15586359	11	Unknown	Unknown	2018	Cattle	Brucella melitensis	Classical Brucella	3.305283
+926	GCA_017177735.1	SAMN15586360	8	Austria	Europe	2016	Human	Brucella melitensis	Classical Brucella	3.291283
+927	GCA_017177695.1	SAMN15586361	8	Austria	Europe	2016	Human	Brucella melitensis	Classical Brucella	3.291336
+928	GCA_017177675.1	SAMN15586362	11	Austria	Europe	2013	Human	Brucella melitensis	Classical Brucella	3.292131
+929	GCA_017177715.1	SAMN15586363	8	Austria	Europe	2013	Human	Brucella melitensis	Classical Brucella	3.292646
+930	GCA_017177615.2	SAMN15586364	8	Austria	Europe	2012	Human	Brucella melitensis	Classical Brucella	3.291835
+931	GCA_017177535.2	SAMN15586365	8	Austria	Europe	2011	Human	Brucella melitensis	Classical Brucella	3.29192
+932	GCA_017177515.1	SAMN15586366	8	Austria	Europe	2011	Human	Brucella melitensis	Classical Brucella	3.292262
+933	GCA_017177485.2	SAMN15586367	8	Austria	Europe	2011	Human	Brucella melitensis	Classical Brucella	3.305285
+934	GCA_017177475.2	SAMN15586368	8	Austria	Europe	2005	Human	Brucella melitensis	Classical Brucella	3.291117
+935	GCA_017177415.2	SAMN15586369	8	Austria	Europe	2012	Human	Brucella melitensis	Classical Brucella	3.336082
+936	GCA_017177425.1	SAMN15586370	11	Austria	Europe	2008	Human	Brucella melitensis	Classical Brucella	3.29205
+937	GCA_017177445.1	SAMN15586371	8	Austria	Europe	2019	Human	Brucella melitensis	Classical Brucella	3.291504
+938	GCA_014193785.1	SAMD00233783	27	Japan	Asia	2018	Others	Brucella microti	Classical Brucella	3.369492
+939	GCA_017177395.1	SAMN15774184	8	Serbia	Europe	2020	Cattle	Brucella melitensis	Classical Brucella	3.292342
+940	GCA_017177315.1	SAMN15774185	8	Serbia	Europe	2020	Cattle	Brucella melitensis	Classical Brucella	3.291856
+941	GCA_014270005.1	SAMN15835404	8	India	Asia	2017	Sheep	Brucella melitensis	Classical Brucella	3.280927
+942	GCA_014495725.1	SAMN15946017	-	China	Asia	2017	Human	Brucella ciceri	Ochrobactrum-like taxa	4.7477
+943	GCA_014495905.1	SAMN15962648	100	Australia	Oceania	2020	Human	Others	Classical Brucella	3.52291
+944	GCA_904066065.1	SAMEA7202105	15	Switzerland	Europe	2009	Pig	Brucella suis	Classical Brucella	3.329473
+945	GCA_904066055.1	SAMEA7202106	15	Switzerland	Europe	2008	Pig	Brucella suis	Classical Brucella	3.329419
+946	GCA_904066075.1	SAMEA7202107	15	Switzerland	Europe	2009	Pig	Brucella suis	Classical Brucella	3.329403
+947	GCA_904066045.1	SAMEA7202108	15	Switzerland	Europe	2009	Pig	Brucella suis	Classical Brucella	3.329246
+948	GCA_015624465.1	SAMN16205670	-	Svalbard	Europe	2002	Others	Brucella microti	Classical Brucella	3.312423
+949	GCA_016128015.1	SAMN16357208	-	USA	North America	unknown	Unknown	Brucella lupini	Ochrobactrum-like taxa	5.173962
+950	GCA_017355465.1	SAMN16555945	-	USA	North America	2015	Unknown	Others	Ochrobactrum-like taxa	4.833644
+951	GCA_015326295.1	SAMN16619790	-	China	Asia	2017	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.858647
+952	GCA_015832115.1	SAMN16909640	-	Australia	Oceania	2007	Human	Others	Classical Brucella	3.290672
+953	GCA_050815205.1	SAMN16912072	27	New Zealand	Oceania	2006	Human	Brucella microti	Classical Brucella	3.287977
+954	GCA_016483915.1	SAMN17050265	2	Russia	Asia	1971	Cattle	Brucella abortus	Classical Brucella	3.256023
+955	GCA_016483965.1	SAMN17050269	2	Russia	Asia	1958	Others	Brucella abortus	Classical Brucella	3.255745
+956	GCA_016483975.1	SAMN17050273	2	Russia	Asia	1961	Others	Brucella abortus	Classical Brucella	3.255452
+957	GCA_016484065.1	SAMN17050293	2	Russia	Asia	1963	Cattle	Brucella abortus	Classical Brucella	3.254851
+958	GCA_016484145.1	SAMN17050295	2	Russia	Asia	1974	Others	Brucella abortus	Classical Brucella	3.254672
+959	GCA_016484075.1	SAMN17050348	2	Russia	Asia	1984	Cattle	Brucella abortus	Classical Brucella	3.254976
+960	GCA_016091965.1	SAMN17050373	8	Russia	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.284266
+961	GCA_016091955.1	SAMN17050434	8	Russia	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.282938
+962	GCA_016107505.1	SAMN17078505	2	Ukraine	Europe	1974	Sheep	Brucella abortus	Classical Brucella	3.281317
+963	GCA_016411965.1	SAMN17133145	8	China	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.291796
+964	GCA_016806105.1	SAMN17150333	8	China	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.290006
+965	GCA_017177355.1	SAMN17320939	11	Austria	Europe	2018	Human	Brucella melitensis	Classical Brucella	3.291473
+966	GCA_017177365.1	SAMN17393919	11	Austria	Europe	2018	Human	Brucella melitensis	Classical Brucella	3.351809
+967	GCA_017177325.1	SAMN17393920	11	Austria	Europe	2018	Human	Brucella melitensis	Classical Brucella	3.288727
+968	GCA_017311425.1	SAMN17526370	8	China	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.295722
+969	GCA_016887905.1	SAMN17717947	-	India	Asia	2018	Human	Brucella anthropi	Ochrobactrum-like taxa	4.97583
+970	GCA_016887525.1	SAMN17774836	8	China	Asia	2020	Others	Brucella melitensis	Classical Brucella	3.312015
+971	GCA_023130505.1	SAMN18275461	-	Poland	Europe	2015	Others	Others	Ochrobactrum-like taxa	5.038398
+972	GCA_017797885.1	SAMN18395631	76	Australia	Oceania	2021	Human	Others	Classical Brucella	3.316585
+973	GCA_018138325.1	SAMN18793859	-	India	Asia	2018	Environment	Others	Ochrobactrum-like taxa	4.426487
+974	GCA_044987085.1	SAMN19107925	-	France	Europe	2019	Human	Brucella microti	Classical Brucella	3.296452
+975	GCA_044923465.1	SAMN19108195	-	France	Europe	2021	Human	Brucella microti	Classical Brucella	3.289101
+976	GCA_907163095.1	SAMEA8533645	-	Norway	Europe	2020	Unknown	Brucella anthropi	Ochrobactrum-like taxa	4.640821
+977	GCA_051487445.1	SAMN19781431	-	Saudi Arabia	Asia	2012	Others	Brucella ciceri	Ochrobactrum-like taxa	4.909255
+978	GCA_051487405.1	SAMN19781434	-	Saudi Arabia	Asia	2012	Others	Brucella ciceri	Ochrobactrum-like taxa	4.909632
+979	GCA_051487385.1	SAMN19781435	-	Saudi Arabia	Asia	2012	Others	Brucella ciceri	Ochrobactrum-like taxa	4.908382
+980	GCA_051487325.1	SAMN19781437	-	Saudi Arabia	Asia	2012	Others	Brucella ciceri	Ochrobactrum-like taxa	4.910162
+981	GCA_051487265.1	SAMN19781441	-	Saudi Arabia	Asia	2012	Others	Brucella ciceri	Ochrobactrum-like taxa	4.908749
+982	GCA_051487105.1	SAMN19781449	-	Saudi Arabia	Asia	2012	Others	Brucella ciceri	Ochrobactrum-like taxa	4.910424
+983	GCA_051487085.1	SAMN19781450	-	Saudi Arabia	Asia	2012	Others	Brucella ciceri	Ochrobactrum-like taxa	4.90821
+984	GCA_051487065.1	SAMN19781451	-	Saudi Arabia	Asia	2012	Others	Brucella ciceri	Ochrobactrum-like taxa	4.909106
+985	GCA_051486925.1	SAMN19781459	-	Saudi Arabia	Asia	2012	Others	Brucella ciceri	Ochrobactrum-like taxa	4.909704
+986	GCA_051486905.1	SAMN19781460	-	Saudi Arabia	Asia	2012	Others	Brucella ciceri	Ochrobactrum-like taxa	4.908165
+987	GCA_051486465.1	SAMN19781484	-	Saudi Arabia	Asia	2012	Unknown	Brucella ciceri	Ochrobactrum-like taxa	4.926369
+988	GCA_046531905.1	SAMN20058482	7	Unknown	Unknown	unknown	Human	Brucella melitensis	Classical Brucella	3.294906
+989	GCA_046531915.1	SAMN20058483	7	Unknown	Unknown	unknown	Human	Brucella melitensis	Classical Brucella	3.294898
+990	GCA_030761275.1	SAMN20495033	1	Brazil	South America	2006	Cattle	Brucella abortus	Classical Brucella	3.285224
+991	GCA_030761295.1	SAMN20495035	2	Brazil	South America	2005	Cattle	Brucella abortus	Classical Brucella	3.278169
+992	GCA_030761315.1	SAMN20495036	2	Brazil	South America	2007	Cattle	Brucella abortus	Classical Brucella	3.279279
+993	GCA_030761335.1	SAMN20495037	1	Brazil	South America	2007	Cattle	Brucella abortus	Classical Brucella	3.284588
+994	GCA_030761355.1	SAMN20495038	2	Brazil	South America	2008	Cattle	Brucella abortus	Classical Brucella	3.279694
+995	GCA_030761375.1	SAMN20495039	2	Brazil	South America	2008	Cattle	Brucella abortus	Classical Brucella	3.297613
+996	GCA_030761395.1	SAMN20495040	1	Brazil	South America	2008	Cattle	Brucella abortus	Classical Brucella	3.288074
+997	GCA_030761415.1	SAMN20495041	1	Brazil	South America	2008	Cattle	Brucella abortus	Classical Brucella	3.285179
+998	GCA_030761435.1	SAMN20495042	2	Brazil	South America	2008	Cattle	Brucella abortus	Classical Brucella	3.279558
+999	GCA_030761455.1	SAMN20495043	2	Brazil	South America	2008	Cattle	Brucella abortus	Classical Brucella	3.279645
+1000	GCA_030761555.1	SAMN20495044	1	Brazil	South America	2008	Cattle	Brucella abortus	Classical Brucella	3.270061
+1001	GCA_030762555.1	SAMN20495045	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.284101
+1002	GCA_030761595.1	SAMN20495046	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.285118
+1003	GCA_030761615.1	SAMN20495047	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.294529
+1004	GCA_030761635.1	SAMN20495048	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.285465
+1005	GCA_030761655.1	SAMN20495049	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.284754
+1006	GCA_030761715.1	SAMN20495050	1	Brazil	South America	2006	Cattle	Brucella abortus	Classical Brucella	3.285592
+1007	GCA_030761735.1	SAMN20495051	1	Brazil	South America	2006	Cattle	Brucella abortus	Classical Brucella	3.28563
+1008	GCA_030761755.1	SAMN20495052	1	Brazil	South America	2007	Cattle	Brucella abortus	Classical Brucella	3.284427
+1009	GCA_030761775.1	SAMN20495053	103	Brazil	South America	2006	Cattle	Brucella abortus	Classical Brucella	3.285307
+1010	GCA_030761795.1	SAMN20495054	2	Brazil	South America	2002	Cattle	Brucella abortus	Classical Brucella	3.279552
+1011	GCA_030761815.1	SAMN20495055	1	Brazil	South America	2002	Cattle	Brucella abortus	Classical Brucella	3.280549
+1012	GCA_030761835.1	SAMN20495056	1	Brazil	South America	2003	Cattle	Brucella abortus	Classical Brucella	3.280372
+1013	GCA_030761855.1	SAMN20495057	1	Brazil	South America	2003	Cattle	Brucella abortus	Classical Brucella	3.284605
+1014	GCA_030761875.1	SAMN20495058	1	Brazil	South America	2008	Cattle	Brucella abortus	Classical Brucella	3.284935
+1015	GCA_030761895.1	SAMN20495059	2	Brazil	South America	2008	Cattle	Brucella abortus	Classical Brucella	3.278235
+1016	GCA_030761915.1	SAMN20495060	2	Brazil	South America	2007	Cattle	Brucella abortus	Classical Brucella	3.272784
+1017	GCA_030761935.1	SAMN20495061	1	Brazil	South America	2006	Cattle	Brucella abortus	Classical Brucella	3.284897
+1018	GCA_030761955.1	SAMN20495062	1	Brazil	South America	2006	Cattle	Brucella abortus	Classical Brucella	3.285857
+1019	GCA_030761975.1	SAMN20495063	1	Brazil	South America	1977	Cattle	Brucella abortus	Classical Brucella	3.284941
+1020	GCA_030761995.1	SAMN20495064	1	Brazil	South America	2008	Cattle	Brucella abortus	Classical Brucella	3.285615
+1021	GCA_030762015.1	SAMN20495065	1	Brazil	South America	2007	Cattle	Brucella abortus	Classical Brucella	3.285115
+1022	GCA_030762035.1	SAMN20495066	1	Brazil	South America	2004	Cattle	Brucella abortus	Classical Brucella	3.270603
+1023	GCA_030762055.1	SAMN20495067	1	Brazil	South America	2004	Cattle	Brucella abortus	Classical Brucella	3.285579
+1024	GCA_030762075.1	SAMN20495068	1	Brazil	South America	1996	Cattle	Brucella abortus	Classical Brucella	3.272379
+1025	GCA_030762095.1	SAMN20495069	5	Brazil	South America	1977	Cattle	Brucella abortus	Classical Brucella	3.284346
+1026	GCA_030762115.1	SAMN20495070	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.285114
+1027	GCA_030762135.1	SAMN20495071	1	Brazil	South America	2007	Cattle	Brucella abortus	Classical Brucella	3.285116
+1028	GCA_030762155.1	SAMN20495072	1	Brazil	South America	2007	Cattle	Brucella abortus	Classical Brucella	3.285104
+1029	GCA_030762185.1	SAMN20495073	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.285737
+1030	GCA_030762215.1	SAMN20495074	1	Brazil	South America	2004	Cattle	Brucella abortus	Classical Brucella	3.285275
+1031	GCA_030762235.1	SAMN20495075	103	Brazil	South America	2006	Cattle	Brucella abortus	Classical Brucella	3.284495
+1032	GCA_030762255.1	SAMN20495076	1	Brazil	South America	2007	Cattle	Brucella abortus	Classical Brucella	3.285876
+1033	GCA_030762275.1	SAMN20495077	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.285276
+1034	GCA_030762295.1	SAMN20495078	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.285454
+1035	GCA_030762315.1	SAMN20495079	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.285165
+1036	GCA_030762335.1	SAMN20495080	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.285555
+1037	GCA_030762355.1	SAMN20495081	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.284825
+1038	GCA_030762375.1	SAMN20495082	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.284881
+1039	GCA_030762395.1	SAMN20495083	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.2618
+1040	GCA_030762415.1	SAMN20495084	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.284789
+1041	GCA_030762435.1	SAMN20495085	1	Brazil	South America	unknown	Cattle	Brucella abortus	Classical Brucella	3.284927
+1042	GCA_020526685.1	SAMN20961033	-	Brazil	South America	2007	Environment	Others	Ochrobactrum-like taxa	4.571499
+1043	GCA_019998625.1	SAMN21183180	94	Malaysia	Asia	2017	Human	Brucella canis	Classical Brucella	3.297225
+1044	GCA_020524305.1	SAMN21557939	-	China	Asia	2019	Unknown	Brucella anthropi	Ochrobactrum-like taxa	4.975062
+1045	GCA_026586705.1	SAMN21876923	12	Belgium	Europe	1992	Human	Brucella melitensis	Classical Brucella	3.286588
+1046	GCA_026014005.1	SAMN22417814	-	India	Asia	2012	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.884114
+1047	GCA_021083425.1	SAMN23410827	-	Brazil	South America	2018	Unknown	Others	Ochrobactrum-like taxa	5.177691
+1048	GCA_021165815.1	SAMN23500291	-	China	Asia	2021	Human	Brucella lupini	Ochrobactrum-like taxa	5.061032
+1049	GCA_036528705.1	SAMN24282414	-	Netherlands	Europe	2021	Environment	Brucella ciceri	Ochrobactrum-like taxa	4.767335
+1050	GCA_022538045.1	SAMN25207262	-	Thailand	Asia	unknown	Environment	Brucella ciceri	Ochrobactrum-like taxa	4.741587
+1051	GCA_022024335.1	SAMN25525416	-	China	Asia	2021	Others	Others	Ochrobactrum-like taxa	4.982756
+1052	GCA_022348405.1	SAMN25961385	-	India	Asia	2019	Cattle	Brucella melitensis	Classical Brucella	3.297121
+1053	GCA_022426895.1	SAMN26116596	1	India	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.26552
+1054	GCA_022426885.1	SAMN26116597	1	India	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.266273
+1055	GCA_022426845.1	SAMN26116598	1	India	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.266498
+1056	GCA_022426865.1	SAMN26116599	1	India	Asia	2017	Cattle	Brucella abortus	Classical Brucella	3.266061
+1057	GCA_022426825.1	SAMN26116600	-	India	Asia	2019	Cattle	Brucella abortus	Classical Brucella	3.265213
+1058	GCA_023093775.1	SAMN26816863	8	China	Asia	2020	Cattle	Brucella melitensis	Classical Brucella	3.289166
+1059	GCA_040406615.1	SAMN28108261	14	India	Asia	2021	Cattle	Brucella suis	Classical Brucella	3.281903
+1060	GCA_030157885.1	SAMN28156901	-	Costa Rica	North America	2020	Others	Brucella microti	Classical Brucella	3.281351
+1061	GCA_023650995.1	SAMN28690054	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.547809
+1062	GCA_023651035.1	SAMN28690413	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.547235
+1063	GCA_023651015.1	SAMN28690416	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.548042
+1064	GCA_023651055.1	SAMN28690419	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.547608
+1065	GCA_023651095.1	SAMN28690422	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.528053
+1066	GCA_023651075.1	SAMN28690452	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.570035
+1067	GCA_023651115.1	SAMN28690459	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.577432
+1068	GCA_023651135.1	SAMN28690461	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.548017
+1069	GCA_023704275.1	SAMN28690463	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.532016
+1070	GCA_023651155.1	SAMN28690465	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.548317
+1071	GCA_023651175.1	SAMN28690468	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.527908
+1072	GCA_023651845.1	SAMN28690469	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.52754
+1073	GCA_023651805.1	SAMN28690471	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.547807
+1074	GCA_023651675.1	SAMN28690473	1	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.597992
+1075	GCA_023651655.1	SAMN28690474	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.482825
+1076	GCA_023651615.1	SAMN28690479	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.533108
+1077	GCA_023651575.1	SAMN28690499	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.527781
+1078	GCA_023651555.1	SAMN28690566	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.527719
+1079	GCA_023651515.1	SAMN28693210	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.548079
+1080	GCA_023651495.1	SAMN28693211	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.547805
+1081	GCA_023651475.1	SAMN28693218	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.531839
+1082	GCA_023651415.1	SAMN28699912	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.512636
+1083	GCA_023651375.1	SAMN28700045	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.5281
+1084	GCA_023651295.1	SAMN28708180	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.523689
+1085	GCA_023651275.1	SAMN28708184	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.529007
+1086	GCA_023651255.1	SAMN28708200	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.512225
+1087	GCA_023651315.1	SAMN28708214	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.511217
+1088	GCA_023651235.1	SAMN28708215	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.511093
+1089	GCA_023651215.1	SAMN28724686	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.528171
+1090	GCA_023651195.1	SAMN28724687	-	Italy	Europe	2022	Cattle	Brucella abortus	Classical Brucella	3.528712
+1091	GCA_036799305.1	SAMN28749515	-	USA	North America	2013	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.87106
+1092	GCA_023796775.1	SAMN28929573	8	China	Asia	2021	Human	Brucella melitensis	Classical Brucella	3.312177
+1093	GCA_031999685.1	SAMN29160690	-	USA	North America	2013	Environment	Brucella ciceri	Ochrobactrum-like taxa	4.775366
+1094	GCA_032076985.1	SAMN29161232	-	USA	North America	2013	Environment	Brucella ciceri	Ochrobactrum-like taxa	4.433196
+1095	GCA_032061665.1	SAMN29161437	-	USA	North America	2013	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.70344
+1096	GCA_032068825.1	SAMN29161517	-	USA	North America	2013	Environment	Others	Ochrobactrum-like taxa	4.820783
+1097	GCA_032067565.1	SAMN29161553	-	USA	North America	2013	Environment	Brucella ciceri	Ochrobactrum-like taxa	4.728039
+1098	GCA_032066345.1	SAMN29161599	-	USA	North America	2013	Environment	Others	Ochrobactrum-like taxa	5.063233
+1099	GCA_032066265.1	SAMN29161602	-	USA	North America	2013	Environment	Others	Ochrobactrum-like taxa	4.068957
+1100	GCA_032065545.1	SAMN29161619	-	USA	North America	2013	Environment	Others	Ochrobactrum-like taxa	4.494802
+1101	GCA_032063345.1	SAMN29161697	-	USA	North America	2013	Environment	Others	Ochrobactrum-like taxa	4.369151
+1102	GCA_032059425.1	SAMN29162125	-	USA	North America	2013	Environment	Brucella lupini	Ochrobactrum-like taxa	4.822335
+1103	GCA_024126535.1	SAMN29162750	-	Czech Republic	Europe	2019	Others	Brucella ciceri	Ochrobactrum-like taxa	4.738142
+1104	GCA_024127925.1	SAMN29162751	-	Czech Republic	Europe	2019	Others	Others	Ochrobactrum-like taxa	4.405885
+1105	GCA_032109785.1	SAMN29163129	-	USA	North America	2013	Environment	Brucella ciceri	Ochrobactrum-like taxa	4.6504
+1106	GCA_032106325.1	SAMN29163238	-	USA	North America	2013	Environment	Brucella anthropi	Ochrobactrum-like taxa	5.176936
+1107	GCA_032105705.1	SAMN29163255	-	USA	North America	2013	Environment	Brucella ciceri	Ochrobactrum-like taxa	4.516299
+1108	GCA_032112875.1	SAMN29163358	-	USA	North America	2013	Environment	Brucella lupini	Ochrobactrum-like taxa	5.088448
+1109	GCA_032111865.1	SAMN29163384	-	USA	North America	2013	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.615645
+1110	GCA_032100445.1	SAMN29163758	-	USA	North America	2013	Environment	Brucella lupini	Ochrobactrum-like taxa	5.270795
+1111	GCA_025118245.1	SAMN29388680	-	China	Asia	2019	Others	Others	Ochrobactrum-like taxa	4.299756
+1112	GCA_024720755.1	SAMN29815251	-	China	Asia	2018	Environment	Brucella lupini	Ochrobactrum-like taxa	5.404389
+1113	GCA_024802385.1	SAMN30248435	8	China	Asia	2015	Human	Brucella melitensis	Classical Brucella	3.310616
+1114	GCA_024799785.1	SAMN30383443	-	China	Asia	2018	Unknown	Brucella anthropi	Ochrobactrum-like taxa	5.233853
+1115	GCA_024970695.1	SAMN30501156	-	Austria	Europe	2015	Others	Brucella microti	Classical Brucella	3.423543
+1116	GCA_024970895.1	SAMN30501171	-	Austria	Europe	2019	Others	Brucella microti	Classical Brucella	3.420655
+1117	GCA_024970345.1	SAMN30501192	78	Austria	Europe	2017	Others	Brucella microti	Classical Brucella	3.461596
+1118	GCA_029835385.1	SAMN30525587	-	Pakistan	Asia	2018	Unknown	Brucella lupini	Ochrobactrum-like taxa	5.175335
+1119	GCA_026413105.1	SAMN30631342	8	Russia	Asia	1953	Sheep	Brucella melitensis	Classical Brucella	3.321611
+1120	GCA_032424095.1	SAMN30646405	5	India	Asia	2020	Cattle	Brucella abortus	Classical Brucella	3.304736
+1121	GCA_026256545.1	SAMN30712863	-	Senegal	Africa	2016	Others	Brucella ciceri	Ochrobactrum-like taxa	5.057793
+1122	GCA_026256505.1	SAMN30712864	-	Senegal	Africa	2016	Others	Brucella ciceri	Ochrobactrum-like taxa	4.954191
+1123	GCA_026256585.1	SAMN30712866	-	Senegal	Africa	2016	Others	Brucella ciceri	Ochrobactrum-like taxa	4.778228
+1124	GCA_025490555.1	SAMN30966659	-	China	Asia	2021	Others	Brucella ciceri	Ochrobactrum-like taxa	4.745922
+1125	GCA_038420175.1	SAMN31173264	7	China	Asia	2020	Sheep	Brucella melitensis	Classical Brucella	3.299187
+1126	GCA_038420185.1	SAMN31173310	14	China	Asia	2020	Pig	Brucella suis	Classical Brucella	3.315359
+1127	GCA_038420195.1	SAMN31174487	5	China	Asia	2020	Cattle	Brucella abortus	Classical Brucella	3.300124
+1128	GCA_025908475.1	SAMN31276604	-	China	Asia	2022	Environment	Brucella lupini	Ochrobactrum-like taxa	4.827192
+1129	GCA_947242865.1	SAMEA111525722	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290579
+1130	GCA_947242575.1	SAMEA111525723	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.292708
+1131	GCA_947242545.1	SAMEA111525724	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291408
+1132	GCA_947242565.1	SAMEA111525725	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290064
+1133	GCA_947242555.1	SAMEA111525726	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290997
+1134	GCA_947242085.1	SAMEA111525727	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.289669
+1135	GCA_947242325.1	SAMEA111525728	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.292338
+1136	GCA_947242075.1	SAMEA111525729	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290228
+1137	GCA_947242005.1	SAMEA111525730	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.292149
+1138	GCA_947242495.1	SAMEA111525731	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291129
+1139	GCA_947242505.1	SAMEA111525732	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.292419
+1140	GCA_947242425.1	SAMEA111525733	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290241
+1141	GCA_947242335.1	SAMEA111525734	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291075
+1142	GCA_947242665.1	SAMEA111525735	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.292605
+1143	GCA_947242655.1	SAMEA111525736	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290743
+1144	GCA_947242405.1	SAMEA111525738	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.29237
+1145	GCA_947242535.1	SAMEA111525739	-	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.482606
+1146	GCA_947242395.1	SAMEA111525740	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291836
+1147	GCA_947242755.1	SAMEA111525741	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.346127
+1148	GCA_947242635.1	SAMEA111525742	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291859
+1149	GCA_947241855.1	SAMEA111525743	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.29149
+1150	GCA_947241965.1	SAMEA111525745	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.289725
+1151	GCA_947241945.1	SAMEA111525746	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.302015
+1152	GCA_947241825.1	SAMEA111525747	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291448
+1153	GCA_947242625.1	SAMEA111525748	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291068
+1154	GCA_947242745.1	SAMEA111525749	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291262
+1155	GCA_947241875.1	SAMEA111525750	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.29243
+1156	GCA_947242025.1	SAMEA111525751	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.292581
+1157	GCA_947241935.1	SAMEA111525752	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.292038
+1158	GCA_947242105.1	SAMEA111525753	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290355
+1159	GCA_947242725.1	SAMEA111525754	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291388
+1160	GCA_947242885.1	SAMEA111525755	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291236
+1161	GCA_947242095.1	SAMEA111525756	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291229
+1162	GCA_947242795.1	SAMEA111525757	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291762
+1163	GCA_947242735.1	SAMEA111525758	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291381
+1164	GCA_947241985.1	SAMEA111525759	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290917
+1165	GCA_947241755.1	SAMEA111525760	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.293653
+1166	GCA_947241885.1	SAMEA111525761	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291175
+1167	GCA_947241955.1	SAMEA111525762	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.29071
+1168	GCA_947242045.1	SAMEA111525763	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.2916
+1169	GCA_947242245.1	SAMEA111525764	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291153
+1170	GCA_947242205.1	SAMEA111525765	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291779
+1171	GCA_947242215.1	SAMEA111525766	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.2914
+1172	GCA_947241785.1	SAMEA111525767	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291132
+1173	GCA_947242055.1	SAMEA111525769	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291939
+1174	GCA_947241805.1	SAMEA111525770	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.294708
+1175	GCA_947242255.1	SAMEA111525771	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.29161
+1176	GCA_947242365.1	SAMEA111525772	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290944
+1177	GCA_947242355.1	SAMEA111525773	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290043
+1178	GCA_947242825.1	SAMEA111525775	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291332
+1179	GCA_947241975.1	SAMEA111525776	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.292132
+1180	GCA_947242855.1	SAMEA111525777	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290285
+1181	GCA_947242875.1	SAMEA111525778	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290242
+1182	GCA_947241795.1	SAMEA111525779	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291196
+1183	GCA_947242835.1	SAMEA111525780	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.292773
+1184	GCA_947241865.1	SAMEA111525781	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.292813
+1185	GCA_947241835.1	SAMEA111525782	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291974
+1186	GCA_947241845.1	SAMEA111525783	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.296631
+1187	GCA_947241815.1	SAMEA111525784	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.29115
+1188	GCA_947242445.1	SAMEA111525785	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.293141
+1189	GCA_947242195.1	SAMEA111525786	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.293306
+1190	GCA_947242455.1	SAMEA111525787	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290654
+1191	GCA_947242775.1	SAMEA111525788	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.2906
+1192	GCA_947242135.1	SAMEA111525789	-	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.366726
+1193	GCA_947242785.1	SAMEA111525790	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.29597
+1194	GCA_947242465.1	SAMEA111525791	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.297509
+1195	GCA_947242765.1	SAMEA111525792	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.296928
+1196	GCA_947242435.1	SAMEA111525793	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.297026
+1197	GCA_947242475.1	SAMEA111525794	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.297131
+1198	GCA_947242675.1	SAMEA111525795	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291177
+1199	GCA_947242345.1	SAMEA111525796	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.297422
+1200	GCA_947242585.1	SAMEA111525797	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.296955
+1201	GCA_947242415.1	SAMEA111525798	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.296478
+1202	GCA_947242275.1	SAMEA111525799	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.296704
+1203	GCA_947242845.1	SAMEA111525800	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.297035
+1204	GCA_947242695.1	SAMEA111525801	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.303612
+1205	GCA_947241905.1	SAMEA111525802	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.296903
+1206	GCA_947242705.1	SAMEA111525803	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.296311
+1207	GCA_947241915.1	SAMEA111525804	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.296185
+1208	GCA_947241895.1	SAMEA111525805	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.296075
+1209	GCA_947241925.1	SAMEA111525806	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.296069
+1210	GCA_947242645.1	SAMEA111525807	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.296506
+1211	GCA_947242815.1	SAMEA111525808	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.295934
+1212	GCA_947242315.1	SAMEA111525809	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.296731
+1213	GCA_947242285.1	SAMEA111525810	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.295827
+1214	GCA_947242125.1	SAMEA111525811	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.296408
+1215	GCA_947242525.1	SAMEA111525812	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.293735
+1216	GCA_947242035.1	SAMEA111525813	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291147
+1217	GCA_947242065.1	SAMEA111525814	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.296226
+1218	GCA_947242305.1	SAMEA111525815	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.293547
+1219	GCA_947242295.1	SAMEA111525816	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.294245
+1220	GCA_947242165.1	SAMEA111525817	102	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.294297
+1221	GCA_947242015.1	SAMEA111525818	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.29381
+1222	GCA_947242805.1	SAMEA111525819	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.291564
+1223	GCA_947242185.1	SAMEA111525820	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.292819
+1224	GCA_947241775.1	SAMEA111525821	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.289207
+1225	GCA_947242145.1	SAMEA111525822	102	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.29423
+1226	GCA_947242155.1	SAMEA111525823	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.294122
+1227	GCA_947242175.1	SAMEA111525824	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.292795
+1228	GCA_947242265.1	SAMEA111525825	102	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.294011
+1229	GCA_947242485.1	SAMEA111525826	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.294831
+1230	GCA_947242685.1	SAMEA111525827	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290743
+1231	GCA_947241765.1	SAMEA111525828	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.294084
+1232	GCA_947242605.1	SAMEA111525829	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.294086
+1233	GCA_947242225.1	SAMEA111525830	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.293328
+1234	GCA_947242615.1	SAMEA111525831	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.288657
+1235	GCA_947242595.1	SAMEA111525832	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.290919
+1236	GCA_947242375.1	SAMEA111525833	8	Unknown	Unknown	unknown	Unknown	Brucella melitensis	Classical Brucella	3.292032
+1237	GCA_036527355.1	SAMN31844011	-	India	Asia	2021	Environment	Brucella lupini	Ochrobactrum-like taxa	5.062438
+1238	GCA_030270765.1	SAMN31890425	-	Switzerland	Europe	2018	Others	Others	Classical Brucella	3.333129
+1239	GCA_027625455.1	SAMN32316760	8	China	Asia	2021	Sheep	Brucella melitensis	Classical Brucella	3.311814
+1240	GCA_028620965.1	SAMN32818135	-	USA	North America	2022	Others	Brucella ciceri	Ochrobactrum-like taxa	4.830708
+1241	GCA_028620645.1	SAMN32818136	-	USA	North America	2022	Others	Others	Ochrobactrum-like taxa	4.672101
+1242	GCA_028620895.1	SAMN32818137	-	USA	North America	2022	Others	Others	Ochrobactrum-like taxa	4.681257
+1243	GCA_029453425.1	SAMN32901656	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.2941
+1244	GCA_029532235.1	SAMN32901657	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291474
+1245	GCA_029452315.1	SAMN32901658	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.286623
+1246	GCA_029532195.1	SAMN32901659	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291169
+1247	GCA_029532215.1	SAMN32901660	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.327878
+1248	GCA_029532255.1	SAMN32901661	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291741
+1249	GCA_029452385.1	SAMN32901662	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.289427
+1250	GCA_029452475.1	SAMN32901663	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294757
+1251	GCA_029452465.1	SAMN32901664	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291681
+1252	GCA_029452405.1	SAMN32901665	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291453
+1253	GCA_029452425.1	SAMN32901666	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.289538
+1254	GCA_029532275.1	SAMN32901667	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.290468
+1255	GCA_029452545.1	SAMN32901668	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.328072
+1256	GCA_029532295.1	SAMN32901669	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291218
+1257	GCA_029452585.1	SAMN32901670	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291835
+1258	GCA_029532315.1	SAMN32901671	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.509689
+1259	GCA_029532335.1	SAMN32901672	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291602
+1260	GCA_029452595.1	SAMN32901673	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.268291
+1261	GCA_029452825.1	SAMN32901674	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.290831
+1262	GCA_029452665.1	SAMN32901675	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.2919
+1263	GCA_029532355.1	SAMN32901676	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291126
+1264	GCA_029452695.1	SAMN32901677	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.290423
+1265	GCA_029452885.1	SAMN32901678	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.293714
+1266	GCA_029452685.1	SAMN32901679	-	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291711
+1267	GCA_029452625.1	SAMN32901680	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291655
+1268	GCA_029532375.1	SAMN32901681	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.286539
+1269	GCA_029452725.1	SAMN32901682	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291855
+1270	GCA_029452995.1	SAMN32901683	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.290615
+1271	GCA_029452745.1	SAMN32901684	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291647
+1272	GCA_029452765.1	SAMN32901685	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.290623
+1273	GCA_029452785.1	SAMN32901686	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.298217
+1274	GCA_029452805.1	SAMN32901687	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.292
+1275	GCA_029452845.1	SAMN32901688	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.403653
+1276	GCA_029452865.1	SAMN32901689	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.504848
+1277	GCA_029452905.1	SAMN32901690	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.298187
+1278	GCA_029452925.1	SAMN32901691	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294948
+1279	GCA_029452945.1	SAMN32901692	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291307
+1280	GCA_029452965.1	SAMN32901693	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.504572
+1281	GCA_029452985.1	SAMN32901694	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291728
+1282	GCA_029453025.1	SAMN32901695	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.29658
+1283	GCA_029453045.1	SAMN32901696	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291004
+1284	GCA_029453085.1	SAMN32901697	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.29271
+1285	GCA_029453065.1	SAMN32901698	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.292088
+1286	GCA_029453095.1	SAMN32901699	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.296911
+1287	GCA_029453125.1	SAMN32901700	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.275658
+1288	GCA_029453145.1	SAMN32901701	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291288
+1289	GCA_029453165.1	SAMN32901702	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.471152
+1290	GCA_029453185.1	SAMN32901703	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.320624
+1291	GCA_029453205.1	SAMN32901704	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.267213
+1292	GCA_029453225.1	SAMN32901705	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.290206
+1293	GCA_029453245.1	SAMN32901706	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291745
+1294	GCA_029453265.1	SAMN32901707	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.292004
+1295	GCA_029453275.1	SAMN32901708	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.298213
+1296	GCA_029453305.1	SAMN32901709	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291778
+1297	GCA_029453325.1	SAMN32901710	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.291777
+1298	GCA_029453345.1	SAMN32901711	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.290014
+1299	GCA_029453365.1	SAMN32901712	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.286804
+1300	GCA_029453385.1	SAMN32901713	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.290279
+1301	GCA_029453405.1	SAMN32901714	8	China	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.290506
+1302	GCA_029324945.1	SAMN33208915	2	Russia	Asia	1960	Cattle	Brucella abortus	Classical Brucella	3.260553
+1303	GCA_029324855.1	SAMN33208916	2	Russia	Asia	1996	Cattle	Brucella abortus	Classical Brucella	3.261112
+1304	GCA_029324875.1	SAMN33208917	1	Russia	Asia	1970	Cattle	Brucella abortus	Classical Brucella	3.266856
+1305	GCA_029324915.1	SAMN33208918	-	Russia	Asia	1997	Cattle	Brucella abortus	Classical Brucella	3.25757
+1306	GCA_029324845.1	SAMN33208919	2	Russia	Asia	1964	Cattle	Brucella abortus	Classical Brucella	3.247278
+1307	GCA_029324865.1	SAMN33208920	5	Russia	Asia	1989	Cattle	Brucella abortus	Classical Brucella	3.263681
+1308	GCA_030282905.1	SAMN34086017	-	Mongolia	Asia	2014	Cattle	Brucella abortus	Classical Brucella	3.274836
+1309	GCA_037450695.1	SAMN34114069	1	South Korea	Asia	2022	Human	Brucella abortus	Classical Brucella	3.186837
+1310	GCA_029855085.1	SAMN34126864	-	China	Asia	2021	Environment	Others	Ochrobactrum-like taxa	4.58423
+1311	GCA_030264775.1	SAMN34405140	-	Brazil	South America	2015	Others	Brucella ciceri	Ochrobactrum-like taxa	4.56646
+1312	GCA_030370715.1	SAMN34541736	-	Italy	Europe	1994	Human	Brucella melitensis	Classical Brucella	3.219945
+1313	GCA_030063905.1	SAMN34993822	-	Pakistan	Asia	2018	Unknown	Others	Ochrobactrum-like taxa	5.179861
+1314	GCA_949711795.1	SAMEA112787677	14	Germany	Europe	2021	Others	Brucella suis	Classical Brucella	3.315103
+1315	GCA_949836965.1	SAMEA112938445	-	France	Europe	2020	Others	Brucella suis	Classical Brucella	3.306876
+1316	GCA_949837105.1	SAMEA112938446	15	France	Europe	2021	Others	Brucella suis	Classical Brucella	3.30643
+1317	GCA_949836995.1	SAMEA112938447	15	France	Europe	2022	Others	Brucella suis	Classical Brucella	3.30658
+1318	GCA_949837565.1	SAMEA112938448	15	France	Europe	2022	Pig	Brucella suis	Classical Brucella	3.303446
+1319	GCA_949837415.1	SAMEA112938449	15	France	Europe	2022	Pig	Brucella suis	Classical Brucella	3.303457
+1320	GCA_949837395.1	SAMEA112938450	-	France	Europe	2022	Pig	Brucella suis	Classical Brucella	3.487365
+1321	GCA_949837185.1	SAMEA112938451	15	France	Europe	2022	Others	Brucella suis	Classical Brucella	3.299094
+1322	GCA_949837685.1	SAMEA112938452	15	France	Europe	2022	Others	Brucella suis	Classical Brucella	3.298586
+1323	GCA_949837635.1	SAMEA112938453	15	France	Europe	2022	Others	Brucella suis	Classical Brucella	3.297442
+1324	GCA_951802155.1	SAMEA113549698	19	Germany	Europe	2008	Human	Brucella microti	Classical Brucella	3.319521
+1325	GCA_030518775.1	SAMN36295337	-	United Kingdom	Europe	2014	Environment	Brucella anthropi	Ochrobactrum-like taxa	5.111417
+1326	GCA_030685275.1	SAMN36719341	-	China	Asia	2021	Unknown	Others	Ochrobactrum-like taxa	4.861029
+1327	GCA_032252735.1	SAMN37359774	8	China	Asia	2013	Human	Brucella melitensis	Classical Brucella	3.289141
+1328	GCA_032252715.1	SAMN37359775	8	China	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.29255
+1329	GCA_032252655.1	SAMN37359776	8	China	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.289973
+1330	GCA_032252635.1	SAMN37359777	8	China	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.314556
+1331	GCA_032252695.1	SAMN37359778	8	China	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.322463
+1332	GCA_032252675.1	SAMN37359779	8	China	Asia	2014	Human	Brucella melitensis	Classical Brucella	3.289634
+1333	GCA_032252615.1	SAMN37359780	8	China	Asia	2017	Human	Brucella melitensis	Classical Brucella	3.316955
+1334	GCA_032252595.1	SAMN37359781	8	China	Asia	2017	Human	Brucella melitensis	Classical Brucella	3.292039
+1335	GCA_032252555.1	SAMN37359782	8	China	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.29009
+1336	GCA_032252575.1	SAMN37359783	8	China	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.293459
+1337	GCA_032252535.1	SAMN37359784	8	China	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.291945
+1338	GCA_032252515.1	SAMN37359785	8	China	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.292997
+1339	GCA_032250475.1	SAMN37359786	8	China	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.289047
+1340	GCA_032250455.1	SAMN37359787	8	China	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.296179
+1341	GCA_032250435.1	SAMN37359788	8	China	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.324276
+1342	GCA_032250395.1	SAMN37359789	8	China	Asia	2016	Human	Brucella melitensis	Classical Brucella	3.292618
+1343	GCA_032250375.1	SAMN37359790	8	China	Asia	2017	Human	Brucella melitensis	Classical Brucella	3.292154
+1344	GCA_032250355.1	SAMN37359791	8	China	Asia	2017	Human	Brucella melitensis	Classical Brucella	3.292034
+1345	GCA_032250415.1	SAMN37359792	8	China	Asia	2017	Human	Brucella melitensis	Classical Brucella	3.291726
+1346	GCA_032250335.1	SAMN37359794	8	China	Asia	2017	Human	Brucella melitensis	Classical Brucella	3.292202
+1347	GCA_963990305.1	SAMEA114442631	32	Tanzania	Africa	2017	Human	Brucella abortus	Classical Brucella	3.280926
+1348	GCA_042697365.1	SAMN37992897	-	Switzerland	Europe	2023	Others	Others	Ochrobactrum-like taxa	4.403738
+1349	GCA_033799005.1	SAMN38149729	-	China	Asia	2012	Human	Others	Ochrobactrum-like taxa	5.226454
+1350	GCA_921447675.1	SAMEA11323367	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295026
+1351	GCA_921447305.1	SAMEA11323340	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.289158
+1352	GCA_921447395.1	SAMEA11323359	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295671
+1353	GCA_921446915.1	SAMEA11323399	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294316
+1354	GCA_921447415.1	SAMEA11323333	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.289007
+1355	GCA_921447565.1	SAMEA11323332	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.29787
+1356	GCA_921447255.1	SAMEA11323319	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295098
+1357	GCA_921447345.1	SAMEA11323316	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294399
+1358	GCA_921447325.1	SAMEA11323314	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294509
+1359	GCA_921447045.1	SAMEA11323395	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294015
+1360	GCA_921446935.1	SAMEA11323353	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.288839
+1361	GCA_921447225.1	SAMEA11323310	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294689
+1362	GCA_921446855.1	SAMEA11323345	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294182
+1363	GCA_921447335.1	SAMEA11323312	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294654
+1364	GCA_921447435.1	SAMEA11323357	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.296671
+1365	GCA_921447145.1	SAMEA11323341	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.288526
+1366	GCA_921447015.1	SAMEA11323390	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294081
+1367	GCA_921447575.1	SAMEA11323360	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295527
+1368	GCA_921446965.1	SAMEA11323396	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294611
+1369	GCA_921447025.1	SAMEA11323342	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295393
+1370	GCA_921447265.1	SAMEA11323334	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.289106
+1371	GCA_921447535.1	SAMEA11323338	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.288654
+1372	GCA_921447605.1	SAMEA11323397	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294927
+1373	GCA_921447695.1	SAMEA11323376	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294002
+1374	GCA_921447315.1	SAMEA11323384	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294302
+1375	GCA_921446865.1	SAMEA11323362	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295734
+1376	GCA_921447515.1	SAMEA11323355	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.289067
+1377	GCA_921446815.1	SAMEA11323377	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294317
+1378	GCA_921447615.1	SAMEA11323369	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.289274
+1379	GCA_921447105.1	SAMEA11323321	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295374
+1380	GCA_921447085.1	SAMEA11323329	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.299249
+1381	GCA_921446905.1	SAMEA11323347	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.288372
+1382	GCA_921447455.1	SAMEA11323386	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294369
+1383	GCA_921447165.1	SAMEA11323387	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294499
+1384	GCA_921447215.1	SAMEA11323323	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.30084
+1385	GCA_921447655.1	SAMEA11323378	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.292951
+1386	GCA_921446795.1	SAMEA11323368	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295695
+1387	GCA_921447355.1	SAMEA11323389	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294783
+1388	GCA_921446835.1	SAMEA11323401	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294291
+1389	GCA_921447115.1	SAMEA11323331	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295108
+1390	GCA_921447625.1	SAMEA11323370	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.289065
+1391	GCA_921447705.1	SAMEA11323393	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294236
+1392	GCA_921447485.1	SAMEA11323336	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294582
+1393	GCA_921447465.1	SAMEA11323381	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294669
+1394	GCA_921447545.1	SAMEA11323335	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.290117
+1395	GCA_921447285.1	SAMEA11323375	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.29438
+1396	GCA_921446925.1	SAMEA11323373	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.289038
+1397	GCA_921447555.1	SAMEA11323337	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.288845
+1398	GCA_921447075.1	SAMEA11323326	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294338
+1399	GCA_921447525.1	SAMEA11323311	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294681
+1400	GCA_921447595.1	SAMEA11323361	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295112
+1401	GCA_921447175.1	SAMEA11323363	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295446
+1402	GCA_921447195.1	SAMEA11323322	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294405
+1403	GCA_921447405.1	SAMEA11323383	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294416
+1404	GCA_921446955.1	SAMEA11323372	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.313041
+1405	GCA_921447275.1	SAMEA11323339	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.288912
+1406	GCA_921447055.1	SAMEA11323356	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.296508
+1407	GCA_921447505.1	SAMEA11323354	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.289215
+1408	GCA_921447035.1	SAMEA11323358	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294959
+1409	GCA_921446805.1	SAMEA11323400	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294511
+1410	GCA_921446845.1	SAMEA11323371	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.289088
+1411	GCA_921447155.1	SAMEA11323318	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.469854
+1412	GCA_921447445.1	SAMEA11323325	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.289092
+1413	GCA_921446875.1	SAMEA11323364	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295968
+1414	GCA_921446985.1	SAMEA11323344	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.288421
+1415	GCA_921447495.1	SAMEA11323324	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294225
+1416	GCA_921446945.1	SAMEA11323391	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.295048
+1417	GCA_921447475.1	SAMEA11323385	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294754
+1418	GCA_921447295.1	SAMEA11323330	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.300058
+1419	GCA_921447185.1	SAMEA11323327	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.303614
+1420	GCA_921447065.1	SAMEA11323351	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.289414
+1421	GCA_921447135.1	SAMEA11323380	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294622
+1422	GCA_921447585.1	SAMEA11323350	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.288755
+1423	GCA_921447685.1	SAMEA11323379	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294085
+1424	GCA_921446895.1	SAMEA11323402	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294332
+1425	GCA_921446995.1	SAMEA11323349	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.288434
+1426	GCA_921447365.1	SAMEA11323317	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295411
+1427	GCA_921446785.1	SAMEA11323365	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295857
+1428	GCA_921447665.1	SAMEA11323352	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.289155
+1429	GCA_921446825.1	SAMEA11323348	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.287913
+1430	GCA_921446975.1	SAMEA11323394	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294501
+1431	GCA_921447235.1	SAMEA11323382	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294153
+1432	GCA_921447205.1	SAMEA11323313	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294729
+1433	GCA_921447095.1	SAMEA11323328	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294684
+1434	GCA_921447425.1	SAMEA11323315	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294398
+1435	GCA_921447375.1	SAMEA11323398	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294074
+1436	GCA_921447645.1	SAMEA11323366	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.29569
+1437	GCA_921446885.1	SAMEA11323374	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.295147
+1438	GCA_921447635.1	SAMEA11323392	8	Israel	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.294391
+1439	GCA_921447005.1	SAMEA11323343	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.28928
+1440	GCA_921447125.1	SAMEA11323320	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.294927
+1441	GCA_921447245.1	SAMEA11323346	8	Israel	Asia	2018	Human	Brucella melitensis	Classical Brucella	3.295521
+1442	GCA_034296205.1	SAMN38638340	-	Iraq	Asia	2022	Sheep	Brucella melitensis	Classical Brucella	3.290241
+1443	GCA_037479295.1	SAMN38840200	-	Germany	Europe	2020	Others	Brucella anthropi	Ochrobactrum-like taxa	4.825002
+1444	GCA_037479275.1	SAMN38840201	-	Germany	Europe	2020	Others	Others	Ochrobactrum-like taxa	4.974493
+1445	GCA_046723135.1	SAMN38851271	11	Tunisia	Africa	2016	Human	Brucella melitensis	Classical Brucella	3.286604
+1446	GCA_046723185.1	SAMN38851272	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.287109
+1447	GCA_046723165.1	SAMN38851273	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.286519
+1448	GCA_046723145.1	SAMN38851274	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.286991
+1449	GCA_046723115.1	SAMN38851275	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.287199
+1450	GCA_046723065.1	SAMN38851276	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.287078
+1451	GCA_046723035.1	SAMN38851277	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.286876
+1452	GCA_046723055.1	SAMN38851278	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.286742
+1453	GCA_046723025.1	SAMN38851279	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.286639
+1454	GCA_046723015.1	SAMN38851280	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.2873
+1455	GCA_046722995.1	SAMN38851281	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.286437
+1456	GCA_046722955.1	SAMN38851282	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.286564
+1457	GCA_046722925.1	SAMN38851283	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.286339
+1458	GCA_046722935.1	SAMN38851284	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.285953
+1459	GCA_046722895.1	SAMN38851285	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.286257
+1460	GCA_046722915.1	SAMN38851286	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.286937
+1461	GCA_046722875.1	SAMN38851287	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.287456
+1462	GCA_046722805.1	SAMN38851288	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.287022
+1463	GCA_046722825.1	SAMN38851289	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.28739
+1464	GCA_046722815.1	SAMN38851290	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.286832
+1465	GCA_046722795.1	SAMN38851291	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.286585
+1466	GCA_046722775.1	SAMN38851292	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.287176
+1467	GCA_046722745.1	SAMN38851293	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.287223
+1468	GCA_046722715.1	SAMN38851294	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.286624
+1469	GCA_046722725.1	SAMN38851295	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.287055
+1470	GCA_046722685.1	SAMN38851296	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.285795
+1471	GCA_046722675.1	SAMN38851297	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.284377
+1472	GCA_046722655.1	SAMN38851298	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.284961
+1473	GCA_046722595.1	SAMN38851299	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.284882
+1474	GCA_046722575.1	SAMN38851300	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.284847
+1475	GCA_046722565.1	SAMN38851301	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.284214
+1476	GCA_046722555.1	SAMN38851302	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.284575
+1477	GCA_046722505.1	SAMN38851303	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.2841
+1478	GCA_046722495.1	SAMN38851304	11	Tunisia	Africa	2020	Human	Brucella melitensis	Classical Brucella	3.285129
+1479	GCA_046722485.1	SAMN38851305	11	Tunisia	Africa	2017	Human	Brucella melitensis	Classical Brucella	3.284757
+1480	GCA_046718895.1	SAMN38851306	11	Tunisia	Africa	2016	Human	Brucella melitensis	Classical Brucella	3.285954
+1481	GCA_037990555.1	SAMN39111835	-	China	Asia	2020	Cattle	Others	Ochrobactrum-like taxa	4.305615
+1482	GCA_036881765.1	SAMN39280881	-	Mongolia	Asia	2018	Others	Brucella melitensis	Classical Brucella	3.317602
+1483	GCA_036455185.1	SAMN39429435	8	India	Asia	2006	Sheep	Brucella melitensis	Classical Brucella	3.281401
+1484	GCA_036455195.1	SAMN39429436	8	India	Asia	2008	Sheep	Brucella melitensis	Classical Brucella	3.281413
+1485	GCA_036455165.1	SAMN39429437	8	India	Asia	2008	Sheep	Brucella melitensis	Classical Brucella	3.27756
+1486	GCA_036455095.1	SAMN39429438	8	India	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.282531
+1487	GCA_036454795.1	SAMN39433502	8	India	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.282489
+1488	GCA_036455105.1	SAMN39433503	8	India	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.282579
+1489	GCA_036455085.1	SAMN39433560	8	India	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.280271
+1490	GCA_036455065.1	SAMN39433561	8	India	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.282575
+1491	GCA_036455005.1	SAMN39433622	8	India	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.28148
+1492	GCA_036454995.1	SAMN39433623	8	India	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.282638
+1493	GCA_036454975.1	SAMN39433624	8	India	Asia	2020	Human	Brucella melitensis	Classical Brucella	3.282551
+1494	GCA_036454965.1	SAMN39433625	8	India	Asia	2020	Human	Brucella melitensis	Classical Brucella	3.282599
+1495	GCA_036454985.1	SAMN39433626	8	India	Asia	2020	Human	Brucella melitensis	Classical Brucella	3.281385
+1496	GCA_036454875.1	SAMN39433651	8	India	Asia	2020	Human	Brucella melitensis	Classical Brucella	3.282568
+1497	GCA_036455075.1	SAMN39433652	8	India	Asia	2019	Human	Brucella melitensis	Classical Brucella	3.095737
+1498	GCA_036454885.1	SAMN39434422	8	India	Asia	2021	Human	Brucella melitensis	Classical Brucella	3.281601
+1499	GCA_036454895.1	SAMN39434442	8	India	Asia	2021	Human	Brucella melitensis	Classical Brucella	3.281369
+1500	GCA_036454905.1	SAMN39434443	8	India	Asia	2022	Human	Brucella melitensis	Classical Brucella	3.281489
+1501	GCA_036454865.1	SAMN39434445	8	India	Asia	2022	Human	Brucella melitensis	Classical Brucella	3.281623
+1502	GCA_036454785.1	SAMN39434446	8	India	Asia	2022	Human	Brucella melitensis	Classical Brucella	3.282513
+1503	GCA_036454765.1	SAMN39434447	8	India	Asia	2022	Human	Brucella melitensis	Classical Brucella	3.282411
+1504	GCA_036454775.1	SAMN39434448	8	India	Asia	2022	Human	Brucella melitensis	Classical Brucella	3.281457
+1505	GCA_036454805.1	SAMN39434449	8	India	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.282489
+1506	GCA_036320855.1	SAMN39517040	8	China	Asia	2020	Human	Brucella melitensis	Classical Brucella	3.306355
+1507	GCA_036287805.1	SAMN39517859	2	China	Asia	2023	Human	Brucella abortus	Classical Brucella	3.277599
+1508	GCA_049065885.1	SAMN39941975	-	Saudi Arabia	Asia	2012	Others	Brucella ciceri	Ochrobactrum-like taxa	4.908021
+1509	GCA_049065255.1	SAMN39941996	-	Saudi Arabia	Asia	2012	Others	Brucella ciceri	Ochrobactrum-like taxa	4.908493
+1510	GCA_036967195.1	SAMN40044217	8	China	Asia	2022	Human	Brucella melitensis	Classical Brucella	3.298143
+1511	GCA_043420865.1	SAMN40464483	2	China	Asia	2023	Human	Brucella abortus	Classical Brucella	3.253405
+1512	GCA_043420855.1	SAMN40464484	2	China	Asia	2022	Human	Brucella abortus	Classical Brucella	3.254522
+1513	GCA_043420895.1	SAMN40464494	2	China	Asia	2022	Human	Brucella abortus	Classical Brucella	3.259412
+1514	GCA_043420995.1	SAMN40464495	-	China	Asia	2023	Human	Brucella abortus	Classical Brucella	3.254263
+1515	GCA_048884745.1	SAMN40584878	8	India	Asia	2021	Human	Brucella melitensis	Classical Brucella	3.333977
+1516	GCA_039756635.1	SAMN40591179	39	India	Asia	2020	Sheep	Brucella melitensis	Classical Brucella	3.285451
+1517	GCA_048884725.1	SAMN40615192	8	India	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.364172
+1518	GCA_040372265.1	SAMD00644045	-	China	Asia	2017	Unknown	Others	Ochrobactrum-like taxa	5.283981
+1519	GCA_040366835.1	SAMD00644049	-	Unknown	Unknown	unknown	Others	Brucella anthropi	Ochrobactrum-like taxa	4.547203
+1520	GCA_040368495.1	SAMD00644050	-	Unknown	Unknown	unknown	Others	Others	Ochrobactrum-like taxa	4.902435
+1521	GCA_040369775.1	SAMD00644051	-	Unknown	Unknown	unknown	Others	Others	Ochrobactrum-like taxa	5.017888
+1522	GCA_040370055.1	SAMD00644052	-	Unknown	Unknown	unknown	Environment	Brucella anthropi	Ochrobactrum-like taxa	5.168584
+1523	GCA_039674745.1	SAMN40712714	-	Australia	Oceania	2021	Environment	Others	Ochrobactrum-like taxa	4.768617
+1524	GCA_039674685.1	SAMN40712718	-	Australia	Oceania	2021	Environment	Others	Ochrobactrum-like taxa	4.131906
+1525	GCA_039674665.1	SAMN40712719	-	Australia	Oceania	2021	Environment	Others	Ochrobactrum-like taxa	4.131378
+1526	GCA_039674385.1	SAMN40712733	-	Australia	Oceania	2021	Environment	Others	Ochrobactrum-like taxa	4.131989
+1527	GCA_039673925.1	SAMN40712760	-	Australia	Oceania	2021	Environment	Others	Ochrobactrum-like taxa	4.131778
+1528	GCA_039673405.1	SAMN40712780	-	Australia	Oceania	2021	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.659005
+1529	GCA_039672885.1	SAMN40712808	-	Australia	Oceania	2021	Environment	Others	Ochrobactrum-like taxa	4.768657
+1530	GCA_040105215.1	SAMN40889944	8	China	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.28286
+1531	GCA_040105175.1	SAMN40889945	8	China	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.283941
+1532	GCA_040105235.1	SAMN40889946	8	China	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.283912
+1533	GCA_040105225.1	SAMN40889947	8	China	Asia	2022	Human	Brucella melitensis	Classical Brucella	3.282827
+1534	GCA_040105185.1	SAMN40889948	8	China	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.28438
+1535	GCA_039748015.1	SAMN40893470	-	South Africa	Africa	2016	Cattle	Brucella abortus	Classical Brucella	3.299014
+1536	GCA_039649615.1	SAMN40893471	-	South Africa	Africa	2016	Cattle	Brucella abortus	Classical Brucella	3.265093
+1537	GCA_039649575.1	SAMN40893472	1	South Africa	Africa	2016	Cattle	Brucella abortus	Classical Brucella	3.266213
+1538	GCA_039649525.1	SAMN40893473	12	South Africa	Africa	2017	Others	Brucella melitensis	Classical Brucella	3.279751
+1539	GCA_039649515.1	SAMN40893474	7	South Africa	Africa	2017	Others	Brucella melitensis	Classical Brucella	3.277726
+1540	GCA_039649545.1	SAMN40893475	12	South Africa	Africa	2017	Others	Brucella melitensis	Classical Brucella	3.278928
+1541	GCA_039649495.1	SAMN40893476	12	South Africa	Africa	2017	Others	Brucella melitensis	Classical Brucella	3.281773
+1542	GCA_039747995.1	SAMN40893477	12	South Africa	Africa	2017	Others	Brucella melitensis	Classical Brucella	2.944751
+1543	GCA_039649475.1	SAMN40893478	-	South Africa	Africa	2016	Sheep	Brucella melitensis	Classical Brucella	2.910103
+1544	GCA_039649415.1	SAMN40893479	-	South Africa	Africa	2017	Others	Brucella melitensis	Classical Brucella	3.01801
+1545	GCA_039649395.1	SAMN40893480	-	South Africa	Africa	2017	Others	Brucella melitensis	Classical Brucella	2.980364
+1546	GCA_039649425.1	SAMN40893481	12	South Africa	Africa	2017	Others	Brucella melitensis	Classical Brucella	2.884379
+1547	GCA_039747955.1	SAMN40893482	12	South Africa	Africa	2017	Others	Brucella melitensis	Classical Brucella	2.884687
+1548	GCA_039649375.1	SAMN40893483	12	South Africa	Africa	2017	Others	Brucella melitensis	Classical Brucella	2.944751
+1549	GCA_039747915.1	SAMN40893484	-	South Africa	Africa	2017	Others	Brucella melitensis	Classical Brucella	2.898811
+1550	GCA_039649385.1	SAMN40893485	12	South Africa	Africa	2017	Others	Brucella melitensis	Classical Brucella	3.018379
+1551	GCA_039649325.1	SAMN40893486	12	South Africa	Africa	2017	Others	Brucella melitensis	Classical Brucella	2.945143
+1552	GCA_039649315.1	SAMN40893487	-	South Africa	Africa	2016	Cattle	Brucella melitensis	Classical Brucella	3.29067
+1553	GCA_039649295.1	SAMN40893488	12	South Africa	Africa	2016	Human	Brucella melitensis	Classical Brucella	3.283405
+1554	GCA_038433355.1	SAMN40981466	-	Spain	Europe	2023	Others	Others	Ochrobactrum-like taxa	5.634663
+1555	GCA_039596315.1	SAMN41035736	-	China	Asia	2023	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.770779
+1556	GCA_050600715.1	SAMN41248481	-	Germany	Europe	2016	Others	Others	Classical Brucella	3.473214
+1557	GCA_050990685.1	SAMN41551844	-	China	Asia	2021	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.682619
+1558	GCA_050982715.1	SAMN41551887	-	China	Asia	2021	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.832607
+1559	GCA_040250265.1	SAMN41725724	-	India	Asia	2019	Environment	Others	Ochrobactrum-like taxa	4.592263
+1560	GCA_040956035.1	SAMN42657472	-	India	Asia	2019	Unknown	Others	Ochrobactrum-like taxa	5.093226
+1561	GCA_964186095.1	SAMEA115670453	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.297076
+1562	GCA_964185835.1	SAMEA115670447	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.297111
+1563	GCA_964186115.1	SAMEA115670456	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.297015
+1564	GCA_964185935.1	SAMEA115670459	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.296052
+1565	GCA_964186505.1	SAMEA115670450	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.29692
+1566	GCA_964186555.1	SAMEA115670457	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.296929
+1567	GCA_964186215.1	SAMEA115670458	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.29674
+1568	GCA_964186015.1	SAMEA115670445	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.297062
+1569	GCA_964186525.1	SAMEA115670454	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.29715
+1570	GCA_964186155.1	SAMEA115670451	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.297103
+1571	GCA_964185975.1	SAMEA115670446	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.297196
+1572	GCA_964185985.1	SAMEA115670444	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.291903
+1573	GCA_964186515.1	SAMEA115670452	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.296329
+1574	GCA_964186025.1	SAMEA115670449	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.296747
+1575	GCA_964185995.1	SAMEA115670455	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.297372
+1576	GCA_964186575.1	SAMEA115670460	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.296027
+1577	GCA_964186185.1	SAMEA115670448	8	Israel	Asia	2016	Unknown	Brucella melitensis	Classical Brucella	3.297195
+1578	GCA_041861985.1	SAMN43185366	8	Iraq	Asia	2016	Cattle	Brucella melitensis	Classical Brucella	3.283225
+1579	GCA_042685525.1	SAMN43282375	-	Unknown	Unknown	2020	Unknown	Others	Ochrobactrum-like taxa	4.954772
+1580	GCA_042662705.1	SAMN43283217	-	Unknown	Unknown	2021	Unknown	Others	Ochrobactrum-like taxa	4.874826
+1581	GCA_042679345.1	SAMN43284324	-	Unknown	Unknown	2023	Unknown	Others	Ochrobactrum-like taxa	3.867322
+1582	GCA_042271025.1	SAMN43787447	-	China	Asia	2010	Unknown	Others	Ochrobactrum-like taxa	6.003089
+1583	GCA_042741075.1	SAMN43797620	-	China	Asia	2010	Unknown	Brucella anthropi	Ochrobactrum-like taxa	4.756589
+1584	GCA_042741145.1	SAMN43797621	-	China	Asia	2010	Unknown	Brucella anthropi	Ochrobactrum-like taxa	4.786273
+1585	GCA_963693165.1	SAMEA114598197	23	France	Europe	2005	Others	Brucella microti	Classical Brucella	3.302493
+1586	GCA_963693195.1	SAMEA114598199	23	United Kingdom	Europe	2012	Others	Brucella microti	Classical Brucella	3.304414
+1587	GCA_963693155.1	SAMEA114598201	23	Finland	Europe	2014	Others	Brucella microti	Classical Brucella	3.315009
+1588	GCA_963693205.1	SAMEA114598203	25	Finland	Europe	2015	Others	Brucella microti	Classical Brucella	3.344362
+1589	GCA_963693215.1	SAMEA114598198	26	France	Europe	2009	Others	Others	Classical Brucella	3.300605
+1590	GCA_963693135.1	SAMEA114598196	23	France	Europe	2005	Others	Brucella microti	Classical Brucella	3.30391
+1591	GCA_963693145.1	SAMEA114598195	23	France	Europe	2005	Others	Brucella microti	Classical Brucella	3.303295
+1592	GCA_963693185.1	SAMEA114598204	26	France	Europe	2015	Others	Others	Classical Brucella	3.299065
+1593	GCA_963693175.1	SAMEA114598200	23	United Kingdom	Europe	2012	Others	Brucella microti	Classical Brucella	3.298485
+1594	GCA_963693225.1	SAMEA114598202	25	Finland	Europe	2015	Others	Brucella microti	Classical Brucella	3.345927
+1595	GCA_963693235.1	SAMEA114598193	23	France	Europe	1997	Others	Brucella microti	Classical Brucella	3.304426
+1596	GCA_963693245.1	SAMEA114598194	23	France	Europe	2005	Others	Brucella microti	Classical Brucella	3.304687
+1597	GCA_044901305.1	SAMN43996799	-	Unknown	Unknown	unknown	Unknown	Brucella anthropi	Ochrobactrum-like taxa	4.919998
+1598	GCA_049198965.1	SAMN44016700	-	Canada	North America	2019	Others	Others	Ochrobactrum-like taxa	4.940772
+1599	GCA_049198915.1	SAMN44016703	-	Canada	North America	2019	Others	Others	Ochrobactrum-like taxa	4.940317
+1600	GCA_049198885.1	SAMN44016705	-	Canada	North America	2019	Others	Others	Ochrobactrum-like taxa	4.940184
+1601	GCA_045798525.1	SAMN44407420	-	Tanzania	Africa	2023	Sheep	Brucella melitensis	Classical Brucella	3.277679
+1602	GCA_045798485.1	SAMN44407421	12	Tanzania	Africa	2023	Sheep	Brucella melitensis	Classical Brucella	3.283154
+1603	GCA_045798505.1	SAMN44407422	12	Tanzania	Africa	2023	Sheep	Brucella melitensis	Classical Brucella	3.283061
+1604	GCA_045798465.1	SAMN44407423	12	Tanzania	Africa	2023	Human	Brucella melitensis	Classical Brucella	3.280749
+1605	GCA_045798385.1	SAMN44407424	12	Tanzania	Africa	2023	Human	Brucella melitensis	Classical Brucella	3.281053
+1606	GCA_045798425.1	SAMN44407425	12	Tanzania	Africa	2023	Human	Brucella melitensis	Classical Brucella	3.281099
+1607	GCA_045032515.1	SAMN44622425	-	Unknown	Unknown	2023	Unknown	Others	Ochrobactrum-like taxa	4.637763
+1608	GCA_047040135.1	SAMN44667143	-	Egypt	Africa	2023	Cattle	Brucella melitensis	Classical Brucella	3.312462
+1609	GCA_047613285.1	SAMN44733197	8	China	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.288192
+1610	GCA_047613065.1	SAMN44733198	8	China	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.28848
+1611	GCA_047613055.1	SAMN44733199	8	China	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.287524
+1612	GCA_047613045.1	SAMN44733200	8	China	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.287318
+1613	GCA_047612985.1	SAMN44733201	8	China	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.288309
+1614	GCA_047613025.1	SAMN44733202	8	China	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.288262
+1615	GCA_047612995.1	SAMN44733203	8	China	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.28846
+1616	GCA_047612965.1	SAMN44733204	8	China	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.28819
+1617	GCA_047612945.1	SAMN44733205	8	China	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.288801
+1618	GCA_047612765.1	SAMN44733206	8	China	Asia	2023	Human	Brucella melitensis	Classical Brucella	3.287928
+1619	GCA_047708795.1	SAMN44769500	-	China	Asia	2022	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.693217
+1620	GCA_045945455.1	SAMN44856075	-	China	Asia	2023	Others	Others	Ochrobactrum-like taxa	5.290982
+1621	GCA_046097035.1	SAMN45108879	-	Netherlands	Europe	1997	Others	Others	Ochrobactrum-like taxa	5.328147
+1622	GCA_047324115.1	SAMN45131997	49	Portugal	Europe	2022	Others	Others	Classical Brucella	3.440279
+1623	GCA_047324105.1	SAMN45131998	-	Portugal	Europe	2023	Others	Others	Classical Brucella	3.431289
+1624	GCA_047324095.1	SAMN45131999	26	Portugal	Europe	2023	Others	Others	Classical Brucella	3.45142
+1625	GCA_964253645.2	SAMEA115676900	-	Germany	Europe	2022	Others	Others	Ochrobactrum-like taxa	5.407839
+1626	GCA_050496115.1	SAMN46800185	2	Kazakhstan	Asia	2024	Others	Brucella abortus	Classical Brucella	3.295706
+1627	GCA_050498095.1	SAMN46815188	5	Kazakhstan	Asia	2024	Cattle	Brucella abortus	Classical Brucella	3.295706
+1628	GCA_050498085.1	SAMN46815189	-	Kazakhstan	Asia	2024	Cattle	Brucella abortus	Classical Brucella	3.295706
+1629	GCA_050497595.1	SAMN46815190	-	Kazakhstan	Asia	2024	Cattle	Brucella abortus	Classical Brucella	3.295706
+1630	GCA_050497565.1	SAMN46815191	2	Kazakhstan	Asia	2024	Cattle	Brucella abortus	Classical Brucella	3.295706
+1631	GCA_050497015.1	SAMN46815192	2	Kazakhstan	Asia	2024	Pig	Brucella abortus	Classical Brucella	3.295706
+1632	GCA_050496985.1	SAMN46815193	71	Kazakhstan	Asia	2024	Sheep	Brucella melitensis	Classical Brucella	3.294931
+1633	GCA_050496395.1	SAMN46815194	8	Kazakhstan	Asia	2024	Sheep	Brucella melitensis	Classical Brucella	3.294931
+1634	GCA_050496385.1	SAMN46815195	-	Kazakhstan	Asia	2024	Human	Brucella abortus	Classical Brucella	3.295706
+1635	GCA_050496375.1	SAMN46815196	2	Kazakhstan	Asia	2024	Sheep	Brucella abortus	Classical Brucella	3.295706
+1636	GCA_050496365.1	SAMN46815197	14	Kazakhstan	Asia	2024	Sheep	Brucella suis	Classical Brucella	3.315175
+1637	GCA_050496335.1	SAMN46815198	-	Kazakhstan	Asia	2024	Others	Brucella melitensis	Classical Brucella	3.294931
+1638	GCA_050496325.1	SAMN46815199	71	Kazakhstan	Asia	2024	Others	Brucella melitensis	Classical Brucella	3.294931
+1639	GCA_050496275.1	SAMN46815200	-	Kazakhstan	Asia	2024	Sheep	Brucella melitensis	Classical Brucella	3.294931
+1640	GCA_050496265.1	SAMN46815201	71	Kazakhstan	Asia	2024	Sheep	Brucella melitensis	Classical Brucella	3.294931
+1641	GCA_050496215.1	SAMN46815202	2	Kazakhstan	Asia	2024	Cattle	Brucella abortus	Classical Brucella	3.295706
+1642	GCA_050496205.1	SAMN46815203	71	Kazakhstan	Asia	2024	Sheep	Brucella melitensis	Classical Brucella	3.294931
+1643	GCA_050496175.1	SAMN46815204	71	Kazakhstan	Asia	2024	Sheep	Brucella melitensis	Classical Brucella	3.294931
+1644	GCA_050496165.1	SAMN46815205	13	Kazakhstan	Asia	2024	Sheep	Others	Classical Brucella	3.27559
+1645	GCA_050496155.1	SAMN46815206	14	Kazakhstan	Asia	2024	Pig	Brucella suis	Classical Brucella	3.315175
+1646	GCA_050496145.1	SAMN46815207	-	Kazakhstan	Asia	2024	Others	Brucella canis	Classical Brucella	3.312769
+1647	GCA_047975965.1	SAMN46888498	-	India	Asia	2022	Environment	Brucella lupini	Ochrobactrum-like taxa	4.845755
+1648	GCA_048398275.1	SAMN47009341	-	Ghana	Africa	2021	Environment	Brucella ciceri	Ochrobactrum-like taxa	4.809595
+1649	GCA_049726565.1	SAMN47099757	-	Denmark	Europe	2023	Environment	Others	Ochrobactrum-like taxa	4.927693
+1650	GCA_050039785.1	SAMN47622929	20	Mexico	North America	2024	Others	Brucella canis	Classical Brucella	3.268571
+1651	GCA_965231685.1	SAMEA117929755	2	Israel	Asia	2021	Unknown	Brucella abortus	Classical Brucella	3.242926
+1652	GCA_965231695.1	SAMEA117929753	2	Israel	Asia	2021	Unknown	Brucella abortus	Classical Brucella	3.242588
+1653	GCA_965231675.1	SAMEA117929754	2	Israel	Asia	2021	Unknown	Brucella abortus	Classical Brucella	3.242737
+1654	GCA_965231715.1	SAMEA117929756	2	Israel	Asia	2021	Unknown	Brucella abortus	Classical Brucella	3.242816
+1655	GCA_965231665.1	SAMEA117929759	5	Israel	Asia	2021	Unknown	Brucella abortus	Classical Brucella	3.263805
+1656	GCA_965231705.1	SAMEA117929758	2	Israel	Asia	2021	Unknown	Brucella abortus	Classical Brucella	3.242749
+1657	GCA_965231655.1	SAMEA117929757	2	Israel	Asia	2021	Unknown	Brucella abortus	Classical Brucella	3.242942
+1658	GCA_050353195.1	SAMN48240004	-	Australia	Oceania	2010	Others	Brucella suis	Classical Brucella	3.169022
+1659	GCA_050410765.1	SAMN48240005	50	Australia	Oceania	2010	Others	Brucella microti	Classical Brucella	3.165241
+1660	GCA_050410755.1	SAMN48240006	-	Australia	Oceania	2010	Others	Brucella microti	Classical Brucella	3.224371
+1661	GCA_050870815.1	SAMN48535389	-	China	Asia	2024	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.698749
+1662	GCA_050726115.1	SAMN48693071	-	Australia	Oceania	2021	Environment	Others	Ochrobactrum-like taxa	4.788614
+1663	GCA_050971665.1	SAMN48996498	-	India	Asia	2023	Environment	Brucella anthropi	Ochrobactrum-like taxa	4.724871
+1664	GCA_965579335.1	SAMEA118333802	-	Germany	Europe	2020	Environment	Others	Ochrobactrum-like taxa	4.550329
+1665	GCA_965579405.1	SAMEA118333801	-	Germany	Europe	2020	Environment	Others	Ochrobactrum-like taxa	5.097185
+1666	GCA_965579345.1	SAMEA118333803	-	Germany	Europe	2020	Environment	Others	Ochrobactrum-like taxa	4.852914
+1667	GCA_965577835.1	SAMEA118333800	-	Germany	Europe	2020	Environment	Others	Ochrobactrum-like taxa	4.964

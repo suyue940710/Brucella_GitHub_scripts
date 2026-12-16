@@ -1,0 +1,6 @@
+ResFinder \
+        --db "${db}" \
+        --minid 90 \
+        --mincov 90 \
+        "${fasta_file}" \
+        > "${output_dir}/$(basename "${fasta_file}").tabular"

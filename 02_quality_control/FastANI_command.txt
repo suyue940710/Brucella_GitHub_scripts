@@ -1,0 +1,1 @@
+fastANI --ql query.list --rl reference.list -t 28 -o fastANI.txt

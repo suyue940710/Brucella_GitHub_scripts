@@ -1,0 +1,3 @@
+Species	Analysis tree source	iTOL tree source	Byte identical	Tree tips	Annotation IDs	Matched IDs	Tree only	Annotation only	Special node names	Support labels
+abortus	B_abortus_fasta_clean.core.aln.treefile	Brucella_ abortus.treefile	yes	385	385	385	0	0	Reference;Outgroup	not recorded in supplied tree
+melitensis	B_melitensis_fasta_clean.core.aln.treefile	Brucella_melitensis.treefile	yes	834	834	834	0	0	Reference;Outgroup	not recorded in supplied tree

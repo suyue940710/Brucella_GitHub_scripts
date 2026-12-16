@@ -1,0 +1,60 @@
+#!/bin/bash
+# 步骤 1: 初始化 Conda
+source "[LOCAL_CONDA_PATH]/etc/profile.d/conda.sh"  # 直接加载 Conda 的初始化脚本
+
+# 步骤 2: 激活目标环境
+conda activate tree
+log_file="pipeline.log"
+
+# 直接指定输入文件路径
+full_aln="[LOCAL_INPUT_PATH]/fasta.full.aln"
+
+# 获取输入文件的 basename，作为前缀
+base_name=$(basename "$full_aln" .full.aln)
+
+# 检查文件是否存在
+if [ ! -f "$full_aln" ]; then
+    echo "文件 $full_aln 不存在，请提供一个有效的文件路径。" | tee -a $log_file
+    exit 1
+fi
+
+# 对full.aln进行clean
+echo "1.Running snippy-clean_full_aln with $full_aln..." | tee -a $log_file
+snippy-clean_full_aln "$full_aln" > "${base_name}_clean.full.aln" 2>&1
+
+# 运行 run_gubbins.py。如报错可以添加参数 "--filter_percentage 50" 表示如果某个 SNP 位点在所有样本中的出现频率低于 50%，那么这个位点将会被过滤掉，即不考虑这些低频变异。
+echo "2.Running run_gubbins.py..." | tee -a $log_file
+run_gubbins.py -p gubbins --threads 100 "${base_name}_clean.full.aln" > "${base_name}_gubbins.log" 2>&1
+
+# 运行 snp-sites
+echo "3.Running snp-sites..." | tee -a $log_file
+snp-sites -c "gubbins.filtered_polymorphic_sites.fasta" > "${base_name}_clean.core.aln" 2>&1
+
+# 运行 FastTree
+#echo "4.Running FastTree..." | tee -a $log_file
+#FastTree -gtr -nt "${base_name}_clean.core.aln" > "${base_name}_gubbins_clean.core.tree" 2>&1
+
+# 运行 iqtree,选择最好的模型
+echo "4.Running iqtree..." | tee -a $log_file
+iqtree -s "${base_name}_clean.core.aln" -m TESTNEW -nt AUTO
+mkdir finaltree
+cd finaltree/
+cp ../"${base_name}_clean.core.aln" .
+model=$(cat ../*.aln.log | grep 'Best-fit model:' | cut -f 3 -d ' ')
+echo $model
+iqtree -s "${base_name}_clean.core.aln" -bb 1000 -nt AUTO  -m $model
+cd ../
+
+# 统计 SNP 数量
+echo "5. 打印 ${base_name}_clean.core.aln 的 SNP 数量：" | tee -a "$log_file"
+# 提取第二行并计算字符数量 (SNP数量)
+snp_count=$(sed -n '2p' "${base_name}_clean.core.aln" | tr -d '\n' | wc -m)
+echo "SNP : $snp_count" | tee -a "$log_file"
+
+# 生成 SNP 矩阵
+echo "6. 生成 SNP 矩阵：${base_name}_clean.core.aln.tab" | tee -a "$log_file"
+snp-dists -c "${base_name}_clean.core.aln" > "${base_name}_clean.core.aln.tab"
+echo "SNP 矩阵已生成并保存为 ${base_name}_clean.core.aln.tab" | tee -a "$log_file"
+
+# 输出完成信息
+echo "Pipeline execution completed. Logs are saved in $log_file." | tee -a $log_file

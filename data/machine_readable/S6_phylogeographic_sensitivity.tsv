@@ -1,0 +1,12 @@
+Analysis	Sampling cap	Number of genomes	μ	Most probable root state	Root-state posterior probability	Second-most probable root state	Second-highest posterior probability	Number of nodes	Number of geographic states	Number of branches with inferred state changes	Number of distinct directed transitions
+Full dataset	-	425	0.009889	China	0.1651	India	0.1429	759	30	75	57
+Cap30_rep1	30	213	0.010803	India	0.1691	China	0.0646	392	30	74	56
+Cap30_rep2	30	213	0.010449	India	0.1648	China	0.0872	396	30	72	55
+Cap30_rep3	30	213	0.010384	India	0.1323	China	0.0874	397	30	70	54
+Cap30_rep4	30	213	0.010489	India	0.2271	Norway	0.0554	393	30	71	55
+Cap30_rep5	30	213	0.010505	India	0.225	Norway	0.0547	387	30	71	55
+Cap15_rep1	15	160	0.010744	India	0.2547	Turkey	0.0509	298	30	66	52
+Cap15_rep2	15	160	0.011649	India	0.1261	China	0.0615	298	30	70	52
+Cap15_rep3	15	160	0.011026	India	0.1606	Turkey	0.0586	301	30	68	54
+Cap15_rep4	15	160	0.011556	India	0.1291	Norway	0.0669	297	30	69	54
+Cap15_rep5	15	160	0.010634	India	0.1906	Turkey	0.0559	297	30	65	52

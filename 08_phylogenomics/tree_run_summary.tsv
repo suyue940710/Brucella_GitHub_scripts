@@ -1,0 +1,3 @@
+Species	IQ-TREE version	Input sequences	SNP alignment columns	Distinct patterns	Parsimony informative	Singleton sites	Constant sites	BIC model	UFBoot requested replicates	Model search seed	Bootstrap run seed	Identical sequences temporarily ignored	Tree tips	Numeric internal support labels in supplied tree
+abortus	2.3.3	385	12951	2552	7018	5933	0	TVM+F+ASC+R3	1000	810272	716665	40	385	0
+melitensis	2.3.3	834	13412	3684	6164	7248	0	TVM+F+ASC+R3	1000	681222	466817	166	834	0

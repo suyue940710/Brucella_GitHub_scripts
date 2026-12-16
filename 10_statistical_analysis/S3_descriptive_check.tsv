@@ -1,0 +1,4 @@
+Category	N	Positive_genomes	Distinct_detected_genes	Genome_gene_occurrences	Raw_count_sum	Carriage_pct	Wilson95_low_pct	Wilson95_high_pct
+All listed genes	1667	102	31	148	151	6.12	5.07	7.37
+blaOCH-family	1667	77	7	77	77	4.62	3.71	5.74
+Non-blaOCH	1667	33	24	71	74	1.98	1.41	2.77

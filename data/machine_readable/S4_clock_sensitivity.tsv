@@ -1,0 +1,6 @@
+Analysis	Molecular-clock model and calibration	Estimated tMRCA (CE)	95% marginal interval (CE)
+Primary analysis	Strict clock, central rate (8.418 × 10⁻⁸)	738.1	651.6 – 834.6
+Lower-rate calibration	Strict clock, lower rate (8.074 × 10⁻⁸)	684	591.1 – 778.6
+Upper-rate calibration	Strict clock, upper rate (8.770 × 10⁻⁸)	789.1	707.1 – 873.7
+Relaxed-clock analysis	Relaxed clock	598.7	489.8 – 701.0
+Unconstrained-rate analysis	Rate estimated from ST8 dataset	−1712.4	−4322.3 – 506.5

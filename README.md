@@ -1,4 +1,4 @@
-# Brucella phylogenomic and resistome analysis — V3 preparation draft
+# Brucella phylogenomic and resistome analysis
 
 Study: *Exploratory phylogenomic and resistome analysis of publicly available Brucella genomes*. This archive responds to EBM 8, Reviewer 3 comment 13 and Reviewer 5 comment 9. It is a **pre-publication organization draft**, not a complete verified workflow or a public release. No DOI has been created.
 

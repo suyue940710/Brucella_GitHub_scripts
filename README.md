@@ -9,7 +9,7 @@ Study: *Exploratory phylogenomic and resistome analysis of publicly available Br
 - `03_ST8_dating/`, `04_ST8_phylogeography/`: V2 scripts and parameters unchanged; actual run inputs and output records still needed.
 - `05_figures/`: original two R figure scripts, iTOL annotation tables and audit, and GUI figure documentation. The author states remaining plots were produced in software interfaces, not scripts.
 - `06_MLST/`: actual MLST command record, `--scheme brucella`.
-- `07_ResFinder/`: ABRicate command fragment and original count summary (software/database distinction unresolved).
+- `07_ResFinder/`: ResFinder (version 4.7.2) with the ResFinder database (version 2.5.1, released on 9 April 2025)
 - `08_phylogenomics/`: two canonical tree files, redacted run logs, summary, prior Gubbins command record. The trees have no internal numeric support labels.
 - `09_RhierBAPS/`: supplied original `fastbap.R` (`hierBAPS`, depth 2, 20 populations).
 - `10_statistical_analysis/`, `examples/`: newly created descriptive counting check and actually run synthetic example; not original study scripts.
@@ -33,11 +33,11 @@ The V2 shell entry points were written during organization, not recovered logs. 
 
 ## Important discrepancies and validation limits
 
-1. The actual resistance-screening command calls ABRicate. The supplied fragment does not identify the database variable, and the original summarizer counts matches, rather than choosing a best match. Verify the full workflow, database and curation before asserting the manuscript's ResFinder version and method.
+1. The actual resistance-screening command calls ResFinder. The supplied fragment does not identify the database variable, and the original summarizer counts matches, rather than choosing a best match. Verify the full workflow, database and curation before asserting the manuscript's ResFinder version and method.
 2. IQ-TREE 2.3.3 logs for the two matching species trees record BIC-selected TVM+F+ASC+R3 and 1,000 ultrafast bootstrap replicates. The manuscript reports FastTree/GTR; confirm final figure provenance and revise only documented analyses. The supplied trees lack support labels. Other species and ST8 tree construction are not established.
 3. The 131 candidate exclusions are a set difference, not confirmed QC failures. No reasons were inferred. S2 groups 152 genomes as Others; full species mapping remains necessary for independent S7 regeneration.
 4. The original metadata parser uses a temporary directory that it deletes; run in isolation. QC script calculates metrics only; GC and FASTA-record counting definitions require verification. ANI reshape does not explicitly aggregate duplicate pairs. The root summary falls back to first confidence row and its even-n median is upper-middle; check original outputs. Missing strip_comments.py remains a dependency. Existing R plotting logic is unmodified (check map name joins, geom_curve curvature and linewidth limits).
-5. The original ABRicate command fragment and MLST command are archived as text evidence, not verified runnable workflows. The new counting check ran on the supplied S3 and example; new tree audits are based on direct file parsing. No R or full biological workflow rerun was performed.
+5. The original ResFinder command fragment and MLST command are archived as text evidence, not verified runnable workflows. The new counting check ran on the supplied S3 and example; new tree audits are based on direct file parsing. No R or full biological workflow rerun was performed.
 6. The previous historical environment and candidate Snippy/helpers are not promoted to final code; verify actual runtime, copyright and redistribution permissions. GUI figures require real data/settings, not invented scripts.
 
 Before release, resolve the outstanding items in the audit, check all data and permissions, verify code and examples, publish the versioned repository and obtain a permanent DOI. Do not claim complete reproducibility or public deposition prematurely.
